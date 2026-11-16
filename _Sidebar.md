@@ -129,6 +129,7 @@
 - [Graphics, sounds and music come from replaceable base sets and NewGRFs, and the engine ships no proprietary data](ai-repo-adrs-0028-graphics-sounds-and-music-come-from-replaceable-base-sets-an)
 - [A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee)
 - [Public servers are played with an unmodified official client; fork features run only on the owner's own servers, on a client built on the same release](ai-repo-adrs-0030-public-servers-are-played-with-an-unmodified-official-client)
+- [The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)
