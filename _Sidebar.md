@@ -71,6 +71,7 @@
 - [18 — Continuation Testing](research-prismatic-mcp-18-continuation-testing)
 - [19 — Continuation Runbook](research-prismatic-mcp-19-continuation-runbook)
 - [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README)
+- [Determinism A/B (I0026) — design and current blocker](research-prismatic-mcp-determinism-ab)
 - [Exposure Coverage Matrix](research-prismatic-mcp-exposure-coverage-matrix)
 - [MCP Spec Compliance Matrix (stable 2025-11-25)](research-prismatic-mcp-spec-compliance-matrix)
 - [A/B: the planner's air pair vs no planner (seed 22311, 12 months)](research-results-ab-20261116T014214-seed22311)
