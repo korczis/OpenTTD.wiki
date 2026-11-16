@@ -233,6 +233,7 @@
 - [A validation step that did not run is reported as NOT RUN, and an ambiguous result is not a pass](ai-repo-rules-project-never-report-unrun-validation-as-pass-v1)
 - [A commit or a push needs an explicit instruction for this change, now](ai-repo-rules-project-no-commit-without-current-instruction-v1)
 - [Nothing from this fork reaches upstream OpenTTD](ai-repo-rules-project-no-upstream-interaction-v1)
+- [Every chart of the panel goes through one layer, is registered, maximizable and linked](ai-repo-rules-project-panel-charts-go-through-one-layer-v1)
 - [The imported personal agent tooling stays local and uncommitted](ai-repo-rules-project-personal-tooling-stays-uncommitted-v1)
 - [OpenTTD's public C++ API is exposed through MCP and OpenAPI, derived and measured](ai-repo-rules-project-public-api-is-exposed-v1)
 - [Every published surface is derived, and a stale region or a dangling link blocks the change](ai-repo-rules-project-published-surfaces-are-derived-v1)
