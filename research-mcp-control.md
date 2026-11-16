@@ -535,6 +535,25 @@ prefixed `[prismatic-plan] <n>`: the reading, the three best candidates, and for
 settings. The dedicated server runs one stdin line per `select()`, so the panel writes console
 lines one at a time, 0.25 s apart (knowledge `dedicated-console-reads-one-buffered-line-per-select`).
 `mcp-view-check` proves the round trip.
+`mcp-intent-check` proves the four sentences themselves, driven through `POST /api/console` the
+way the owner types them: that each one is *answered in the console* and not merely over HTTP, that
+the reading names the action, the ordering and the subjects it resolved, and two things nothing
+else checks. First, a build's settings keys must **exist in PrismaticAI's `info.nut`** — a plan
+naming a setting the bot does not have reads perfectly and does nothing, and no other tool in
+`tools/research` reads that file. Second, `vocabulary_from` must point inside `src/lang` with a
+vocabulary in the thousands (6487 on the 2026-11-16 stack), because "every noun is derived" is the
+requirement most easily broken in silence.
+
+**What it looks like when it does not understand you.** An empty sentence is HTTP 400, and a type
+that is not on this map (an oil rig on a temperate map) resolves its subject and returns no
+candidates. But a sentence that names nothing recognisable — "xyzzy blah" — **does not error**: it
+falls back to the planner's own candidates, and the only thing that says so is `how`
+("the planner's candidates ordered by score"). A console verb or a script that prints the
+candidates without `how` therefore makes a misread sentence look exactly like an understood one,
+which is why the watcher prints the reading line first and why `mcp-intent-check` fails when `how`
+is absent. If the resolver is not built or crashes, the console says `not understood: <stderr>`;
+money is not checked here, so a plan the company cannot afford is answered and then logged by the
+bot as "no freight route built".
 
 ## A cluster of instances: discovery and calls across it
 
@@ -546,13 +565,28 @@ entry whose owning process is gone is dropped on the next discovery.
 | Surface | What it does |
 |---|---|
 | `GET /api/instances`, Rhai `api_instances()` | every registered instance with its role and endpoint, each checked with a live probe (a panel's `/api/status`, a client's MCP `ping`) |
-| `POST /api/instances/call {name, method, params}`, Rhai `api_instancesCall(...)` | one MCP JSON-RPC call on any instance: a panel's dedicated server, or a GUI client with its token |
+| `POST /api/instances/call {name, method, params}`, Rhai `api_instancesCall(...)` | one MCP JSON-RPC call on any instance by name: a panel's dedicated server, a client with its token. A server a panel started announces no token file (the panel holds it); it is listed with `via` (the owning panel, matched by its `mcp` endpoint) and called through that panel |
 | main page, Cluster card | the same list, live, with a link to each instance's own panel |
 | one binary snapshot per stack | `mcp-e2e` copies the binary next to the original (`openttd-e2e-<pid>`) and runs the server and the client from it. A rebuild of the shared build directory then cannot reach a client the supervisor restarts. Before this, the server, still on the old revision, refused every restarted client with "wrong revision" |
-| `mcp-e2e --instances N` | N-1 more headless stacks with their own bots; a port that is taken (Majordomus holds 8741, another stack holds 8800) is replaced by a free one |
+| `mcp-e2e --instances N` | N-1 more headless stacks, each with its own bot and a windowless client; a port that is taken (Majordomus holds 8741, another stack holds 8800) is replaced by a free one |
+| `mcp-e2e --no-gui --null-client` | a client without a window (null video driver) with its own MCP server joins as a spectator and is attached to the panel, supervised like the GUI client |
 
 `mcp-view-check` reads `openttd://game/state` from every live panel through this panel and
-expects a 404 for an unknown instance. Majordomus does not discover these instances yet.
+expects a 404 for an unknown instance.
+
+`tools/research/mcp-cluster-panels-check [--instances N]` checks a whole cluster from `mcp-e2e`
+(I0039). It runs `mcp-e2e --instances N --no-gui --no-browser --null-client` against an isolated
+registry, with no window, and checks:
+
+- the registry holds N panels, N servers and N clients, every owner alive;
+- `mcp-panel-check` passes against every panel;
+- each panel has its client attached and lists the whole cluster, every instance reachable;
+- one panel reads another stack's server by name through `/api/instances/call`;
+- stopping the launcher withdraws every record.
+
+`tools/research/mcp-cluster-check` (`research/mcp-human.md`) checks discovery itself: records,
+signals and the hub. Majordomus reads none of this: a reader for an external runtime registry is
+held as a Majordomus candidate (I0046).
 
 ## The owner's window in the panel, and clicks that drive it
 
