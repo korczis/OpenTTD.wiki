@@ -78,6 +78,7 @@
 - [A/B: the planner's air pair vs no planner (seed 12189, 12 months)](research-results-ab-20261116T032858-seed12189)
 - [A/B: the planner's air pair vs no planner (seed 24455, 12 months)](research-results-ab-20261116T034443-seed24455)
 - [A/B: the planner's air pair vs no planner (seed 17387, 24 months)](research-results-ab-20261116T041432-seed17387)
+- [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months)](research-results-duel-20261116T074419-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months)](research-results-duel-20261116T082722-seed20208)
