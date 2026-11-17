@@ -2,7 +2,7 @@
 
 A base graphics set that recuts every OpenGFX sprite as a red-black linocut in the owner's SIG
 NIHL style, 32bpp at 1x, 2x and 4x zoom, seamless across tiles, with Kenney's CC0 models
-replacing original assets. Issue [I0079](https://github.com/korczis/OpenTTD/blob/5fca8bab7bbf0941c36a7766be68149e8e44cf8d/.ai/repo/project/issues/I0079.yaml); tool and
+replacing original assets. Issue [I0079](https://github.com/korczis/OpenTTD/blob/62c12fc7c3157f46a536605b462258b9cbd52739/.ai/repo/project/issues/I0079.yaml); tool and
 method in [`tools/research/noirgfx/`](tools-research-noirgfx-README).
 
 The owner asked for every tile in their dark-noir style (strict black / cream / signal red, sharp
@@ -11,13 +11,13 @@ most of the original assets. NoirGFX is a base graphics set built from the OpenG
 every sprite keeps its number, size and offsets and gains 32bpp alternatives at 1x, 2x and 4x.
 Trees are rendered from Kenney models; everything else is restyled from OpenGFX for now.
 
-![In-game, title game, 4x zoom](https://raw.githubusercontent.com/korczis/OpenTTD/5fca8bab7bbf0941c36a7766be68149e8e44cf8d/research/noirgfx/ingame-title-4x.png)
+![In-game, title game, 4x zoom](https://raw.githubusercontent.com/korczis/OpenTTD/62c12fc7c3157f46a536605b462258b9cbd52739/research/noirgfx/ingame-title-4x.png)
 
 *OpenTTD (this fork's master build) running NoirGFX, title game, `screenshot big` (4x).*
 
 | Ground, rail, road and water (offline preview, 4x) | Kenney trees through the renderer (4x) |
 |---|---|
-| ![ground](https://raw.githubusercontent.com/korczis/OpenTTD/5fca8bab7bbf0941c36a7766be68149e8e44cf8d/research/noirgfx/preview-ground-4x.png) | ![trees](https://raw.githubusercontent.com/korczis/OpenTTD/5fca8bab7bbf0941c36a7766be68149e8e44cf8d/research/noirgfx/preview-kenney-trees-4x.png) |
+| ![ground](https://raw.githubusercontent.com/korczis/OpenTTD/62c12fc7c3157f46a536605b462258b9cbd52739/research/noirgfx/preview-ground-4x.png) | ![trees](https://raw.githubusercontent.com/korczis/OpenTTD/62c12fc7c3157f46a536605b462258b9cbd52739/research/noirgfx/preview-kenney-trees-4x.png) |
 
 ## What was built
 
