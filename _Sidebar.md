@@ -236,6 +236,7 @@
 - [Forcing Homebrew LLVM on a current Xcode breaks the build; probe the system compiler first](ai-repo-knowledge-curated-research-cli-keeps-the-system-compiler)
 - [A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis](ai-repo-knowledge-curated-road-stops-and-depots-need-their-entrance-road)
 - [PrismaticAI's rail pathfinder: land, level crossings, bridges and tunnels, each taken only as the game allows it](ai-repo-knowledge-curated-the-bots-rail-pathfinder-lays-plain-track-only)
+- [The planner predicts more profit per vehicle than the running lines earn](ai-repo-knowledge-curated-the-planner-overpredicts-what-a-line-earns)
 - [On 2026-11-15 the fork moved from 317 commits behind upstream to a linear series on top of it](ai-repo-knowledge-curated-upstream-rebase-2026-11-15)
 - [Mesh](ai-repo-mesh-README)
 - [Profiles](ai-repo-profiles-README)

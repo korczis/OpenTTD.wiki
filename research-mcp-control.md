@@ -632,6 +632,34 @@ with 2 bridges, 11 inclines and a level crossing. One passenger pair had no rail
 fell back to air.
 
 
+### What the lines really earn, fed back into the plan
+
+`GET /api/plan?calibrate=1` (`mcp-plan --calibrate`, `src/calibrate.rs`) compares every running line
+with this plan's prediction for it. A line is a pair of stations its vehicles shuttle between
+(`openttd://vehicles`, two `goto_station` orders); its real profit is last year's per vehicle per
+month, counted only for vehicles at least two years old. It is matched to the planner's candidate
+whose ends lie within 12 tiles of both stations, in a mode its vehicles serve, and the prediction is
+that option's `monthly_profit` per vehicle. The median ratio per mode is `calibration.params`; pass it
+back as `params` and the next plan multiplies each mode's predicted income by it (`plan.rs`,
+`cargo.rs`: `calibration.<mode>`, 1 when unmeasured). A line nothing explains is listed with the
+reason. The World page's **Calibrate** shows it, and a row moves the owner's camera to the line.
+
+**A measurement outlives its game.** `mcp-plan --calibrate --record research/calibration.json`, or
+`POST /api/calibration`, adds the reading (when, from where, every measured line) to the tracked store;
+`GET /api/calibration` reads it. Its `params.calibration` is derived from every reading, never typed:
+per mode the median over all recorded lines, plus `default`, the median over every line, for a mode
+nobody measured. Without `default` an unmeasured mode kept factor 1 and won every comparison: on the
+:8800 map the calibrated portfolio swapped two freight lines for three air routes. The bot start
+reads the store when `PRISMATIC_PLAN_CALIBRATION` names it (`research/calibration.json`; `off` or unset:
+the model alone) and says so in the plan's log, so a duel result records which calibration it ran
+with. The duel form's **Calibrated plan** sets it for that duel only (`POST /api/duel` `calibrated`),
+and *Run this again* keeps it. It stays off by default until a duel shows it pays.
+
+First reading, 2026-11-17, the :8800 game (one AI company, 17 years): freight rail 0.5 (three lines:
+0.97, 0.5, 0.2), passenger rail 0.2 (one line), bus 0.11 (two lines); four train lines matched no
+candidate. One vehicle per line, so a small sample; knowledge
+`the-planner-overpredicts-what-a-line-earns`.
+
 ### Transfer yards, proven on the map before any bot builds one
 
 `GET /api/plan?track=N&yards=N` (`mcp-plan --track N --yards N`, `src/yards.rs`) checks where two
@@ -746,7 +774,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/31c824b8aeea2cd6656e0398b5c24412adaee471/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/2500143d734e35ad8e6c4b4e2489b366c8628cae/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
