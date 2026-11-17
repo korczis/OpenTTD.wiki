@@ -791,7 +791,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/d462b375575da3093b29d4ad8b3700ae4f688c39/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/01c6d578bc0b1ef2055fc494b2d7bf92885d8b2e/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
@@ -810,8 +810,9 @@ game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
   approval-gated) and reloads only when the directive carries none; without a `company_id` it
   starts `ai` with them, as the bridge does. Fields beyond the contract's three are not read and
   are named in the answer: `prismatic_api` answers its working alongside (`engine`,
-  `chosen_aggressiveness`, `candidates`), which the contract's `additionalProperties: false`
-  does not allow.
+  `chosen_aggressiveness`, `candidates`), which the contract admits as the directive's own working
+  (its `additionalProperties` is true since 2026-11-17; it was false, and Prismatic's real answer
+  broke it).
 
 `tools/research/mcp-decision-check` proves it on seed 31337: the bot's company in `CompanyOut`,
 both refusals, and a directive in the shape `OpenttdController#decision` answers applied, the
