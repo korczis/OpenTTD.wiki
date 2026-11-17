@@ -10,7 +10,7 @@
 - [COPYING](COPYING)
 - [CREDITS](CREDITS)
 - [GEMINI.md](GEMINI)
-- [OpenTTD — Prismatic research fork](Home)
+- [README](Home)
 - [Open Code Review](REVIEWING)
 - [changelog](changelog)
 - [OpenTTD's known bugs](known-bugs)
