@@ -46,6 +46,7 @@
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
 - [Experiment report:](research-experiment-template)
+- [The public C++ API through MCP and OpenAPI](research-mcp-api)
 - [The MCP catalogue in the in-game console](research-mcp-console)
 - [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control)
 - [The MCP hub: every instance, every operation, every event over one WebSocket](research-mcp-hub)

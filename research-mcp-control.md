@@ -651,7 +651,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/e212fa3527bb87e7554d64e524b47771f349ddec/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/11aa8f41dbf584fa7a98d9b7f4506fae7cc10c2d/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
@@ -753,8 +753,10 @@ kernel (I0041), for routes, profitability and expansion.
 `tools/research/mcp-rhai/target/release/mcp-api-coverage --repo . [--panel URL] [--json] [--report]`
 derives OpenTTD's public API from the sources (the `Commands` enum, the registered console commands,
 the Script API static functions) and checks what the running game exposes through MCP and OpenAPI.
-Rule `project.public-api-is-exposed` requires 100% in every dimension. On 2026-11-15 it reported
-commands 0/146, console 83/86 and Script API 0/660: the rule is not met yet (issue I0036).
+Rule `project.public-api-is-exposed` requires 100% in every dimension. On 2026-11-17: commands
+146/146, Script API 630/630 (`openttd.api.Script<Class>.<Function>`, derived from the build's own
+registration), console 87/90. The surface, how the Script API is counted and the live run are in
+[`mcp-api.md`](research-mcp-api) (issue I0036).
 
 ## Limits
 
