@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `korczis/OpenTTD` is a personal academic research fork (public on GitHub) used as a validation target for the Prismatic platform, not staged for upstream contribution. The full ground rules, the four-kinds-of-change distinction, and the layered validation model (`tools/gate.sh`, `research/`) live in [AGENTS.md](AGENTS) and apply to Claude Code exactly as to any other agent — read that first. This file only adds Claude-specific workflow notes and OpenTTD's own technical reference (build/run/test, architecture, code style) on top.
 
-One concrete example of research-mode work living in this fork: [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/d5dd5fbdabb27063a6b0af87aa4d7a9fc1b09990/src/prismatic_mcp) is an embedded, research-only, compile-gated MCP server (default OFF, requires `OPTION_RESEARCH_INSTRUMENTATION=ON`) — see [`research/prismatic-mcp/README.md`](research-prismatic-mcp-README) for what's actually implemented vs. staged before assuming either.
+One concrete example of research-mode work living in this fork: [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/31c824b8aeea2cd6656e0398b5c24412adaee471/src/prismatic_mcp) is an embedded, research-only, compile-gated MCP server (default OFF, requires `OPTION_RESEARCH_INSTRUMENTATION=ON`) — see [`research/prismatic-mcp/README.md`](research-prismatic-mcp-README) for what's actually implemented vs. staged before assuming either.
 
 ## Research mode: internals, debugging, and instrumentation
 
@@ -162,7 +162,7 @@ Game objects (`Vehicle`, `Station`, `Town`, `Company`, `Order`, ...) live in slo
 - **AI-generated contributions are explicitly against project policy.** From `CONTRIBUTING.md`: issues/PRs that are LLM-generated will be closed, and repeat submitters may be blocked. A human must understand and be able to explain every line of a PR; AI may only be used to proofread text, not to write it. Keep this in mind if this repository's own contribution workflow is ever the subject of a task (vs. using Claude Code as a personal/local dev tool, which is a separate matter from what gets *submitted upstream*).
 - **Docs entry points**: `docs/savegame_format.md`, `docs/linkgraph.md`, `docs/game_coordinator.md`, `docs/admin_network.md`, `docs/logging_and_performance_metrics.md`, `docs/eints.md` (translation workflow — don't hand-edit language files, they're synced from the translator tool).
 
-<!-- majordomus:begin 44d502ffa9f8 f2d9a1017395dba3 -->
+<!-- majordomus:begin dfb7340c1a43 f2d9a1017395dba3 -->
 # CLAUDE.md
 
 Claude Code bootstrap. The repository's provider-neutral AI context lives under
