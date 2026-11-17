@@ -218,6 +218,7 @@
 - [Rewriting history under an active task leaves finish nothing to accept](ai-repo-knowledge-curated-a-history-rewrite-strands-the-active-task)
 - [Bash reads a running script by byte offset: edit it only by appending](ai-repo-knowledge-curated-a-running-bash-script-is-read-by-offset)
 - [A path search in an AI script spends game time: raise the opcode budget and weight the heuristic](ai-repo-knowledge-curated-a-script-path-search-spends-game-time)
+- [A station's name sign takes a click on the tiles beside the station](ai-repo-knowledge-curated-a-station-name-sign-takes-the-click-beside-it)
 - [A task's scope must cover every path its commits touch; finish and the pre-push hook refuse anything outside it](ai-repo-knowledge-curated-a-task-scope-must-cover-every-path-its-commit-touches)
 - [Auto-approve of MCP decisions is switched on only by the owner, never inferred by an agent](ai-repo-knowledge-curated-auto-approve-is-the-owners-switch)
 - [rcon reaches only server console commands, so the bridge steers a company by restarting its AI with new settings](ai-repo-knowledge-curated-bridge-control-is-coarse-ai-restart)
