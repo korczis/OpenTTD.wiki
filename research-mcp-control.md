@@ -206,6 +206,20 @@ time." So an agent measures its own changes by starting a duel through `POST /ap
 visible on `/results`, never through a hidden background run. One duel runs at a time, and each result
 gets its reading.
 
+Asked again (AskUserQuestion, session cd8d20a8-9d79-4332-b63e-b2592beb2cbd, 2026-11-17T21:05Z), while
+the held-game re-measure of own lines ran one ten-year duel after the other:
+
+> The own-lines re-measure is running: ten-year duel A (own_lines=0) is about a quarter done, and B
+> (own_lines=8) starts after it, through the panel, one at a time, about 3.5 h in total. Earlier you
+> answered that I start duels through the panel, one at a time. Two duels from a held game have matched
+> to 0.2% even when run at the same time. Should I speed it up?
+
+Answer: **"Run B alongside A now"**. The option text: "Start B (own_lines=8) now with mcp-duel and the
+same held start, next to A. Both done in about 2 h, but two games share the machine and it does not show
+on /results while running." So the two halves of a paired comparison may run at the same time, both
+from a held game (`PRISMATIC_START_PAUSED=2` for `mcp-duel` run outside the panel). The panel still
+runs one duel at a time.
+
 `mcp-route-check` never posts `/api/duel`, because it starts something and needs no input.
 `mcp-overview-check` checks the pages in a browser: every run is charted, a bar leads to its run, and
 the run's chart follows the measure in the address.
@@ -791,7 +805,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/01c6d578bc0b1ef2055fc494b2d7bf92885d8b2e/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/f26f69baa483f2810e55cfce8634e7c24b1844ed/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
