@@ -150,6 +150,12 @@ OpenAPI, Swagger UI and Rhai:
 - `POST /api/duel` (body checked: months 1 to 240, opponent an AI name)
 - `GET /api/duel`
 
+**Runs side by side.** Tick runs in the table and they are drawn month by month over each other: each
+planned company solid, its rival dashed, one colour per run. The choice is kept in the address
+(`?compare=`), and so is the measure. A line leads to its run. A run's page has **Run this again**:
+the same map, months and opponent, labelled "again: ...". It also links to the comparison. Repeating a
+run is how the spread between two runs of one bot was measured (1.1% on seed 31337).
+
 `mcp-route-check` never posts `/api/duel`, because it starts something and needs no input.
 `mcp-overview-check` checks the pages in a browser: every run is charted, a bar leads to its run, and
 the run's chart follows the measure in the address.
@@ -675,7 +681,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/2850063c02a1f4f7621b11637466ae9d58cd1704/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/dade23691b89b48cf3d1967de783625491031a9a/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
