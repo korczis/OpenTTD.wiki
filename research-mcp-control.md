@@ -641,7 +641,9 @@ month, counted only for vehicles at least two years old. It is matched to the pl
 whose ends lie within 12 tiles of both stations, in a mode its vehicles serve, and the prediction is
 that option's `monthly_profit` per vehicle. The median ratio per mode is `calibration.params`; pass it
 back as `params` and the next plan multiplies each mode's predicted income by it (`plan.rs`,
-`cargo.rs`: `calibration.<mode>`, 1 when unmeasured). A line nothing explains is listed with the
+`cargo.rs`: `calibration.<mode>`, 1 when unmeasured). The factor is a ratio of net profit, so it
+scales income minus running cost; until 2026-11-17 it scaled income alone, which charged the running
+cost a second time (found by an independent review, codex). A line nothing explains is listed with the
 reason. The World page's **Calibrate** shows it, and a row moves the owner's camera to the line.
 
 **A measurement outlives its game.** `mcp-plan --calibrate --record research/calibration.json`, or
@@ -776,7 +778,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/d7f424be57e75b2a016b799bfaacf8379d5d9a68/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/7211c47e112c2ecec9af5533de57691bf8659eb9/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
