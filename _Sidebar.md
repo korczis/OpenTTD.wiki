@@ -113,6 +113,8 @@
 - [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T193920-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T193926-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T193930-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 6 months)](research-results-duel-20261117T195416-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 6 months)](research-results-duel-20261117T195419-seed31337)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 

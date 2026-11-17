@@ -173,6 +173,14 @@ runs in the pre-commit hook (`.ai/repo/policy.yaml` enforcement `scoreboard-on-c
 - `GET /api/scoreboard` (`readme-scoreboard --json`)
 - `POST /api/scoreboard` (rewrites the region, answers the new scoreboard)
 
+**A start every run repeats.** Planning takes minutes of wall clock, so with the game running the
+planned bot and its rival started at ticks that depended on the machine's load: two runs of one bot
+ended 10% apart, the same rival 52% (knowledge `duels-run-side-by-side-are-noisy`). With
+`PRISMATIC_START_PAUSED=N` the panel pauses the game before planning, starts its bot, and unpauses once N
+AI companies exist; the server console founds a company while paused, and its script runs from the
+unpause. The duel form sets 2; run `mcp-duel` by hand with `PRISMATIC_START_PAUSED=2`. The plan log of
+the result records the tick it started at. Two identical runs then differed by 0.2%.
+
 **Bot settings per run.** The duel form, `POST /api/duel` (`bot_settings`) and `mcp-duel --bot-settings`
 take extra settings for the planned bot, e.g. `own_lines=8`: name=value pairs separated by commas, with
 whole values. They go on top of what the panel derives from the plan, so a bot feature gets its A/B
@@ -780,7 +788,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/5705666a13e3960077033b5cd8194b907e50f019/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/4efe3f27ed3efa4ff19d4ced824500e67c09ca1b/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
