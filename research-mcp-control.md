@@ -782,6 +782,41 @@ named nothing would otherwise look understood. Run on the owner's own example it
 `build most_productive`, proposes `fr_from 3, fr_to 18, fr_cargo 7` and leaves three approvals
 waiting.
 
+**Proving the carry-out half.** `tools/research/mcp-carryout-check` drives `build_plan.rhai`
+against a running panel and asserts the four things that half can get wrong. It reads the settings
+the bot declares **strict from the running game** (`/api/bots` -> `running[].settings[].name`, i.e.
+`openttd.ai.list`), the only source that sees the loop-declared `fr2_*`..`fr16_*`, and refuses a
+plan naming anything else. It requires every call to come back `pending approval #<id>`: a call
+that silently succeeded would mean the gate is off, and one that errored would mean the bridge is
+broken, which read identically in the script's output. It requires the `prismatic_mcp approve <id>`
+line for each waiting id, so the operator is never left holding an id without its command. And the
+assertion that makes the check useful without any approval at all: **every one of the bot's live
+setting values is unchanged afterwards**. That is the safety property -- the script proposes and
+stops -- and it is what proves no script or agent approved its own gated changes. It approves and
+denies nothing itself; each run leaves as many pending changes as the sentence proposes, and they
+carry `expires_at_tick` and lapse unapproved.
+
+Two things measured while building it, both worth knowing before reading its output. A find
+sentence is its negative control and must fail (`--text "najdi nejproduktivnejsi les"` exits 1):
+that run is also what exposed an `names: unbound variable` abort under `set -u`, which is why the
+array is declared before the branch rather than inside it -- a check whose failure path has never
+run is unproven. And **identical pending changes collapse onto one approval id** by
+`argument_digest`: a second run that proposed the same `fr_cargo 7` reused approval #4 while the
+two settings whose values differed took fresh ids, so the number of ids waiting is not the number
+of runs times settings. On 2026-11-17, against master 4af99ac7 with 62 settings declared on
+company 0, both controls behaved as described and the positive run passed every check.
+
+openttd-e5's review of the first version found the one gap worth knowing about. The unchanged-value
+assertion compared only the keys present in both reads, so a setting **declared before and missing
+after** -- a restarted bot, a dropped declaration -- read as "unchanged". It now compares the set of
+declared settings as well as the values, and names what vanished, what appeared and what moved; the
+comparison itself is proven in all three directions against crafted snapshots, while the end-to-end
+path for a vanished setting is not exercised (manufacturing it means restarting a bot under a
+running experiment). Two further notes from the same review: a proposal whose value already equals
+the live value makes that assertion trivially true, so the gated-call assertion is what proves the
+gate in that case; and when the panel's full-auto approve switch is on, the gated-call assertion
+fails truthfully but the message has to name the switch, or an owner setting reads as a bridge fault.
+
 `mcp-intent-check` proves the four sentences themselves, driven through `POST /api/console` the
 way the owner types them: that each one is *answered in the console* and not merely over HTTP, that
 the reading names the action, the ordering and the subjects it resolved, and two things nothing
@@ -805,7 +840,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/87d8a228aeb89a9293f617cf2de408325e57f077/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/b9a73229d5d1f0250da9f144c799b9ab015193c0/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 

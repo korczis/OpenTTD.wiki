@@ -118,6 +118,8 @@
 - [Duel in one game: planned bot vs unplanned (seed 31337, 120 months)](research-results-duel-20261117T204135-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 36 months)](research-results-duel-20261117T215303-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 36 months)](research-results-duel-20261117T215310-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T223206-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T223211-seed31337)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
@@ -228,6 +230,7 @@
 - [The widget enums in src/widgets/*_widget.h are generated into the ScriptWindow API, so widgets are appended, never inserted](ai-repo-knowledge-candidates-widget-enums-are-part-of-the-script-api)
 - [Curated notes](ai-repo-knowledge-curated-README)
 - [Rewriting history under an active task leaves finish nothing to accept](ai-repo-knowledge-curated-a-history-rewrite-strands-the-active-task)
+- [In the shared checkout a peer's commit rides every push; whether it goes out is the owner's call](ai-repo-knowledge-curated-a-peer-commit-rides-every-push-of-a-shared-checkout)
 - [Bash reads a running script by byte offset: edit it only by appending](ai-repo-knowledge-curated-a-running-bash-script-is-read-by-offset)
 - [A path search in an AI script spends game time: raise the opcode budget and weight the heuristic](ai-repo-knowledge-curated-a-script-path-search-spends-game-time)
 - [A station's name sign takes a click on the tiles beside the station](ai-repo-knowledge-curated-a-station-name-sign-takes-the-click-beside-it)
