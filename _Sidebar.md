@@ -166,6 +166,7 @@
 - [A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee)
 - [Public servers are played with an unmodified official client; fork features run only on the owner's own servers, on a client built on the same release](ai-repo-adrs-0030-public-servers-are-played-with-an-unmodified-official-client)
 - [The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service)
+- [Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus](ai-repo-adrs-0033-every-panel-event-goes-out-on-zeromq-and-into-a-duckdb-store)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)

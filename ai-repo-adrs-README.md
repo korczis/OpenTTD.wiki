@@ -59,4 +59,5 @@ themselves stay hand-written.
 | [adr-0029](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee) | proposed | A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision |
 | [adr-0030](ai-repo-adrs-0030-public-servers-are-played-with-an-unmodified-official-client) | proposed | Public servers are played with an unmodified official client; fork features run only on the owner's own servers, on a client built on the same release |
 | [adr-0032](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service) | proposed | The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge |
+| [adr-0033](ai-repo-adrs-0033-every-panel-event-goes-out-on-zeromq-and-into-a-duckdb-store) | accepted | Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus |
 <!-- surfaces:end ai-adrs -->
