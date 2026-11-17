@@ -109,6 +109,10 @@
 - [Duel in one game: planned bot vs unplanned (seed 31337, 120 months)](research-results-duel-20261117T180225-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T183356-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T183400-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T193812-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T193920-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T193926-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T193930-seed20208)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
@@ -229,6 +233,7 @@
 - [A check run against :8800 can test an old panel: mcp-e2e moves a new stack to a free port when 8800 is held](ai-repo-knowledge-curated-checks-can-test-an-old-panel-when-a-stack-moves-port)
 - [A dedicated server's console runs one line per select(): lines written together wait in the stream buffer](ai-repo-knowledge-curated-dedicated-console-reads-one-buffered-line-per-select)
 - [The headless research run feeds console commands on stdin after a fixed delay, and a loaded machine can lose them](ai-repo-knowledge-curated-dedicated-server-stdin-startup-race)
+- [Duels run side by side on a loaded machine differ by 10% or more for the same bot](ai-repo-knowledge-curated-duels-run-side-by-side-are-noisy)
 - [A fixed loopback port can belong to another local service; a listener that binds only IPv6 then sends clients elsewhere](ai-repo-knowledge-curated-fixed-loopback-ports-collide)
 - [Every fork commit names the issue it served in a Refs trailer](ai-repo-knowledge-curated-fork-history-carries-issue-trailers)
 - [A default build and its 98/98 tests say nothing about research code; verify with the option ON](ai-repo-knowledge-curated-gated-code-is-invisible-to-a-default-build)
