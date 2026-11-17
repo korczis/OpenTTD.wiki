@@ -628,6 +628,19 @@ lines cost 5-19% more than the straight-line estimate: a 172-tile coal line 15,3
 with 2 bridges, 11 inclines and a level crossing. One passenger pair had no rail route at all and
 fell back to air.
 
+
+### Transfer yards, proven on the map before any bot builds one
+
+`GET /api/plan?track=N&yards=N` (`mcp-plan --track N --yards N`, `src/yards.rs`) checks where two
+priced rail lines meet at one station site whether a second platform beside the first can still
+reach its line. The better line A is laid by AlgoGlyph `track-planning`; every tile it takes (its
+pieces, each bridge and tunnel span, both stations) goes into the track input's `blocked`; then line
+B is laid from a platform one tile beside A's, same axis and exit, on buildable flat land. The
+answer's `yards.pairs` names both lines, the shared end, `proven`, the side, and B's track money from
+the yard against B alone, or, refuted, why each side failed. The World page's **Prove yards** runs it
+(four pairs, about half a minute each) and a row moves the owner's camera to the shared end.
+Yards in the bot were reverted twice (knowledge `the-bots-rail-pathfinder-lays-plain-track-only`);
+this is the proof the knowledge asked for before another try.
 ### Plan before acting: a DAG, then the presses
 
 `POST /api/actionplan {actions, cash?, loan?, max_loan?, loan_step?, company?}` sends the actions
@@ -730,7 +743,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/8a57a453abc6eb2f34b6749201c2158f6795f4f0/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/68cf0d70c4152b9951bba1dba05857c2fbcba961/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
