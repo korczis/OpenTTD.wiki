@@ -646,7 +646,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/32cf9d0f02906b7f959d8f6fbd49ef305bc18f96/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/90cbb65b2567c97b242b7c6b7c721a9191f1bcd1/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
@@ -682,7 +682,7 @@ entry whose owning process is gone is dropped on the next discovery.
 
 | Surface | What it does |
 |---|---|
-| `GET /api/instances`, Rhai `api_instances()` | every registered instance with its role and endpoint, each checked with a live probe (a panel's `/api/status`, a client's MCP `ping`) |
+| `GET /api/instances`, Rhai `api_instances()` | every registered instance with its role and endpoint, each checked with a live probe (a panel's `/api/status`, a client's MCP `ping`), and the Majordomus task it runs under (`supervisor`, set by `mcp-e2e` from the task active in its checkout) |
 | `POST /api/instances/call {name, method, params}`, Rhai `api_instancesCall(...)` | one MCP JSON-RPC call on any instance by name: a panel's dedicated server, a client with its token. A server a panel started announces no token file (the panel holds it); it is listed with `via` (the owning panel, matched by its `mcp` endpoint) and called through that panel |
 | main page, Cluster card | the same list, live, with a link to each instance's own panel |
 | one binary snapshot per stack | `mcp-e2e` copies the binary next to the original (`openttd-e2e-<pid>`) and runs the server and the client from it. A rebuild of the shared build directory then cannot reach a client the supervisor restarts. Before this, the server, still on the old revision, refused every restarted client with "wrong revision" |
