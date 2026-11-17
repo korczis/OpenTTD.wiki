@@ -227,6 +227,7 @@
 - [Under set -o pipefail, `producer | grep -q` reports a match as a failure](ai-repo-knowledge-curated-grep-q-under-pipefail-is-a-false-negative)
 - [-g <file> loads a heightmap, savegame or scenario headlessly; -G is the map-generation random seed](ai-repo-knowledge-curated-heightmap-flag-is-lowercase-g)
 - [On macOS a missing base graphics set hangs every headless run instead of failing it](ai-repo-knowledge-curated-macos-missing-baseset-hangs-headless-runs)
+- [A NewgameOnly setting is refused by the console in a running game: put it in openttd.cfg before the world is made, and read it back](ai-repo-knowledge-curated-newgame-only-settings-are-refused-by-the-console-in-a-running-game)
 - [Forcing Homebrew LLVM on a current Xcode breaks the build; probe the system compiler first](ai-repo-knowledge-curated-research-cli-keeps-the-system-compiler)
 - [A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis](ai-repo-knowledge-curated-road-stops-and-depots-need-their-entrance-road)
 - [PrismaticAI's rail pathfinder: land, level crossings, bridges and tunnels, each taken only as the game allows it](ai-repo-knowledge-curated-the-bots-rail-pathfinder-lays-plain-track-only)
