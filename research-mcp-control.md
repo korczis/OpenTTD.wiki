@@ -522,15 +522,16 @@ line is not handed over blind, and `~` says why a chosen line was passed over. W
 duel's planned company built no train in 36 months. A station site is taken only when its exit
 leads on, the same rule in `sites.rs` and in the bot: ahead or to either side is land or a road.
 
-The bot gets up to eight freight lines, `fr_*` and then `fr2_*` to `fr8_*`, one per producer (it had
-four; after them a 21-year duel left its money idle). They come **in order of score**, and
+The bot gets up to sixteen freight lines, `fr_*` and then `fr2_*` to `fr16_*`, one per producer (it had
+four, then eight; after eight the best 36-month run on seed 31337 held 308074 idle with its loan
+repaid). The lines come **in order of score**, and
 `rail_after` says how many of them score more than the passenger rail pair and are built before it.
 The bot borrows for each line, so the best goes first. On seed 31337 a pair scoring 113003 had been
 built second, ahead of freight lines scoring up to 240547, and the company was a third behind at
 month 24 (duel-20261117T032759). A bot without the setting keeps the old order (pair after the
-first freight line). The bot start
-asks the planner for 30 candidates and prices eight lines of each list, at most two per producer, so
-the priced lines cover as many producers as possible. On seed 20208 that gave five freight lines,
+first freight line). The bot start asks the planner for 40 candidates and prices sixteen lines of each
+list, at most two per producer, so the priced lines cover as many producers as possible. With eight
+priced lines, seed 20208 gave five freight lines,
 two of them for other cargos than coal. The game ignores a setting an AI does not declare, so a
 panel may pass more lines than a bot version takes. It builds the first at once. Each next one is built when its bank balance plus
 loan headroom reach `line_budget` (default 80000). More trains on one single-track line without
@@ -651,7 +652,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/62c12fc7c3157f46a536605b462258b9cbd52739/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/5c04a120acc768fb188c8ec7c18d132261ba7945/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
