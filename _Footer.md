@@ -1,1 +1,1 @@
-Generated from [c38a99691e](https://github.com/korczis/OpenTTD/commit/c38a99691eb2c87347f81884dfe99fc02d29a5c7) by `tools/surfaces/surfaces wiki`. Edit the document in the repository, never this wiki: the next sync overwrites it.
+Generated from [1efab6a732](https://github.com/korczis/OpenTTD/commit/1efab6a732625487dbba6274478bf78c0ac11a2f) by `tools/surfaces/surfaces wiki`. Edit the document in the repository, never this wiki: the next sync overwrites it.

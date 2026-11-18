@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (88)</summary>
+<details><summary><b>research</b> (89)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
@@ -137,6 +137,7 @@
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T011804-seed4242)](research-results-duel-20261118T011804-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012204-seed20208)](research-results-duel-20261118T012204-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012206-seed20208)](research-results-duel-20261118T012206-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 6 months) (duel-20261118T070703-seed31337)](research-results-duel-20261118T070703-seed31337)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
