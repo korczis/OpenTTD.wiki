@@ -10,8 +10,10 @@ panel's table, so OpenAPI, Swagger UI and Rhai reach them. The kinds and payload
 
 ## What it does not do
 
-No decision reads the store yet, and choices are published as prose (`panel.*` `{text}`); ADR 0034
-and milestone `planning-is-generated-from-recorded-history` plan both. The hub's `audit.*` events and
+No decision reads the store yet: each planning decision publishes its choice as a structured
+`plan.*` event beside its prose (I0081; the kinds are one table, `src/panel_events.rs`, listed by
+`GET /api/bus`), and its `inputs.stored` names the fallback it took and the issue of milestone
+`planning-is-generated-from-recorded-history` that adds its query. The hub's `audit.*` events and
 the `game.*` events it derives for panel-less games reach neither the socket nor a store (I0084).
 Prismatic and AlgoGlyph do not subscribe yet (I0085, I0086). Without libduckdb the panel runs with
 "store: off".
@@ -34,7 +36,7 @@ headline: Any process on the machine follows a game live over ZeroMQ, and every 
 summary: One tap on the panel's event bus forwards each event to a loopback ZeroMQ
   PUB socket (topic = kind, envelope prismatic-bus/v1) and to a DuckDB file per instance
   (runs, events, samples), read through /api/db/query, Rhai and the /data page; planning
-  decisions are to read it and publish their choices as plan.* events.
+  decisions publish their choices as plan.* events and are to read it.
 status: draft
 weight: 55
 areas:

@@ -278,7 +278,7 @@
 - [Under the null sound driver no mixer channel is ever freed, so after eight effects every StartSound returns early](ai-repo-knowledge-curated-the-null-sound-driver-never-frees-a-mixer-channel)
 - [Under -v null, work queued with VideoDriver::QueueOnMainThread never runs, so an MCP screenshot writes no file](ai-repo-knowledge-curated-the-null-video-driver-never-drains-the-main-thread-queue)
 - [The owner auto-answers the bot's questions with openttd.view.ask.auto, so no 'Your bot asks' dialog interrupts play](ai-repo-knowledge-curated-the-owner-can-auto-answer-the-bots-questions)
-- [The panel's bus carries game, company, decision, console, news and panel events; samples join it with I0080, and the hub's audit events never reach it](ai-repo-knowledge-curated-the-panel-bus-carries-these-event-kinds)
+- [The panel's bus carries game, company, decision, console, news, panel and plan events from one declared table; the hub's audit events never reach it](ai-repo-knowledge-curated-the-panel-bus-carries-these-event-kinds)
 - [The planner predicts more profit per vehicle than the running lines earn](ai-repo-knowledge-curated-the-planner-overpredicts-what-a-line-earns)
 - [The main toolbar's click and menu tables and its tooltips are indexed by widget id, so a new WID_TN value must be added at the same position everywhere](ai-repo-knowledge-curated-toolbar-dispatch-tables-are-indexed-by-widget-id)
 - [On 2026-11-15 the fork moved from 317 commits behind upstream to a linear series on top of it](ai-repo-knowledge-curated-upstream-rebase-2026-11-15)
