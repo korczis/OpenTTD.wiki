@@ -154,4 +154,4 @@ value is otherwise cached. Example use:
 
 ---
 
-**Linked from 2 document(s):** [Contributing to OpenTTD](CONTRIBUTING) · [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 2 document(s):** [Contributing to OpenTTD](CONTRIBUTING) · [OpenTTD · LLM & agent lab](Home)

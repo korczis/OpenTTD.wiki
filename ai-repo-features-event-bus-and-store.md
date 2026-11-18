@@ -24,7 +24,7 @@ store yet. Prismatic and AlgoGlyph do not subscribe yet (I0085, I0086). Without 
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (16 fields)</summary>

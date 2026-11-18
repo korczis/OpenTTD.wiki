@@ -1196,7 +1196,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/4c34a22004e2f184dac2db49d1ab1b8c0509cb85/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
@@ -1353,4 +1353,4 @@ registration), console 87/87 reachable with 3 gated by the build (`resettile` wi
 
 ---
 
-**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic ↔ OpenTTD bridge — architecture design](research-prismatic-bridge-ARCHITECTURE) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [OpenTTD · LLM & agent lab](Home) · [Prismatic ↔ OpenTTD bridge — architecture design](research-prismatic-bridge-ARCHITECTURE) · [Research / validation layer](research-README)

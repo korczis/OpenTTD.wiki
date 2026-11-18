@@ -134,4 +134,4 @@ Generated from each document's title and first paragraph (`tools/surfaces/surfac
 
 ---
 
-**Linked from 3 document(s):** [AGENTS.md](AGENTS) · [OpenTTD · NoirGFX & agent lab](Home) · [Research-mode tooling](research-tooling)
+**Linked from 3 document(s):** [AGENTS.md](AGENTS) · [OpenTTD · LLM & agent lab](Home) · [Research-mode tooling](research-tooling)

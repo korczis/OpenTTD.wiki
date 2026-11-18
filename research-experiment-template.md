@@ -28,4 +28,4 @@ One of: `PASS` / `FAIL` / `PARTIAL` / `NOT RUN` / `NOT APPLICABLE` — see `rese
 
 ---
 
-**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)
+**Linked from 3 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)

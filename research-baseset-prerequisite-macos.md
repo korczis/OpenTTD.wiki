@@ -67,4 +67,4 @@ Full build + both gate tiers PASS at 98/98 once a base graphics set is present. 
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)

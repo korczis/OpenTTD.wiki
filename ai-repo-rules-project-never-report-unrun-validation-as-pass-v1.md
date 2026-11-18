@@ -22,7 +22,7 @@ ADR 0002, ADR 0005, `research/README.md`, `research/experiment-template.md`.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (10 fields)</summary>

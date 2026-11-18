@@ -155,4 +155,4 @@ rule that exists here and nowhere else is a bug.
 
 ---
 
-**Linked from 4 document(s):** [CLAUDE.md](CLAUDE) · [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)
+**Linked from 4 document(s):** [CLAUDE.md](CLAUDE) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)

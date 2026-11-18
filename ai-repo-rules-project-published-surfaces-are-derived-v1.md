@@ -35,7 +35,7 @@ ADR 0012, `tools/surfaces/README.md`, `.github/workflows/surfaces.yml`, `surface
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (10 fields)</summary>

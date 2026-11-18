@@ -61,8 +61,8 @@ line comparison avoids both problems. The loopback-lockstep variant (server + cl
 stronger tick-exact follow-up if ever needed.
 
 Experiment bundle: `build-research-runs/determinism-ab-20261116/` (manifest.json, summary.md,
-determinism-ab-summary.txt). Harness: [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/determinism-ab).
+determinism-ab-summary.txt). Harness: [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/4c34a22004e2f184dac2db49d1ab1b8c0509cb85/tools/research/determinism-ab).
 
 ---
 
-**Linked from 4 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [OpenTTD · LLM & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

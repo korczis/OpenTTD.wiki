@@ -242,4 +242,4 @@ label is refused with the game's list.
 
 ---
 
-**Linked from 3 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)

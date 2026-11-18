@@ -192,4 +192,4 @@ The project rule `project.published-surfaces-are-derived` states the contract.
 
 ---
 
-**Linked from 3 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 3 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [OpenTTD · LLM & agent lab](Home)

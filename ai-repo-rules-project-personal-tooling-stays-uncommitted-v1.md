@@ -19,7 +19,7 @@ A staged path under one of the four directories blocks the commit.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (10 fields)</summary>

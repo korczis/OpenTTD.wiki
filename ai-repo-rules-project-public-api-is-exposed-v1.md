@@ -52,7 +52,7 @@ validator for it; the check and review enforce it.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (10 fields)</summary>

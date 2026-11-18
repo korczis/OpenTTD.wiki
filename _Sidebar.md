@@ -10,7 +10,7 @@
 - [COPYING](COPYING)
 - [CREDITS](CREDITS)
 - [GEMINI.md](GEMINI)
-- [OpenTTD · NoirGFX & agent lab](Home)
+- [OpenTTD · LLM & agent lab](Home)
 - [Open Code Review](REVIEWING)
 - [changelog](changelog)
 - [OpenTTD's known bugs](known-bugs)

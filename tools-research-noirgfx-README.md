@@ -57,7 +57,7 @@ Needs `uv`, `cmake`, a C++ compiler, `git`, `unzip` and Blender (`brew install -
 5. **Pack.** `.obg` with OpenTTD's checksums (data section only, see `build.py:grf_md5`), OpenGFX's
    GPL-2 licence, a readme, a deterministic tar and `manifest.json`.
 
-All colours, thresholds and the AI prompt live in [`style.toml`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/noirgfx/style.toml); nothing else carries
+All colours, thresholds and the AI prompt live in [`style.toml`](https://github.com/korczis/OpenTTD/blob/4c34a22004e2f184dac2db49d1ab1b8c0509cb85/tools/research/noirgfx/style.toml); nothing else carries
 a number of its own.
 
 ## Limits (v1)
@@ -107,4 +107,4 @@ Both directories are gitignored. Without them `noirgfx build` stops and names th
 
 ---
 
-**Linked from 2 document(s):** [NoirGFX: the SIG NIHL noir base graphics set](research-noirgfx-README) · [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 2 document(s):** [NoirGFX: the SIG NIHL noir base graphics set](research-noirgfx-README) · [OpenTTD · LLM & agent lab](Home)

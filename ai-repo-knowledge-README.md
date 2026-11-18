@@ -14,7 +14,7 @@ rebuildable local product and belongs under `../../local/cache/`.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (11 fields)</summary>

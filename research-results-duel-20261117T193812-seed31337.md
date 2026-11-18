@@ -65,4 +65,4 @@ Both compete for the same towns and industries. Values come from the console's `
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)

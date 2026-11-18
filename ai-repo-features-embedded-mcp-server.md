@@ -13,7 +13,7 @@ arguments themselves (issue I0023), and the read-path determinism A/B has not ru
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (15 fields)</summary>

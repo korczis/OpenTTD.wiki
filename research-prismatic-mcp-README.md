@@ -155,4 +155,4 @@ the approval-gated command path. See `02-threat-model.md` and the ADR.
 
 ---
 
-**Linked from 4 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)

@@ -139,7 +139,7 @@ optional installation of the tool itself and is not repository AI state.
 
 ---
 
-**Linked from 4 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [GEMINI.md](GEMINI) · [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 4 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [GEMINI.md](GEMINI) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (11 fields)</summary>

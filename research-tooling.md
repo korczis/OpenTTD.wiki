@@ -257,4 +257,4 @@ dir captures the exact CMake options, compiler and flags used.
 
 ---
 
-**Linked from 5 document(s):** [19 — Continuation Runbook](research-prismatic-mcp-19-continuation-runbook) · [AGENTS.md](AGENTS) · [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)
+**Linked from 5 document(s):** [19 — Continuation Runbook](research-prismatic-mcp-19-continuation-runbook) · [AGENTS.md](AGENTS) · [OpenTTD · LLM & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

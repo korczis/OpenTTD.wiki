@@ -34,7 +34,7 @@ ADR 0029, ADR 0016, `project.research-code-is-gated-and-labelled`, `project.no-u
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (10 fields)</summary>
