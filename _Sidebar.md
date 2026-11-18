@@ -150,7 +150,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (276)</summary>
+<details><summary><b>.ai</b> (278)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -234,6 +234,7 @@
 - [AIs and the Game Script run only on the server, and the Game Script keeps ticking while the game is paused](ai-repo-knowledge-candidates-scripts-run-only-on-the-server-and-the-game-script-runs-while-paused)
 - [A TextEffectID stored in a game object is per-client view state; game logic must never branch on it](ai-repo-knowledge-candidates-text-effect-ids-are-client-local)
 - [-c makes the file's folder the working-dir search path, the config directory and the personal directory](ai-repo-knowledge-candidates-the-config-flag-moves-the-personal-directory)
+- [The Majordomus blackboard has no write of its own: a process reaches it by announcing on a board as an MCP peer, and on this machine the mesh half is closed](ai-repo-knowledge-candidates-the-majordomus-blackboard-is-written-by-announcing-on-a-board)
 - [Selecting an engine in the purchase window with a cargo filter builds, refits and sells a real vehicle on the local client](ai-repo-knowledge-candidates-the-purchase-window-cost-query-builds-a-real-vehicle)
 - [The YAPF rail segment cost cache is unsaved process state, flushed only through YapfNotifyTrackLayoutChange](ai-repo-knowledge-candidates-the-rail-segment-cost-cache-is-a-process-static)
 - [The network revision check is one function both roles run, so a local override is local: a stock server still rejects a mismatched client](ai-repo-knowledge-candidates-the-revision-check-is-one-function-both-roles-run)
@@ -248,6 +249,7 @@
 - [Every PoolItem::Create must follow a CanAllocateItem for that pool; an assert build checks it, a release build dies with a FatalError when the pool is full](ai-repo-knowledge-curated-a-pool-create-needs-can-allocate-item-first)
 - [Game timers with the same period and priority run in pointer order, so a timer that draws Random() needs a Priority value of its own](ai-repo-knowledge-curated-a-random-timer-needs-its-own-priority)
 - [Bash reads a running script by byte offset: edit it only by appending](ai-repo-knowledge-curated-a-running-bash-script-is-read-by-offset)
+- [While a panel runs, no other process can open its DuckDB store, not even read-only](ai-repo-knowledge-curated-a-running-panels-duckdb-store-is-locked-to-other-processes)
 - [A path search in an AI script spends game time: raise the opcode budget and weight the heuristic](ai-repo-knowledge-curated-a-script-path-search-spends-game-time)
 - [A station's name sign takes a click on the tiles beside the station](ai-repo-knowledge-curated-a-station-name-sign-takes-the-click-beside-it)
 - [A task's scope must cover every path its commits touch; finish and the pre-push hook refuse anything outside it](ai-repo-knowledge-curated-a-task-scope-must-cover-every-path-its-commit-touches)
