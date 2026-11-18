@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (87)</summary>
+<details><summary><b>research</b> (88)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
@@ -82,6 +82,7 @@
 - [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README)
 - [Determinism A/B (I0026) — the read-only MCP path does not perturb the simulation](research-prismatic-mcp-determinism-ab)
 - [Exposure Coverage Matrix](research-prismatic-mcp-exposure-coverage-matrix)
+- [Owner answers: the event bus and the store](research-prismatic-mcp-owner-answers-event-bus)
 - [MCP Spec Compliance Matrix (stable 2025-11-25)](research-prismatic-mcp-spec-compliance-matrix)
 - [A/B: the planner's air pair vs no planner (seed 22311, 12 months)](research-results-ab-20261116T014214-seed22311)
 - [A/B: the planner's air pair vs no planner (seed 27377, 12 months)](research-results-ab-20261116T021622-seed27377)
