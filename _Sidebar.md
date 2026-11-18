@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (89)</summary>
+<details><summary><b>research</b> (95)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
@@ -138,6 +138,12 @@
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012204-seed20208)](research-results-duel-20261118T012204-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012206-seed20208)](research-results-duel-20261118T012206-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 6 months) (duel-20261118T070703-seed31337)](research-results-duel-20261118T070703-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261118T102030-seed31337)](research-results-duel-20261118T102030-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261118T102031-seed31337)](research-results-duel-20261118T102031-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T123135-seed4242)](research-results-duel-20261118T123135-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T123138-seed4242)](research-results-duel-20261118T123138-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143645-seed20208)](research-results-duel-20261118T143645-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143728-seed20208)](research-results-duel-20261118T143728-seed20208)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
@@ -151,7 +157,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (279)</summary>
+<details><summary><b>.ai</b> (280)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -272,6 +278,7 @@
 - [On macOS a missing base graphics set hangs every headless run instead of failing it](ai-repo-knowledge-curated-macos-missing-baseset-hangs-headless-runs)
 - [Every MCP tool is exposed, but about 2% are ever called, and a call counts as covered before its arguments are checked](ai-repo-knowledge-curated-mcp-exercise-coverage-is-two-percent)
 - [A NewgameOnly setting is refused by the console in a running game: put it in openttd.cfg before the world is made, and read it back](ai-repo-knowledge-curated-newgame-only-settings-are-refused-by-the-console-in-a-running-game)
+- [own_lines derived from stored duel outcomes did not beat the constant 8 on three held-start ten-year pairs](ai-repo-knowledge-curated-own-lines-derived-from-stored-duels-did-not-beat-the-constant)
 - [Forcing Homebrew LLVM on a current Xcode breaks the build; probe the system compiler first](ai-repo-knowledge-curated-research-cli-keeps-the-system-compiler)
 - [A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis](ai-repo-knowledge-curated-road-stops-and-depots-need-their-entrance-road)
 - [PrismaticAI's rail pathfinder: land, level crossings, bridges and tunnels, each taken only as the game allows it](ai-repo-knowledge-curated-the-bots-rail-pathfinder-lays-plain-track-only)
