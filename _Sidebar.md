@@ -150,7 +150,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (278)</summary>
+<details><summary><b>.ai</b> (279)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -250,6 +250,7 @@
 - [Game timers with the same period and priority run in pointer order, so a timer that draws Random() needs a Priority value of its own](ai-repo-knowledge-curated-a-random-timer-needs-its-own-priority)
 - [Bash reads a running script by byte offset: edit it only by appending](ai-repo-knowledge-curated-a-running-bash-script-is-read-by-offset)
 - [While a panel runs, no other process can open its DuckDB store, not even read-only](ai-repo-knowledge-curated-a-running-panels-duckdb-store-is-locked-to-other-processes)
+- [When this Mac is over its build limits, mcp-rhai is built and tested on lundra, with the owner's libduckdb in user space](ai-repo-knowledge-curated-a-rust-build-goes-to-lundra-when-this-mac-is-over-its-limits)
 - [A path search in an AI script spends game time: raise the opcode budget and weight the heuristic](ai-repo-knowledge-curated-a-script-path-search-spends-game-time)
 - [A station's name sign takes a click on the tiles beside the station](ai-repo-knowledge-curated-a-station-name-sign-takes-the-click-beside-it)
 - [A task's scope must cover every path its commits touch; finish and the pre-push hook refuse anything outside it](ai-repo-knowledge-curated-a-task-scope-must-cover-every-path-its-commit-touches)
@@ -278,7 +279,7 @@
 - [Under the null sound driver no mixer channel is ever freed, so after eight effects every StartSound returns early](ai-repo-knowledge-curated-the-null-sound-driver-never-frees-a-mixer-channel)
 - [Under -v null, work queued with VideoDriver::QueueOnMainThread never runs, so an MCP screenshot writes no file](ai-repo-knowledge-curated-the-null-video-driver-never-drains-the-main-thread-queue)
 - [The owner auto-answers the bot's questions with openttd.view.ask.auto, so no 'Your bot asks' dialog interrupts play](ai-repo-knowledge-curated-the-owner-can-auto-answer-the-bots-questions)
-- [The panel's bus carries game, company, decision, console, news, panel and plan events from one declared table; the hub's audit events never reach it](ai-repo-knowledge-curated-the-panel-bus-carries-these-event-kinds)
+- [The panel's bus carries game, company, decision, console, news, panel and plan events from one declared table; the hub's own audit and derived game events go to the hub's bus and store](ai-repo-knowledge-curated-the-panel-bus-carries-these-event-kinds)
 - [The planner predicts more profit per vehicle than the running lines earn](ai-repo-knowledge-curated-the-planner-overpredicts-what-a-line-earns)
 - [The main toolbar's click and menu tables and its tooltips are indexed by widget id, so a new WID_TN value must be added at the same position everywhere](ai-repo-knowledge-curated-toolbar-dispatch-tables-are-indexed-by-widget-id)
 - [On 2026-11-15 the fork moved from 317 commits behind upstream to a linear series on top of it](ai-repo-knowledge-curated-upstream-rebase-2026-11-15)

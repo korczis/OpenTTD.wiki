@@ -274,7 +274,9 @@ and `ttd::wait_event(kind, seconds)`.
 ### The event bus on ZeroMQ and the DuckDB store
 
 One tap on the bus (`src/panel_store.rs`, ADR 0033, issue I0080) hands every event, in bus order, to
-two sinks: a ZeroMQ PUB socket and a DuckDB file of this instance. Nothing that publishes an event
+two sinks: a ZeroMQ PUB socket and a DuckDB file of this instance. The sinks themselves
+(`src/bus_sinks.rs`) are shared with the hub, which publishes the events it raises itself on a bus
+and into a store of its own (research/mcp-hub.md, I0084). Nothing that publishes an event
 changed, with one exception: the overview's daily sample lived in its own ring and never reached
 the bus, so the panel now also publishes it as `game.sample`, once per game day. `panel.*` events
 carry only `{text}`; each planning decision also publishes a structured `plan.*` event (below).
@@ -1140,7 +1142,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/4b7e2e8b0a6cb135da470fca0171530affb895ae/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/c38a99691eb2c87347f81884dfe99fc02d29a5c7/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
