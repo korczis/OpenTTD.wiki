@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0029
-kind: adr
-title: A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision
-status: proposed
-date: 2026-11-16
-tags:
-  - research
-  - network
-  - determinism
-related:
-  - file:.ai/repo/adrs/0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa.md
-  - file:.ai/repo/adrs/0004-research-access-to-internals-is-permitted-and-research-code-.md
-  - rule:project.research-code-is-gated-and-labelled
-  - rule:project.no-upstream-interaction
-  - file:src/network/core/network_game_info.cpp
-  - file:research/net-compat.md
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0070
-    - file:src/network/core/network_game_info.cpp
-    - file:src/network/network_server.cpp
----
 
 # 29. A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision
 
@@ -101,3 +76,39 @@ Add a **research-gated, local-only, non-spoofing** acceptance policy over the re
 - Maps: [network](ai-repo-workflows-substrate-network-README),
   [platform and files](ai-repo-workflows-substrate-platform-and-files-README).
 - Knowledge: `a-build-from-a-modified-tree-cannot-join-a-clean-build` (why the mismatch happens).
+
+---
+
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0029
+kind: adr
+title: A research-gated, local-only override accepts a mismatched peer revision for
+  a loopback R&D game, without spoofing the build's own revision
+status: proposed
+date: 2026-11-16
+tags:
+- research
+- network
+- determinism
+related:
+- file:.ai/repo/adrs/0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa.md
+- file:.ai/repo/adrs/0004-research-access-to-internals-is-permitted-and-research-code-.md
+- rule:project.research-code-is-gated-and-labelled
+- rule:project.no-upstream-interaction
+- file:src/network/core/network_game_info.cpp
+- file:research/net-compat.md
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0070
+  - file:src/network/core/network_game_info.cpp
+  - file:src/network/network_server.cpp
+```
+
+</details>

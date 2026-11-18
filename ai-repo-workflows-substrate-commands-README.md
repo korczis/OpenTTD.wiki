@@ -1,22 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.commands
-kind: context
-title: "Commands: the path every player, script and network change to game state takes, its traits, phases and costs"
-description: "Read before adding or changing a command, a Cmd* handler, a DEF_CMD_TRAIT line or any code that calls Command<>::Post or ::Do."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/command.cpp'
-  - 'src/command_func.h'
-  - 'src/command_type.h'
-  - 'src/*_cmd.h'
-  - 'src/*_cmd.cpp'
----
 
 # Commands
 
@@ -149,3 +130,37 @@ they must honour. The wire protocol and script wrappers are owned elsewhere.
   a research guard, verify the effect separately, validate with `tools/gate.sh research`.
 - To allow a command while paused: change its `CommandType` or `IsCommandAllowedWhilePaused`, never
   bypass `InternalPostBefore`.
+
+---
+
+**Linked from 6 document(s):** [Consists, groups and timetables: front-vehicle state, vehicle groups and their statistics, timetables, the build-vehicle window, disasters, effect vehicles and the original engine tables](ai-repo-workflows-substrate-consists-groups-and-timetables-README) · [Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random, strings, containers, debug output, safeguards and threads](ai-repo-workflows-substrate-core-utilities-README) · [Game windows: main window, toolbars, status bar, intro, query and error windows, pickers, smallmap, graphs, company windows, framerate and help](ai-repo-workflows-substrate-game-windows-README) · [Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa) · [Rail, road and infrastructure: rail/road types, track bits, signals and path reservations, waypoints, airports, objects, tile areas](ai-repo-workflows-substrate-rail-road-and-infrastructure-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.commands
+kind: context
+title: 'Commands: the path every player, script and network change to game state takes,
+  its traits, phases and costs'
+description: Read before adding or changing a command, a Cmd* handler, a DEF_CMD_TRAIT
+  line or any code that calls Command<>::Post or ::Do.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/command.cpp
+- src/command_func.h
+- src/command_type.h
+- src/*_cmd.h
+- src/*_cmd.cpp
+```
+
+</details>

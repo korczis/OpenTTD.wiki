@@ -1,29 +1,3 @@
----
-schema: adr/v1
-id: adr-0004
-kind: adr
-title: Research access to internals is permitted, and research code is compile-gated, labelled and removable
-status: proposed
-date: 2026-07-24
-tags:
-  - research
-  - instrumentation
-  - internals
-related:
-  - rule:project.research-code-is-gated-and-labelled
-  - rule:project.game-state-mutates-only-through-commands
-  - file:AGENTS.md
-  - file:cmake/Options.cmake
-  - file:src/console_cmds.cpp
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:00e4f6d53ba020ccfbef3876fed71b511b4560b1
-    - commit:8c4cc4fc322f036c032aa6241073f5f0e20a3b5e
-    - file:AGENTS.md
-    - file:cmake/Options.cmake
-    - file:src/console_cmds.cpp
----
 
 # 4. Research access to internals is permitted, and research code is compile-gated, labelled and removable
 
@@ -68,3 +42,40 @@ of tick, date, vehicle and company counts.
 - A debug-build or instrumented result is never presented as release-build behaviour.
 - Upstream merges touch the gated code: the rebase onto upstream (ADR 0011) is verified by
   building with the option ON, since a default build does not compile it.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0004
+kind: adr
+title: Research access to internals is permitted, and research code is compile-gated,
+  labelled and removable
+status: proposed
+date: 2026-07-24
+tags:
+- research
+- instrumentation
+- internals
+related:
+- rule:project.research-code-is-gated-and-labelled
+- rule:project.game-state-mutates-only-through-commands
+- file:AGENTS.md
+- file:cmake/Options.cmake
+- file:src/console_cmds.cpp
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:00e4f6d53ba020ccfbef3876fed71b511b4560b1
+  - commit:8c4cc4fc322f036c032aa6241073f5f0e20a3b5e
+  - file:AGENTS.md
+  - file:cmake/Options.cmake
+  - file:src/console_cmds.cpp
+```
+
+</details>

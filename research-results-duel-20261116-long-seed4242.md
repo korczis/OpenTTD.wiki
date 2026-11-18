@@ -34,3 +34,7 @@ replacing old trains, more lines once the four are built, and other cargo.
 
 The baseline is still the same bot without a plan. A duel against a strong AI (AdmiralAI or
 SimpleAI, `mcp-duel --opponent`) waits for those AIs to be downloaded.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

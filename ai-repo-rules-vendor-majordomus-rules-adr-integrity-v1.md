@@ -1,23 +1,3 @@
----
-id: majordomus.adr-integrity
-version: 1
-kind: rule
-title: Architecture decision integrity
-description: Every architecture decision the repository holds parses against the decision contract, claims an identity nothing else claims, and every relation and reference it makes resolves.
-statement: A decision is canonical data under the adrs section; it is valid against the decision schema, its identity is unique and fixes its file name, supersession is reciprocal, every reference it makes resolves in both directions of the graph, and a record the tool derived is proposed rather than accepted.
-status: active
-class: blocking
-depends_on: [majordomus.externalise-decisions@1]
-tags: [adrs, records]
-
-x-majordomus:
-  validator: adr
-  category: adr
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [adr-catalogue, adr-propose, adr-traceability]
-  tests: [test/cases/99_adr.sh]
----
 
 # Rationale
 
@@ -36,3 +16,42 @@ A violation is a `FAIL` finding under the category `adr`, naming the file and ev
 # Verification
 
 `mj_validate_adr` decides it, dispatched from `doctor, watch`; `majordomus adr check` runs the same examination on demand and prints its counts. The behavioural case `test/cases/99_adr.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.adr-integrity
+version: 1
+kind: rule
+title: Architecture decision integrity
+description: Every architecture decision the repository holds parses against the decision
+  contract, claims an identity nothing else claims, and every relation and reference
+  it makes resolves.
+statement: A decision is canonical data under the adrs section; it is valid against
+  the decision schema, its identity is unique and fixes its file name, supersession
+  is reciprocal, every reference it makes resolves in both directions of the graph,
+  and a record the tool derived is proposed rather than accepted.
+status: active
+class: blocking
+depends_on:
+- majordomus.externalise-decisions@1
+tags:
+- adrs
+- records
+x-majordomus:
+  validator: adr
+  category: adr
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - adr-catalogue
+  - adr-propose
+  - adr-traceability
+  tests:
+  - test/cases/99_adr.sh
+```
+
+</details>

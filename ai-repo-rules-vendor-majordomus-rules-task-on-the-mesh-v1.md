@@ -1,23 +1,3 @@
----
-id: majordomus.task-on-the-mesh
-version: 1
-kind: rule
-title: A task on a repository whose mesh is enabled works on the mesh
-description: When the repository declares its mesh enabled, an active task's scope is claimed on the mesh — `start` brings the checkout's shared server up and claims it, `check` and `finish` claim it again when a server answers — and a task completed without that claim is refused.
-statement: On a repository whose tracked mesh declaration is enabled, a task is not completed until its scope has been claimed on the mesh as the session task-<id>; partial, blocked, no_match and failed are never refused for it.
-status: active
-class: blocking
-depends_on: []
-tags: [mesh, coordination, session, doctrine]
-
-x-majordomus:
-  validator: task_on_the_mesh
-  category: mesh
-  enforced_by: [check, finish]
-  exit_code: 10
-  claims: []
-  tests: [test/cases/3068_a_task_off_the_mesh_is_refused.sh, test/cases/3067_a_task_is_claimed_on_the_mesh.sh, test/cases/3151_a_task_is_claimed_when_it_starts.sh]
----
 
 # Rationale
 
@@ -49,3 +29,42 @@ the contract is judged, so a server that came up after the task started is all a
 the refusal is recorded like every other, naming this rule. `partial`, `blocked`, `no_match`
 and `failed` are not refused: a worker whose server never came up still has a way out. A
 repository that declares no enabled mesh is not judged at all.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.task-on-the-mesh
+version: 1
+kind: rule
+title: A task on a repository whose mesh is enabled works on the mesh
+description: When the repository declares its mesh enabled, an active task's scope
+  is claimed on the mesh — `start` brings the checkout's shared server up and claims
+  it, `check` and `finish` claim it again when a server answers — and a task completed
+  without that claim is refused.
+statement: On a repository whose tracked mesh declaration is enabled, a task is not
+  completed until its scope has been claimed on the mesh as the session task-<id>;
+  partial, blocked, no_match and failed are never refused for it.
+status: active
+class: blocking
+depends_on: []
+tags:
+- mesh
+- coordination
+- session
+- doctrine
+x-majordomus:
+  validator: task_on_the_mesh
+  category: mesh
+  enforced_by:
+  - check
+  - finish
+  exit_code: 10
+  claims: []
+  tests:
+  - test/cases/3068_a_task_off_the_mesh_is_refused.sh
+  - test/cases/3067_a_task_is_claimed_on_the_mesh.sh
+  - test/cases/3151_a_task_is_claimed_when_it_starts.sh
+```
+
+</details>

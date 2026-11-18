@@ -169,3 +169,7 @@ started right after this one through the panel. Until then, what this run shows:
 | 60 | 2124791 | 20 | 1583936 | 25362 |
 | 84 | 3180834 | 19 | 2785155 | 33372 |
 | 120 | **4811581** | 18 | 4564726 | 39873 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

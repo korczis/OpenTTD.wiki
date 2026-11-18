@@ -1,36 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.platform-and-files
-kind: context
-title: "Platform and files: OS glue, search paths and Subdirectory, tar and file scanning, ini files, the driver registry, crash logs, threads, survey and plugins"
-description: "Read before changing src/os/, file lookup or search paths, the save/load file browser, ini parsing, driver selection, crash handling, thread start-up, the survey or social-integration plugins, or how a headless run finds its files."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/os/**'
-  - 'src/fileio*'
-  - 'src/fios*'
-  - 'src/tar_type.h'
-  - 'src/random_access_file*'
-  - 'src/ini*'
-  - 'src/driver.*'
-  - 'src/crashlog.*'
-  - 'src/cpu.*'
-  - 'src/thread.h'
-  - 'src/progress.*'
-  - 'src/dedicated.cpp'
-  - 'src/library_loader.h'
-  - 'src/provider_manager.h'
-  - 'src/survey.*'
-  - 'src/signature.*'
-  - 'src/social_integration.*'
-  - 'src/screensaver.*'
-  - 'docs/directory_structure.md'
----
 
 # Platform and files
 
@@ -179,3 +146,52 @@ is empty.
 - To add a driver option: read it with `GetDriverParam`/`GetDriverParamInt` in the driver's
   `Start`, document it in the factory description, validate with `tools/gate.sh change`.
 - To change crash reporting: `src/crashlog.cpp` plus each `src/os/*/crashlog_*.cpp`.
+
+---
+
+**Linked from 5 document(s):** [A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee) · [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Platform backends are drivers registered in factories and chosen at runtime, so one binary can run with a window, headless or silent](ai-repo-adrs-0022-platform-backends-are-drivers-registered-in-factories-and-ch) · [Settings: declaration tables, settingsgen, config files, savegame and network sync](ai-repo-workflows-substrate-settings-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.platform-and-files
+kind: context
+title: 'Platform and files: OS glue, search paths and Subdirectory, tar and file scanning,
+  ini files, the driver registry, crash logs, threads, survey and plugins'
+description: Read before changing src/os/, file lookup or search paths, the save/load
+  file browser, ini parsing, driver selection, crash handling, thread start-up, the
+  survey or social-integration plugins, or how a headless run finds its files.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/os/**
+- src/fileio*
+- src/fios*
+- src/tar_type.h
+- src/random_access_file*
+- src/ini*
+- src/driver.*
+- src/crashlog.*
+- src/cpu.*
+- src/thread.h
+- src/progress.*
+- src/dedicated.cpp
+- src/library_loader.h
+- src/provider_manager.h
+- src/survey.*
+- src/signature.*
+- src/social_integration.*
+- src/screensaver.*
+- docs/directory_structure.md
+```
+
+</details>

@@ -75,3 +75,7 @@ three lines and their track. A was at or behind B in months 2 to 17 and ahead in
 | 24 | 120042 | 6 | 13736 |
 | 30 | 259521 | 6 | 17314 |
 | 36 | **330926** | 6 | 21331 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

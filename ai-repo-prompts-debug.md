@@ -1,8 +1,3 @@
----
-name: debug
-description: frame a defect so that the fix is proven, not asserted
-profile: debugging
----
 
 # Frame a defect so that the fix is proven, not asserted
 
@@ -24,3 +19,14 @@ Work in this order and do not skip a step:
 Record any choice a later reader would question with
 `majordomus decision add "<what>" --why "<why>"`. If you are blocked on someone else,
 `majordomus question add "<question>"` and stop; do not guess.
+
+
+<details><summary>Record metadata (3 fields)</summary>
+
+```yaml
+name: debug
+description: frame a defect so that the fix is proven, not asserted
+profile: debugging
+```
+
+</details>

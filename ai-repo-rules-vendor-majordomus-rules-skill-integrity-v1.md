@@ -1,23 +1,3 @@
----
-id: majordomus.skill-integrity
-version: 1
-kind: rule
-title: Skill integrity
-description: Every skill the repository declares parses against the skill contract, names the directory it lives in, carries its sections, describes itself in terms no other skill uses, and every skill or example it refers to exists.
-statement: A skill is canonical data under the skills section; it is valid against the skill schema, its id is its directory, its body carries the sections a reader relies on, its description tells it apart from every other skill, and every reference it makes resolves.
-status: active
-class: blocking
-depends_on: [majordomus.minimum-sufficient-context@1]
-tags: [skills]
-
-x-majordomus:
-  validator: skills
-  category: skill
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [skill-catalogue, skill-check]
-  tests: [test/cases/95_skills.sh]
----
 
 # Rationale
 
@@ -34,3 +14,40 @@ A violation is a `FAIL` finding under the category `skill`, naming the file and 
 # Verification
 
 `mj_validate_skills` decides it, dispatched from `doctor, watch`; `majordomus skills check` runs the same examination on demand and prints its counts. The behavioural case `test/cases/95_skills.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.skill-integrity
+version: 1
+kind: rule
+title: Skill integrity
+description: Every skill the repository declares parses against the skill contract,
+  names the directory it lives in, carries its sections, describes itself in terms
+  no other skill uses, and every skill or example it refers to exists.
+statement: A skill is canonical data under the skills section; it is valid against
+  the skill schema, its id is its directory, its body carries the sections a reader
+  relies on, its description tells it apart from every other skill, and every reference
+  it makes resolves.
+status: active
+class: blocking
+depends_on:
+- majordomus.minimum-sufficient-context@1
+tags:
+- skills
+x-majordomus:
+  validator: skills
+  category: skill
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - skill-catalogue
+  - skill-check
+  tests:
+  - test/cases/95_skills.sh
+```
+
+</details>

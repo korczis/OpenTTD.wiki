@@ -49,3 +49,7 @@ value of 85220, the highest of the runs so far. A rerun with the fixed baseline 
 | 10 | 1950-11-10 | 1 | -518 | 100000 | 0 | 0 |
 | 11 | 1950-12-11 | 1 | -711 | 100000 | 0 | 0 |
 | 12 | 1951-01-11 | 1 | -903 | 100000 | 0 | 0 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

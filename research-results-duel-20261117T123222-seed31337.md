@@ -88,3 +88,7 @@ conditions.
 | 24 | 112586 | 9 | 169778 | 7 |
 | 30 | 169626 | 11 | 272994 | 7 |
 | 36 | 265599 | 13 | **368425** | 7 |
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

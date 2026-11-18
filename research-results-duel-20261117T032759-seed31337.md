@@ -77,3 +77,7 @@ plan's order and was built on borrowed money ahead of three freight lines, so th
 A repaid its whole loan by month 30 and held 266065 in money at month 36. Within 36 months the
 passenger line earned less than the freight lines it delayed. For the planner, this suggests ordering
 the lines by return rather than taking a passenger pair second. That would be its own A/B.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

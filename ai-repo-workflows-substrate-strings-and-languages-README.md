@@ -1,30 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.strings-and-languages
-kind: context
-title: "Strings and languages: english.txt, strgen, StringID and parameters, plurals, genders and cases, translations, text input and currencies"
-description: "Read before adding or changing a player-facing string, a string parameter or control code, strgen, a language file, the language loader, a text box, autocompletion or a currency."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/lang/**'
-  - 'src/strgen/**'
-  - 'src/string*'
-  - 'src/language.h'
-  - 'src/textbuf*'
-  - 'src/currency*'
-  - 'src/autocompletion.*'
-  - 'src/table/strgen_tables.h'
-  - 'src/table/control_codes.h'
-  - 'src/table/unicode.h'
-  - 'src/saveload/strings_sl.cpp'
-  - 'src/tests/string_func.cpp'
-  - 'docs/eints.md'
----
 
 # Strings and languages
 
@@ -177,3 +150,46 @@ is empty.
   game options window, validate with `tools/gate.sh change`.
 - To debug "(invalid parameter)" output: count the commands in the English string against the
   caller's `MakeParameters`, remembering each `{STRINGn}` consumes n+1.
+
+---
+
+**Linked from 6 document(s):** [Build and packaging: CMake options, add_files source lists, generated sources, version stamping, compilers, packaging and the fork's build profiles](ai-repo-workflows-substrate-build-and-packaging-README) · [GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console](ai-repo-workflows-substrate-gui-and-console-README) · [Player-facing text is compiled from english.txt by strgen, and translations arrive from eints and are never edited by hand](ai-repo-adrs-0020-player-facing-text-is-compiled-from-english-txt-by-strgen-an) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite](ai-repo-workflows-substrate-scripting-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.strings-and-languages
+kind: context
+title: 'Strings and languages: english.txt, strgen, StringID and parameters, plurals,
+  genders and cases, translations, text input and currencies'
+description: Read before adding or changing a player-facing string, a string parameter
+  or control code, strgen, a language file, the language loader, a text box, autocompletion
+  or a currency.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/lang/**
+- src/strgen/**
+- src/string*
+- src/language.h
+- src/textbuf*
+- src/currency*
+- src/autocompletion.*
+- src/table/strgen_tables.h
+- src/table/control_codes.h
+- src/table/unicode.h
+- src/saveload/strings_sl.cpp
+- src/tests/string_func.cpp
+- docs/eints.md
+```
+
+</details>

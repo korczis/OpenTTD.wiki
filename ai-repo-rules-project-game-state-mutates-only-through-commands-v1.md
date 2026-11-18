@@ -1,15 +1,3 @@
----
-id: project.game-state-mutates-only-through-commands
-version: 1
-kind: rule
-title: Game state changes only through the command system, research hooks included
-description: OpenTTD multiplayer is deterministic lockstep. Every mutation of persistent game state is a registered command (Command<>::Post), run in test and execute passes; a research hook, an MCP tool or a bridge never writes a pool directly.
-statement: Change vehicles, companies, map tiles or any other persistent game state only through a registered command issued with Command<>::Post, never by writing a pool from a research hook, the MCP server or any other side channel.
-status: active
-class: blocking
-depends_on: [project.research-code-is-gated-and-labelled@1]
-tags: [determinism, command-system, research, mcp]
----
 
 # Rationale
 
@@ -35,3 +23,34 @@ A mutation outside a command handler blocks the change.
 
 ADR 0008, `src/command.cpp`, `src/command_type.h`, `CLAUDE.md` (The command system is the
 core invariant).
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.game-state-mutates-only-through-commands
+version: 1
+kind: rule
+title: Game state changes only through the command system, research hooks included
+description: OpenTTD multiplayer is deterministic lockstep. Every mutation of persistent
+  game state is a registered command (Command<>::Post), run in test and execute passes;
+  a research hook, an MCP tool or a bridge never writes a pool directly.
+statement: Change vehicles, companies, map tiles or any other persistent game state
+  only through a registered command issued with Command<>::Post, never by writing
+  a pool from a research hook, the MCP server or any other side channel.
+status: active
+class: blocking
+depends_on:
+- project.research-code-is-gated-and-labelled@1
+tags:
+- determinism
+- command-system
+- research
+- mcp
+```
+
+</details>

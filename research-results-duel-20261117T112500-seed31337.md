@@ -97,3 +97,7 @@ lower than the bot can reach.
 **Next limit:** from month 24 the plan was used up. A repaid its loan by month 30 and held 529983 at
 month 36. The next gain is more lines than the panel hands over (it found 13 freight lines with
 distinct producers), or a second plan once the first is built.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

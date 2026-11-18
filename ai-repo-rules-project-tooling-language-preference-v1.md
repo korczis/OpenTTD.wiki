@@ -1,15 +1,3 @@
----
-id: project.tooling-language-preference
-version: 1
-kind: rule
-title: New research tooling is written in Rhai, then Rust, then C++, then C, in that order of preference
-description: The owner's order of preference for this fork's own tooling. Extension and behaviour go in Rhai scripts over a Rust host; hosts, servers and tools are Rust; C++ only inside OpenTTD itself (src/), behind the research gates; C only where OpenTTD needs it. Python and shell remain for existing glue and are not where new capability goes.
-statement: Write new extension logic in Rhai, new hosts and tools in Rust, change OpenTTD itself in C++, and reach for C only where OpenTTD requires it; do not grow new capability in Python or shell.
-status: active
-class: advisory
-depends_on: []
-tags: [tooling, language, rhai, rust]
----
 
 # Rationale
 
@@ -31,3 +19,36 @@ Rust host (`tools/research/mcp-rhai`, binary `mcp-panel`) and removed it.
 # Failure behaviour
 
 Advisory: a reviewer reports new capability written in a less preferred language.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.tooling-language-preference
+version: 1
+kind: rule
+title: New research tooling is written in Rhai, then Rust, then C++, then C, in that
+  order of preference
+description: The owner's order of preference for this fork's own tooling. Extension
+  and behaviour go in Rhai scripts over a Rust host; hosts, servers and tools are
+  Rust; C++ only inside OpenTTD itself (src/), behind the research gates; C only where
+  OpenTTD needs it. Python and shell remain for existing glue and are not where new
+  capability goes.
+statement: Write new extension logic in Rhai, new hosts and tools in Rust, change
+  OpenTTD itself in C++, and reach for C only where OpenTTD requires it; do not grow
+  new capability in Python or shell.
+status: active
+class: advisory
+depends_on: []
+tags:
+- tooling
+- language
+- rhai
+- rust
+```
+
+</details>

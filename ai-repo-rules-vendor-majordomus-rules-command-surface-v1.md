@@ -1,23 +1,3 @@
----
-id: majordomus.command-surface
-version: 1
-kind: rule
-title: The command surface is declared and reconciled
-description: Every command the binary dispatches is described by the shipped registry, every command the registry declares public is dispatched, and a command is public exactly when the usage text lists it.
-statement: The command registry is authority for what a command means and the dispatcher for what runs; neither derives from the other, and doctor refuses a command present in one and absent from the other, in either direction.
-status: active
-class: blocking
-depends_on: [majordomus.define-done-first@1]
-tags: [command, surface]
-
-x-majordomus:
-  validator: command_surface
-  category: command
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [command-surface]
-  tests: [test/cases/30_command_registry.sh]
----
 
 # Rationale
 
@@ -46,3 +26,39 @@ exits 10. Under `watch` the same violation is reported as drift and the command 
 case `test/cases/30_command_registry.sh` proves it, `test/cases/35_future_command.sh` proves
 that a command added to the dispatcher alone is refused by every surface that owes it
 something, and CI runs both.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.command-surface
+version: 1
+kind: rule
+title: The command surface is declared and reconciled
+description: Every command the binary dispatches is described by the shipped registry,
+  every command the registry declares public is dispatched, and a command is public
+  exactly when the usage text lists it.
+statement: The command registry is authority for what a command means and the dispatcher
+  for what runs; neither derives from the other, and doctor refuses a command present
+  in one and absent from the other, in either direction.
+status: active
+class: blocking
+depends_on:
+- majordomus.define-done-first@1
+tags:
+- command
+- surface
+x-majordomus:
+  validator: command_surface
+  category: command
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - command-surface
+  tests:
+  - test/cases/30_command_registry.sh
+```
+
+</details>

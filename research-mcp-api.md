@@ -58,3 +58,7 @@ Seen live on seed 31337 (2026-11-17): 630 tools; `ScriptTown.GetPopulation [0]` 
 `ScriptTown.SetName [0, "Prismatic City"]` in test mode answers `true` and the town keeps its
 name; with `execute` it waits for approval, and once approved it is posted (`EXECUTED_UNVERIFIED` on
 the dedicated server) and `ScriptTown.GetName [0]` reads back "Prismatic City".
+
+---
+
+**Linked from 3 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

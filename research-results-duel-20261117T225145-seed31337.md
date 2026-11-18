@@ -166,3 +166,7 @@ before held starts (duel-20261117T180225) ended at 4356412, 2.8% lower.
 | 60 | 2018649 | 14 | 43115 |
 | 84 | 3003986 | 14 | 58393 |
 | 120 | **4479471** | 14 | 79076 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

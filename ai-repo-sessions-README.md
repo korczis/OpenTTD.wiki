@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.sessions
-kind: context
-title: Session records
-description: One immutable record per closed execution episode, derived from git and the ledger and shared with every surface.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Session records
 
@@ -132,3 +119,26 @@ can query it. The checkout-local half — the open session, the working contexts
 keeps its own caps in the policy where it has them, because those grow without bound and
 nothing reads them after the fact. The working contexts have no cap, for the reason the
 prompt archive has none: nothing else can reconstruct one.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.sessions
+kind: context
+title: Session records
+description: One immutable record per closed execution episode, derived from git and
+  the ledger and shared with every surface.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

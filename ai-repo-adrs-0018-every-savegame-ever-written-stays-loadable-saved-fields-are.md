@@ -1,30 +1,3 @@
----
-schema: adr/v1
-id: adr-0018
-kind: adr
-title: Every savegame ever written stays loadable: saved fields are gated by SaveLoadVersion and old layouts are converted after load
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - saveload
-  - compatibility
-related:
-  - file:.ai/repo/workflows/substrate/saveload/README.md
-  - file:.ai/repo/workflows/substrate/settings/README.md
-  - file:.ai/repo/workflows/substrate/newgrf/README.md
-  - rule:project.savegame-fields-are-version-gated
-  - file:src/saveload/saveload.h
-  - file:src/saveload/afterload.cpp
-  - file:docs/savegame_format.md
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/saveload/saveload.h
-    - file:src/saveload/afterload.cpp
-    - file:docs/savegame_format.md
-    - issue:I0066
----
 
 # 18. Every savegame ever written stays loadable: saved fields are gated by SaveLoadVersion and old layouts are converted after load
 
@@ -66,3 +39,41 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
   research build's savegames load in a default build. Anything an experiment needs across a
   reload belongs in the research manifest, not the savegame.
 - Map: [saveload](ai-repo-workflows-substrate-saveload-README).
+
+---
+
+**Linked from 5 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Settings: declaration tables, settingsgen, config files, savegame and network sync](ai-repo-workflows-substrate-settings-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0018
+kind: adr
+title: 'Every savegame ever written stays loadable: saved fields are gated by SaveLoadVersion
+  and old layouts are converted after load'
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- saveload
+- compatibility
+related:
+- file:.ai/repo/workflows/substrate/saveload/README.md
+- file:.ai/repo/workflows/substrate/settings/README.md
+- file:.ai/repo/workflows/substrate/newgrf/README.md
+- rule:project.savegame-fields-are-version-gated
+- file:src/saveload/saveload.h
+- file:src/saveload/afterload.cpp
+- file:docs/savegame_format.md
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/saveload/saveload.h
+  - file:src/saveload/afterload.cpp
+  - file:docs/savegame_format.md
+  - issue:I0066
+```
+
+</details>

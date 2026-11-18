@@ -1,19 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.saveload
-kind: context
-title: "Saveload: savegame chunks, field tables, versions, compat and after-load conversion"
-description: "Read before adding, changing or removing anything that is written to a savegame, or touching chunk handlers, SaveLoadVersion or AfterLoadGame."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/saveload/**'
-  - 'docs/savegame_format.md'
----
 
 # Saveload
 
@@ -132,3 +116,33 @@ savegames, pointer fix-up and `AfterLoadGame` conversion. Also the TTD/TTO old l
 - To find which chunk owns a value: `git grep -n 'SLE_OBJECT_ADDRESS(<Type>' -- src/saveload`.
 - To inspect a savegame's format: `docs/savegame_format.md`, then
   `src/saveload/saveload.cpp:DoLoad`.
+
+---
+
+**Linked from 8 document(s):** [Consists, groups and timetables: front-vehicle state, vehicle groups and their statistics, timetables, the build-vehicle window, disasters, effect vehicles and the original engine tables](ai-repo-workflows-substrate-consists-groups-and-timetables-README) · [Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random, strings, containers, debug output, safeguards and threads](ai-repo-workflows-substrate-core-utilities-README) · [Every savegame ever written stays loadable: saved fields are gated by SaveLoadVersion and old layouts are converted after load](ai-repo-adrs-0018-every-savegame-ever-written-stays-loadable-saved-fields-are) · [Game objects live in typed pools addressed by strong IDs, never by persistent pointers](ai-repo-adrs-0017-game-objects-live-in-typed-pools-addressed-by-strong-ids-nev) · [Goals, story, news and history: GS goals, story pages and league tables, the news queue, signs, cheats, the gamelog and highscores](ai-repo-workflows-substrate-goals-story-news-and-history-README) · [Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame](ai-repo-workflows-substrate-original-data-and-game-init-README) · [Strings and languages: english.txt, strgen, StringID and parameters, plurals, genders and cases, translations, text input and currencies](ai-repo-workflows-substrate-strings-and-languages-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.saveload
+kind: context
+title: 'Saveload: savegame chunks, field tables, versions, compat and after-load conversion'
+description: Read before adding, changing or removing anything that is written to
+  a savegame, or touching chunk handlers, SaveLoadVersion or AfterLoadGame.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/saveload/**
+- docs/savegame_format.md
+```
+
+</details>

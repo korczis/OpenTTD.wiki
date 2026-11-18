@@ -1,15 +1,3 @@
----
-id: project.never-report-unrun-validation-as-pass
-version: 1
-kind: rule
-title: A validation step that did not run is reported as NOT RUN, and an ambiguous result is not a pass
-description: The fork's reports use the fail-closed taxonomy of research/README.md (PASS, FAIL, PARTIAL, NOT RUN, NOT APPLICABLE), with the exact commands and exit statuses that ran.
-statement: Report every validation layer with the command that ran and its exit status, mark a layer that did not run as NOT RUN, and never round PARTIAL or ambiguous up to PASS.
-status: active
-class: blocking
-depends_on: []
-tags: [validation, reporting, evidence]
----
 
 # Rationale
 
@@ -31,3 +19,33 @@ A claim without the command behind it is withdrawn and the step is reported as N
 # Related
 
 ADR 0002, ADR 0005, `research/README.md`, `research/experiment-template.md`.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.never-report-unrun-validation-as-pass
+version: 1
+kind: rule
+title: A validation step that did not run is reported as NOT RUN, and an ambiguous
+  result is not a pass
+description: The fork's reports use the fail-closed taxonomy of research/README.md
+  (PASS, FAIL, PARTIAL, NOT RUN, NOT APPLICABLE), with the exact commands and exit
+  statuses that ran.
+statement: Report every validation layer with the command that ran and its exit status,
+  mark a layer that did not run as NOT RUN, and never round PARTIAL or ambiguous up
+  to PASS.
+status: active
+class: blocking
+depends_on: []
+tags:
+- validation
+- reporting
+- evidence
+```
+
+</details>

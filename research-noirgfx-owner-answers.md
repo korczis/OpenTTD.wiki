@@ -54,3 +54,7 @@ Recorded as `cancelled: true` on `.ai/repo/project/intents/the-game-wears-the-ow
 
 Already so: `noirgfx.obg` carries `fallback = 1`, so OpenTTD's automatic choice is OpenGFX, and the
 owner's `openttd.cfg` names OpenGFX.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

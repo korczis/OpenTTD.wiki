@@ -1,33 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.towns-industries-stations
-kind: context
-title: "Towns, industries, stations and cargo: who produces, who holds and who moves cargo"
-description: "Read before changing towns, industries, stations, road stops, cargo packets, cargo monitors or subsidies."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/town*'
-  - 'src/house*'
-  - 'src/industry*'
-  - 'src/cargo*'
-  - 'src/source_type.h'
-  - 'src/station*'
-  - 'src/base_station_base.h'
-  - 'src/roadstop*'
-  - 'src/subsidy*'
-  - 'src/cachecheck.cpp'
-  - 'src/saveload/town_sl.cpp'
-  - 'src/saveload/industry_sl.cpp'
-  - 'src/saveload/station_sl.cpp'
-  - 'src/saveload/cargopacket_sl.cpp'
-  - 'src/saveload/cargomonitor_sl.cpp'
-  - 'src/saveload/subsidy_sl.cpp'
----
 
 # Towns, industries, stations and cargo
 
@@ -111,3 +81,48 @@ vehicles load and unload it in `src/economy.cpp` (payment itself is the economy 
 - To change town growth: start at `src/town_cmd.cpp:GrowTown` and `src/town_cmd.cpp:UpdateTownGrowth`; validate with the `Town` regression section.
 - To change industry production: start at `src/industry_cmd.cpp:ProduceIndustryGoods` and `src/industry_cmd.cpp:ChangeIndustryProduction`; keep the `Random()` call order.
 - To add a subsidy rule: start at `src/subsidy.cpp:FindSubsidyCargoDestination` and `src/subsidy.cpp:CheckSubsidised`; validate with `PrintSubsidy` output in the regression.
+
+---
+
+**Linked from 5 document(s):** [Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame](ai-repo-workflows-substrate-original-data-and-game-init-README) · [Rail, road and infrastructure: rail/road types, track bits, signals and path reservations, waypoints, airports, objects, tile areas](ai-repo-workflows-substrate-rail-road-and-infrastructure-README) · [Strings and languages: english.txt, strgen, StringID and parameters, plurals, genders and cases, translations, text input and currencies](ai-repo-workflows-substrate-strings-and-languages-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README) · [World generation: GenerateWorld phases, TGP and the original generator, heightmaps, seeds, the scenario editor](ai-repo-workflows-substrate-world-generation-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.towns-industries-stations
+kind: context
+title: 'Towns, industries, stations and cargo: who produces, who holds and who moves
+  cargo'
+description: Read before changing towns, industries, stations, road stops, cargo packets,
+  cargo monitors or subsidies.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/town*
+- src/house*
+- src/industry*
+- src/cargo*
+- src/source_type.h
+- src/station*
+- src/base_station_base.h
+- src/roadstop*
+- src/subsidy*
+- src/cachecheck.cpp
+- src/saveload/town_sl.cpp
+- src/saveload/industry_sl.cpp
+- src/saveload/station_sl.cpp
+- src/saveload/cargopacket_sl.cpp
+- src/saveload/cargomonitor_sl.cpp
+- src/saveload/subsidy_sl.cpp
+```
+
+</details>

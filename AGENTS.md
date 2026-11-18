@@ -33,7 +33,7 @@ Upstream's own contribution process — `CONTRIBUTING.md`, the PR template, the 
 
 ## Validation layers
 
-One entry point, three build/test tiers of increasing cost, plus a reporting layer:
+One entry point, four build/test tiers of increasing cost, plus a reporting layer:
 
 | Tier | Entry point | Cost | Purpose |
 |---|---|---|---|
@@ -152,3 +152,7 @@ A `.majordomus/` directory, if one exists, is an optional installation of the to
 repository context. Do not duplicate shared rules into this file: it is generated, and a
 rule that exists here and nowhere else is a bug.
 <!-- majordomus:end -->
+
+---
+
+**Linked from 4 document(s):** [CLAUDE.md](CLAUDE) · [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)

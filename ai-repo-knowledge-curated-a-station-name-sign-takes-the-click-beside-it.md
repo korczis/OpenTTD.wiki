@@ -1,25 +1,3 @@
----
-schema: knowledge/v1
-id: a-station-name-sign-takes-the-click-beside-it
-kind: knowledge
-class: lesson
-title: "A station's name sign takes a click on the tiles beside the station"
-description: "When a person-like player (mcp-human) clicks a tile next to an existing station (a second platform, a depot) and nothing happens and the game says nothing."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [mcp-human, gui, station, yard, click]
-route: project
-provenance:
-  origin: authored
-  derived_from:
-    - file:tools/research/mcp-human/src/rail.rs
-    - file:tools/research/mcp-human/src/play.rs
-    - file:research/mcp-human.md
-relations:
-  - type: relates_to
-    target: file:.ai/repo/knowledge/curated/the-bots-rail-pathfinder-lays-plain-track-only.md
----
 
 # Lesson
 
@@ -37,3 +15,37 @@ impossible: validate it on the server (`openttd.decision.validate` with the comm
 arguments), and if it would succeed, hide station names (Options menu, "station names displayed"),
 re-arm the tool, click, and show the names again. `mcp-human` does this on its third try for
 stations (`rail.rs` `build_rail_station`) and on its second for depots (`play.rs` `open_depot`).
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-station-name-sign-takes-the-click-beside-it
+kind: knowledge
+class: lesson
+title: A station's name sign takes a click on the tiles beside the station
+description: When a person-like player (mcp-human) clicks a tile next to an existing
+  station (a second platform, a depot) and nothing happens and the game says nothing.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- mcp-human
+- gui
+- station
+- yard
+- click
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - file:tools/research/mcp-human/src/rail.rs
+  - file:tools/research/mcp-human/src/play.rs
+  - file:research/mcp-human.md
+relations:
+- type: relates_to
+  target: file:.ai/repo/knowledge/curated/the-bots-rail-pathfinder-lays-plain-track-only.md
+```
+
+</details>

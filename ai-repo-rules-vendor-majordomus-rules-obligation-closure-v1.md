@@ -1,24 +1,3 @@
----
-id: majordomus.obligation-closure
-version: 1
-kind: rule
-title: Obligation closure
-description: A task that declares obligations reaches the outcome completed only when each one is established by the tool or has evidence, and that evidence still describes the tree or the commit it was taken over.
-statement: A task owes what its `requires` declares; an obligation whose fact the tool can establish is settled live at HEAD and neither needs nor accepts a recorded line, every other obligation is discharged by a recorded piece of evidence naming the command that produced it, and evidence taken over inputs that have since changed, or at a commit the branch has since left, no longer discharges anything.
-status: active
-class: blocking
-depends_on: [majordomus.verification-integrity@1]
-tags: [tasks, evidence, completion]
-
-x-majordomus:
-  validator: obligations
-  category: obligation
-  policy_key: obligations_met
-  enforced_by: [check, finish]
-  exit_code: 10
-  claims: [obligation-closure]
-  tests: [test/cases/103_obligations.sh]
----
 
 # Rationale
 
@@ -83,3 +62,43 @@ establish or record it again. `finish` exits 10 and writes nothing.
 
 `mj_validate_obligations` decides it, dispatched from `check, finish`. The behavioural case
 `test/cases/103_obligations.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.obligation-closure
+version: 1
+kind: rule
+title: Obligation closure
+description: A task that declares obligations reaches the outcome completed only when
+  each one is established by the tool or has evidence, and that evidence still describes
+  the tree or the commit it was taken over.
+statement: A task owes what its `requires` declares; an obligation whose fact the
+  tool can establish is settled live at HEAD and neither needs nor accepts a recorded
+  line, every other obligation is discharged by a recorded piece of evidence naming
+  the command that produced it, and evidence taken over inputs that have since changed,
+  or at a commit the branch has since left, no longer discharges anything.
+status: active
+class: blocking
+depends_on:
+- majordomus.verification-integrity@1
+tags:
+- tasks
+- evidence
+- completion
+x-majordomus:
+  validator: obligations
+  category: obligation
+  policy_key: obligations_met
+  enforced_by:
+  - check
+  - finish
+  exit_code: 10
+  claims:
+  - obligation-closure
+  tests:
+  - test/cases/103_obligations.sh
+```
+
+</details>

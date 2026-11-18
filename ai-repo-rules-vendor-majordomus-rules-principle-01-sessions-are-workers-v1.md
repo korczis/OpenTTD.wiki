@@ -1,15 +1,3 @@
----
-id: majordomus.sessions-are-workers
-version: 1
-kind: rule
-title: Sessions are workers, not memory
-description: Durable state lives in records the repository keeps, never in a conversation.
-statement: Treat every session as a worker that reads state from records and writes state to records; nothing that only a conversation remembers is state.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,23 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.sessions-are-workers
+version: 1
+kind: rule
+title: Sessions are workers, not memory
+description: Durable state lives in records the repository keeps, never in a conversation.
+statement: Treat every session as a worker that reads state from records and writes
+  state to records; nothing that only a conversation remembers is state.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

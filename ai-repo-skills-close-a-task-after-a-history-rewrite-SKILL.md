@@ -1,20 +1,3 @@
----
-schema: skill/v1
-id: close-a-task-after-a-history-rewrite
-version: 1
-title: Close a task after a history rewrite
-description: End a Majordomus task whose recorded head a rebase or filter-branch removed from the history, without bypassing a hook.
-status: draft
-tags: [majordomus, history, lifecycle, push]
-related: [derive-the-ai-layer-from-history]
-inputs:
-  - an active task whose `majordomus check` reports "diverged from recorded head"
-  - the owner's explicit approval of the rewrite and of the force-push
-outputs:
-  - the task closed as handed_over with a derived handover
-  - the owner's choice recorded as a decision, the blocking question resolved
-  - the rewritten branch pushed with --force-with-lease and every hook run
----
 
 # Purpose
 
@@ -48,3 +31,32 @@ to escape any other refusal.
 
 A handover file under `.ai/local/state/handovers/`, a decision entry naming the owner's answer, no
 unresolved question for the task, and the remote branch at the rewritten head.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+schema: skill/v1
+id: close-a-task-after-a-history-rewrite
+version: 1
+title: Close a task after a history rewrite
+description: End a Majordomus task whose recorded head a rebase or filter-branch removed
+  from the history, without bypassing a hook.
+status: draft
+tags:
+- majordomus
+- history
+- lifecycle
+- push
+related:
+- derive-the-ai-layer-from-history
+inputs:
+- an active task whose `majordomus check` reports "diverged from recorded head"
+- the owner's explicit approval of the rewrite and of the force-push
+outputs:
+- the task closed as handed_over with a derived handover
+- the owner's choice recorded as a decision, the blocking question resolved
+- the rewritten branch pushed with --force-with-lease and every hook run
+```
+
+</details>

@@ -1,23 +1,3 @@
----
-schema: knowledge/v1
-id: road-stops-and-depots-need-their-entrance-road
-kind: knowledge
-class: lesson
-title: "A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis"
-description: "When a bot, a Rhai script or an MCP caller builds a road station, a road depot, a rail depot or a train station."
-status: verified
-epistemics: observed
-date: 2026-11-15
-tags: [script-api, road, rail, depot, station, orientation, bot]
-about: src/script/api/script_road.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0043
-    - file:src/script/api/script_road.cpp
-    - file:src/script/api/script_road.hpp
----
 
 # Lesson
 
@@ -48,3 +28,38 @@ up with the track that reaches it.
   `StraightRoadFront`, `BuildBusStopNear`, `BuildDepotNear`. Observed live on 2026-11-15: every stop
   built as drive-through, depots connected with buses leaving them, and a 26-tile intercity road
   served by 4 buses.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: road-stops-and-depots-need-their-entrance-road
+kind: knowledge
+class: lesson
+title: A road depot or bay stop faces its front tile but is not connected to it; drive-through
+  stops run along the road's axis
+description: When a bot, a Rhai script or an MCP caller builds a road station, a road
+  depot, a rail depot or a train station.
+status: verified
+epistemics: observed
+date: 2026-11-15
+tags:
+- script-api
+- road
+- rail
+- depot
+- station
+- orientation
+- bot
+about: src/script/api/script_road.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0043
+  - file:src/script/api/script_road.cpp
+  - file:src/script/api/script_road.hpp
+```
+
+</details>

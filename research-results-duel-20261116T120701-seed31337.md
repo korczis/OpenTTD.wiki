@@ -84,3 +84,7 @@ What made the margin smaller here:
 
 Next levers: bridges in the bot; refuse a line whose built length exceeds the priced route by
 far, or re-price it with the built length; a line_budget that keeps the loan lower.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

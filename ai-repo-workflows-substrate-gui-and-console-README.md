@@ -1,30 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.gui-and-console
-kind: context
-title: "GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console"
-description: "Read before adding or changing a window, a widget tree, viewport behaviour, a hotkey or a console command, or when a feature must also work on a dedicated server."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/window*'
-  - 'src/widget.cpp'
-  - 'src/widget_type.h'
-  - 'src/widgets/**'
-  - 'src/viewport*'
-  - 'src/tilehighlight_*'
-  - 'src/hotkeys.*'
-  - 'src/console*'
-  - 'src/dropdown*'
-  - 'src/screenshot.cpp'
-  - 'src/screenshot.h'
-  - 'src/video/dedicated_v.*'
-  - 'src/video/null_v.*'
----
 
 # GUI and console
 
@@ -109,3 +82,45 @@ changes game state only by posting commands.
 - To make a GUI action change the game: start at `src/command_func.h:Post`, pass a registered `Cc*` callback for follow-up; validate in single player and, if it matters, a two-process network game.
 - To add a console command: start at `src/console_cmds.cpp:IConsoleStdLibRegister`, choose a hook, keep it read-only or route mutation through `Post`; validate with `tools/gate.sh change` (or `research` when gated) and a `-D` run that feeds the command on stdin.
 - To move the camera or highlight a tile programmatically: start at `src/viewport.cpp:ScrollMainWindowToTile` and `src/viewport.cpp:SetRedErrorSquare` / `_thd` (`src/tilehighlight_type.h:TileHighlightData`); validate in a GUI build, as the dedicated build draws nothing.
+
+---
+
+**Linked from 5 document(s):** [Consists, groups and timetables: front-vehicle state, vehicle groups and their statistics, timetables, the build-vehicle window, disasters, effect vehicles and the original engine tables](ai-repo-workflows-substrate-consists-groups-and-timetables-README) · [Game windows: main window, toolbars, status bar, intro, query and error windows, pickers, smallmap, graphs, company windows, framerate and help](ai-repo-workflows-substrate-game-windows-README) · [Goals, story, news and history: GS goals, story pages and league tables, the news queue, signs, cheats, the gamelog and highscores](ai-repo-workflows-substrate-goals-story-news-and-history-README) · [Graphics and sprites: blitters, sprite cache and loaders, zoom, palette animation, dirty-rect redraw, fonts, text layout and base sets](ai-repo-workflows-substrate-graphics-and-sprites-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.gui-and-console
+kind: context
+title: 'GUI and console: windows, widgets, viewport, input, hotkeys and the in-game
+  console'
+description: Read before adding or changing a window, a widget tree, viewport behaviour,
+  a hotkey or a console command, or when a feature must also work on a dedicated server.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/window*
+- src/widget.cpp
+- src/widget_type.h
+- src/widgets/**
+- src/viewport*
+- src/tilehighlight_*
+- src/hotkeys.*
+- src/console*
+- src/dropdown*
+- src/screenshot.cpp
+- src/screenshot.h
+- src/video/dedicated_v.*
+- src/video/null_v.*
+```
+
+</details>

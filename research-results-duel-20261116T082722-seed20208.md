@@ -64,3 +64,7 @@ spent its money on stations it removed and on buses, and ended at value 1.
 Fixed in the bridge repository (2e3f116, `rail.nut` `PieceFits`): a corner piece goes wherever the
 game's `GetRailFoundation` fits it, and both exits are checked against their stations. On this
 seed the bot then built the coal line, 181 tiles, with a 5-car train. The duel is rerun with the fix.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

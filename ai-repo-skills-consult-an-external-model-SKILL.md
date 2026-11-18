@@ -1,19 +1,3 @@
----
-schema: skill/v1
-id: consult-an-external-model
-version: 1
-title: Consult an external model with derived context, and verify what it says
-description: Ask another model (ChatGPT through codex, or any provider) a question about this repository with the context the layer resolves for the paths involved, judge its citations mechanically, and record only what was verified in the source.
-status: draft
-tags: [consultation, review, evidence, knowledge]
-related: [load-focused-context-for-a-change, derive-the-ai-layer-from-history]
-inputs:
-  - a question, and the repository paths it is about
-  - a reachable provider (CONSULT_CMD, codex or llm)
-outputs:
-  - a local consultation record under .ai/local/cache/consultations/ with its reference check
-  - for each finding verified in the source, a knowledge candidate, an ADR amendment or an issue; nothing for the rest
----
 
 # Purpose
 
@@ -56,3 +40,35 @@ never a record until a worker has verified it in the source.
 
 The consultation record path, the count of cited and unresolved references, and for each finding:
 verified-and-recorded (with the record), rejected (with the evidence), or left open (with why).
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+schema: skill/v1
+id: consult-an-external-model
+version: 1
+title: Consult an external model with derived context, and verify what it says
+description: Ask another model (ChatGPT through codex, or any provider) a question
+  about this repository with the context the layer resolves for the paths involved,
+  judge its citations mechanically, and record only what was verified in the source.
+status: draft
+tags:
+- consultation
+- review
+- evidence
+- knowledge
+related:
+- load-focused-context-for-a-change
+- derive-the-ai-layer-from-history
+inputs:
+- a question, and the repository paths it is about
+- a reachable provider (CONSULT_CMD, codex or llm)
+outputs:
+- a local consultation record under .ai/local/cache/consultations/ with its reference
+  check
+- for each finding verified in the source, a knowledge candidate, an ADR amendment
+  or an issue; nothing for the rest
+```
+
+</details>

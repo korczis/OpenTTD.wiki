@@ -1,22 +1,3 @@
----
-schema: adr/v1
-id: adr-0015
-kind: adr
-title: The fork does not run upstream's CI workflows on push; Pages deploys from Surfaces alone
-status: proposed
-date: 2026-11-16
-tags:
-  - ci
-  - pages
-  - fork
-provenance:
-  origin: authored
-  derived_from:
-    - file:.ai/repo/adrs/0001-this-fork-is-a-private-research-target-and-never-interacts-w.md
-    - file:.ai/repo/adrs/0002-validation-runs-in-three-cost-tiers-behind-one-gate-script-a.md
-    - file:.ai/repo/adrs/0012-every-published-surface-is-derived-from-tracked-markdown-git.md
-    - issue:I0019
----
 
 # 15. The fork does not run upstream's CI workflows on push; Pages deploys from Surfaces alone
 
@@ -56,3 +37,33 @@ it can also be started by hand (`gh workflow run surfaces.yml -R korczis/OpenTTD
   (ADR 0011) does not re-enable them, because the state lives on GitHub, not in the files.
 - Pages deploys again on every push to master, and a session that wants a deploy right away can
   dispatch `Surfaces`.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (8 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0015
+kind: adr
+title: The fork does not run upstream's CI workflows on push; Pages deploys from Surfaces
+  alone
+status: proposed
+date: 2026-11-16
+tags:
+- ci
+- pages
+- fork
+provenance:
+  origin: authored
+  derived_from:
+  - file:.ai/repo/adrs/0001-this-fork-is-a-private-research-target-and-never-interacts-w.md
+  - file:.ai/repo/adrs/0002-validation-runs-in-three-cost-tiers-behind-one-gate-script-a.md
+  - file:.ai/repo/adrs/0012-every-published-surface-is-derived-from-tracked-markdown-git.md
+  - issue:I0019
+```
+
+</details>

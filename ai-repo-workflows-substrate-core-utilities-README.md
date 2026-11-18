@@ -1,23 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.core-utilities
-kind: context
-title: "Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random, strings, containers, debug output, safeguards and threads"
-description: "Read before changing src/core/ or src/misc/, adding a pool or strong ID type, drawing random numbers, adding Debug() output, starting a thread, or including a C function safeguards.h bans."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/core/**'
-  - 'src/misc/**'
-  - 'src/stdafx.h'
-  - 'src/safeguards.h'
-  - 'src/debug*'
-  - 'src/thread.h'
----
 
 # Core utilities
 
@@ -181,3 +161,39 @@ is included first by every translation unit, `src/safeguards.h` last; `src/debug
   game loop; `InteractiveRandom()` for anything local.
 - To parse text or numbers: `StringConsumer` / `ParseInteger`, never `atoi`/`sscanf`; add a case to
   `src/tests/string_consumer.cpp`.
+
+---
+
+**Linked from 8 document(s):** [Game objects live in typed pools addressed by strong IDs, never by persistent pointers](ai-repo-adrs-0017-game-objects-live-in-typed-pools-addressed-by-strong-ids-nev) · [Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa) · [Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame](ai-repo-workflows-substrate-original-data-and-game-init-README) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Third-party code: vendored fmt, nlohmann json, monocypher, Catch2, md5, ICU scriptrun, OpenGL headers and the social integration API, their licences and build](ai-repo-workflows-substrate-third-party-README) · [Unit tests: the Catch2 openttd_test binary, its ctest registration, mocks, coverage and gate tiers](ai-repo-workflows-substrate-unit-tests-README) · [Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF](ai-repo-workflows-substrate-vehicles-and-pathfinding-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.core-utilities
+kind: context
+title: 'Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random,
+  strings, containers, debug output, safeguards and threads'
+description: Read before changing src/core/ or src/misc/, adding a pool or strong
+  ID type, drawing random numbers, adding Debug() output, starting a thread, or including
+  a C function safeguards.h bans.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/core/**
+- src/misc/**
+- src/stdafx.h
+- src/safeguards.h
+- src/debug*
+- src/thread.h
+```
+
+</details>

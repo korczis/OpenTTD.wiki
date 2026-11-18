@@ -1,26 +1,3 @@
----
-schema: knowledge/v1
-id: the-null-sound-driver-never-frees-a-mixer-channel
-kind: knowledge
-class: fact
-title: "Under the null sound driver no mixer channel is ever freed, so after eight effects every StartSound returns early"
-description: "When instrumenting or counting sound effects in a headless (-s null) research or regression run."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [sound-and-music, research]
-about: src/mixer.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/mixer.cpp
-    - file:src/sound.cpp
-    - file:src/sound/null_s.h
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/sound-and-music/README.md
----
 
 # Statement
 
@@ -44,3 +21,36 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - MxMixSamples is called only from real drivers' callbacks (cocoa_s.cpp:40, sdl3_s.cpp:39, win32_s.cpp:52, xaudio2_s.cpp:70, allegro_s.cpp:37); MxInitialize likewise only from those drivers.
 - src/sound/null_s.h:18 SoundDriver_Null::Start returns nullopt and does nothing else.
 - src/mixer.cpp:175 MxAllocateChannel returns nullptr when no channel is free; src/sound.cpp:111-112 StartSound returns on nullptr.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: the-null-sound-driver-never-frees-a-mixer-channel
+kind: knowledge
+class: fact
+title: Under the null sound driver no mixer channel is ever freed, so after eight
+  effects every StartSound returns early
+description: When instrumenting or counting sound effects in a headless (-s null)
+  research or regression run.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- sound-and-music
+- research
+about: src/mixer.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/mixer.cpp
+  - file:src/sound.cpp
+  - file:src/sound/null_s.h
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/sound-and-music/README.md
+```
+
+</details>

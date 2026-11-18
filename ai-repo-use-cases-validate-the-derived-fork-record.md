@@ -1,17 +1,3 @@
----
-id: validate-the-derived-fork-record
-kind: use-case
-title: 'Prove the record derived from the fork history still holds together'
-summary: 'Run the knowledge and skill validators over the layer derived from the commits and confirm every reference resolves.'
-category: knowledge
-status: active
-target: advisory
-weight: 20
-actors: [agent, reviewer]
-difficulty: intermediate
-commands: [knowledge, skills]
-applications: [govern-a-research-fork-of-a-large-codebase]
----
 
 # Situation
 
@@ -56,3 +42,29 @@ commands, because `plan start` and `adr propose` write. Run them on their own af
 
 After a rebase, the derived record either still holds or names the record that broke. The skill
 `derive-the-ai-layer-from-history` fixes what it names.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+id: validate-the-derived-fork-record
+kind: use-case
+title: Prove the record derived from the fork history still holds together
+summary: Run the knowledge and skill validators over the layer derived from the commits
+  and confirm every reference resolves.
+category: knowledge
+status: active
+target: advisory
+weight: 20
+actors:
+- agent
+- reviewer
+difficulty: intermediate
+commands:
+- knowledge
+- skills
+applications:
+- govern-a-research-fork-of-a-large-codebase
+```
+
+</details>

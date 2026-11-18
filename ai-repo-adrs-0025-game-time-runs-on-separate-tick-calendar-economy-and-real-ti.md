@@ -1,29 +1,3 @@
----
-schema: adr/v1
-id: adr-0025
-kind: adr
-title: Game time runs on separate tick, calendar, economy and real-time timers, and periodic work subscribes to the one that matches its meaning
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - timers
-  - core-loop
-related:
-  - file:.ai/repo/workflows/substrate/core-loop/README.md
-  - file:.ai/repo/workflows/substrate/economy-and-companies/README.md
-  - file:.ai/repo/workflows/substrate/consists-groups-and-timetables/README.md
-  - file:src/timer/timer_game_economy.h
-  - file:src/timer/timer_game_calendar.h
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/timer/timer_game_economy.h
-    - file:src/timer/timer_game_calendar.h
-    - file:src/timer/timer_game_realtime.h
-    - file:src/timer/timer_game_tick.h
-    - issue:I0066
----
 
 # 25. Game time runs on separate tick, calendar, economy and real-time timers, and periodic work subscribes to the one that matches its meaning
 
@@ -60,3 +34,40 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 - Research measurements state which clock they sample and record the timekeeping mode.
 - Map: [core loop](ai-repo-workflows-substrate-core-loop-README).
+
+---
+
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Economy and companies: money, prices, inflation, loans, bankruptcy, mergers and cargodist](ai-repo-workflows-substrate-economy-and-companies-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0025
+kind: adr
+title: Game time runs on separate tick, calendar, economy and real-time timers, and
+  periodic work subscribes to the one that matches its meaning
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- timers
+- core-loop
+related:
+- file:.ai/repo/workflows/substrate/core-loop/README.md
+- file:.ai/repo/workflows/substrate/economy-and-companies/README.md
+- file:.ai/repo/workflows/substrate/consists-groups-and-timetables/README.md
+- file:src/timer/timer_game_economy.h
+- file:src/timer/timer_game_calendar.h
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/timer/timer_game_economy.h
+  - file:src/timer/timer_game_calendar.h
+  - file:src/timer/timer_game_realtime.h
+  - file:src/timer/timer_game_tick.h
+  - issue:I0066
+```
+
+</details>

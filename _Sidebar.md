@@ -1,6 +1,6 @@
 **[OpenTTD](https://github.com/korczis/OpenTTD)** · [site](https://korczis.github.io/OpenTTD/)
 
-**/**
+<details open><summary><b>/</b> (12)</summary>
 
 - [AGENTS.md](AGENTS)
 - [CLAUDE.md](CLAUDE)
@@ -10,12 +10,14 @@
 - [COPYING](COPYING)
 - [CREDITS](CREDITS)
 - [GEMINI.md](GEMINI)
-- [README](Home)
+- [OpenTTD · NoirGFX & agent lab](Home)
 - [Open Code Review](REVIEWING)
 - [changelog](changelog)
 - [OpenTTD's known bugs](known-bugs)
 
-**docs**
+</details>
+
+<details><summary><b>docs</b> (15)</summary>
 
 - [OpenTTD's admin network](docs-admin_network)
 - [How to compile lang files (OpenTTD and strgen)](docs-compiling_lang_files)
@@ -33,15 +35,21 @@
 - [OpenTTD's Savegame Format](docs-savegame_format)
 - [OpenTTD's Symbol Server](docs-symbol_server)
 
-**media**
+</details>
+
+<details><summary><b>media</b> (1)</summary>
 
 - [OpenTTD TrueType font](media-baseset-OpenTTD-font)
 
-**os**
+</details>
+
+<details><summary><b>os</b> (1)</summary>
 
 - [README](os-emscripten-README)
 
-**research**
+</details>
+
+<details><summary><b>research</b> (83)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
@@ -82,58 +90,62 @@
 - [A/B: the planner's air pair vs no planner (seed 17387, 24 months)](research-results-ab-20261116T041432-seed17387)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
-- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months)](research-results-duel-20261116T074419-seed20208)
-- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months)](research-results-duel-20261116T082722-seed20208)
-- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months)](research-results-duel-20261116T093032-seed20208)
-- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months)](research-results-duel-20261116T112842-seed20208)
-- [Duel in one game: planned vs unplanned bot (seed 31337, 36 months)](research-results-duel-20261116T120701-seed31337)
-- [Duel in one game: planned vs unplanned bot (seed 31337, 36 months)](research-results-duel-20261116T130634-seed31337)
+- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
+- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T082722-seed20208)](research-results-duel-20261116T082722-seed20208)
+- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T093032-seed20208)](research-results-duel-20261116T093032-seed20208)
+- [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T112842-seed20208)](research-results-duel-20261116T112842-seed20208)
+- [Duel in one game: planned vs unplanned bot (seed 31337, 36 months) (duel-20261116T120701-seed31337)](research-results-duel-20261116T120701-seed31337)
+- [Duel in one game: planned vs unplanned bot (seed 31337, 36 months) (duel-20261116T130634-seed31337)](research-results-duel-20261116T130634-seed31337)
 - [Duel in one game: planned vs unplanned bot (seed 4242, 36 months)](research-results-duel-20261116T134442-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months)](research-results-duel-20261116T230748-seed4242)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261116T235622-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T003624-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T012840-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T020835-seed20208)
-- [Duel in one game: planned bot vs unplanned (seed 4242, 36 months)](research-results-duel-20261117T020835-seed4242)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T024703-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T032759-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T041705-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T045857-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T053732-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T061717-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T100202-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T112500-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T123222-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T131347-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months)](research-results-duel-20261117T155736-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months)](research-results-duel-20261117T180225-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T183356-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T183400-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T193812-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T193920-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T193926-seed20208)
-- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T193930-seed20208)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 6 months)](research-results-duel-20261117T195416-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 6 months)](research-results-duel-20261117T195419-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months)](research-results-duel-20261117T204135-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 4242, 36 months)](research-results-duel-20261117T215303-seed4242)
-- [Duel in one game: planned bot vs unplanned (seed 4242, 36 months)](research-results-duel-20261117T215310-seed4242)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T223206-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months)](research-results-duel-20261117T223211-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months)](research-results-duel-20261117T225145-seed31337)
-- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T231417-seed20208)
-- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months)](research-results-duel-20261117T231419-seed20208)
-- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months)](research-results-duel-20261117T234725-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261116T235622-seed31337)](research-results-duel-20261116T235622-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T003624-seed31337)](research-results-duel-20261117T003624-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T012840-seed31337)](research-results-duel-20261117T012840-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261117T020835-seed20208)](research-results-duel-20261117T020835-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 36 months) (duel-20261117T020835-seed4242)](research-results-duel-20261117T020835-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T024703-seed31337)](research-results-duel-20261117T024703-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T032759-seed31337)](research-results-duel-20261117T032759-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T041705-seed31337)](research-results-duel-20261117T041705-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T045857-seed31337)](research-results-duel-20261117T045857-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T053732-seed31337)](research-results-duel-20261117T053732-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T061717-seed31337)](research-results-duel-20261117T061717-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T100202-seed31337)](research-results-duel-20261117T100202-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T112500-seed31337)](research-results-duel-20261117T112500-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T123222-seed31337)](research-results-duel-20261117T123222-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T131347-seed31337)](research-results-duel-20261117T131347-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261117T155736-seed31337)](research-results-duel-20261117T155736-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261117T180225-seed31337)](research-results-duel-20261117T180225-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T183356-seed31337)](research-results-duel-20261117T183356-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T183400-seed31337)](research-results-duel-20261117T183400-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T193812-seed31337)](research-results-duel-20261117T193812-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T193920-seed31337)](research-results-duel-20261117T193920-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261117T193926-seed20208)](research-results-duel-20261117T193926-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261117T193930-seed20208)](research-results-duel-20261117T193930-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 6 months) (duel-20261117T195416-seed31337)](research-results-duel-20261117T195416-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 6 months) (duel-20261117T195419-seed31337)](research-results-duel-20261117T195419-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261117T204135-seed31337)](research-results-duel-20261117T204135-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 36 months) (duel-20261117T215303-seed4242)](research-results-duel-20261117T215303-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 36 months) (duel-20261117T215310-seed4242)](research-results-duel-20261117T215310-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T223206-seed31337)](research-results-duel-20261117T223206-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T223211-seed31337)](research-results-duel-20261117T223211-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261117T225145-seed31337)](research-results-duel-20261117T225145-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261117T231417-seed20208)](research-results-duel-20261117T231417-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261117T231419-seed20208)](research-results-duel-20261117T231419-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261117T234725-seed31337)](research-results-duel-20261117T234725-seed31337)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
-**tools**
+</details>
+
+<details><summary><b>tools</b> (3)</summary>
 
 - [tools/knowledge — source references in the AI layer](tools-knowledge-README)
 - [noirgfx](tools-research-noirgfx-README)
 - [Published surfaces](tools-surfaces-README)
 
-**.ai**
+</details>
+
+<details><summary><b>.ai</b> (271)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -152,9 +164,9 @@
 - [Every OpenTTD process may run its own MCP server, and its view tools act on the local viewport only, with no command and no approval](ai-repo-adrs-0013-every-openttd-process-may-run-its-own-mcp-server-and-its-vie)
 - [Interface input from an agent is armed per process by the owner and yields to the owner's mouse, and every action it causes is an ordinary client command](ai-repo-adrs-0014-interface-input-from-an-agent-is-armed-per-process-by-the-ow)
 - [The fork does not run upstream's CI workflows on push; Pages deploys from Surfaces alone](ai-repo-adrs-0015-the-fork-does-not-run-upstream-s-ci-workflows-on-push-pages)
-- [0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa)
+- [Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa)
 - [Game objects live in typed pools addressed by strong IDs, never by persistent pointers](ai-repo-adrs-0017-game-objects-live-in-typed-pools-addressed-by-strong-ids-nev)
-- [0018-every-savegame-ever-written-stays-loadable-saved-fields-are-](ai-repo-adrs-0018-every-savegame-ever-written-stays-loadable-saved-fields-are)
+- [Every savegame ever written stays loadable: saved fields are gated by SaveLoadVersion and old layouts are converted after load](ai-repo-adrs-0018-every-savegame-ever-written-stays-loadable-saved-fields-are)
 - [Settings are declared once in ini tables that settingsgen compiles into the tables used by the config file, the savegame, the GUI and network sync](ai-repo-adrs-0019-settings-are-declared-once-in-ini-tables-that-settingsgen-co)
 - [Player-facing text is compiled from english.txt by strgen, and translations arrive from eints and are never edited by hand](ai-repo-adrs-0020-player-facing-text-is-compiled-from-english-txt-by-strgen-an)
 - [AI and Game Scripts run in embedded Squirrel against a generated API, and old API versions are kept through compatibility scripts](ai-repo-adrs-0021-ai-and-game-scripts-run-in-embedded-squirrel-against-a-gener)
@@ -162,7 +174,7 @@
 - [The map is a flat array of tiles whose behaviour is dispatched by tile type through a table of tile procedures](ai-repo-adrs-0023-the-map-is-a-flat-array-of-tiles-whose-behaviour-is-dispatch)
 - [The cargodist link graph is computed in background threads and joined at a fixed economy date, pausing the game rather than joining late](ai-repo-adrs-0024-the-cargodist-link-graph-is-computed-in-background-threads-a)
 - [Game time runs on separate tick, calendar, economy and real-time timers, and periodic work subscribes to the one that matches its meaning](ai-repo-adrs-0025-game-time-runs-on-separate-tick-calendar-economy-and-real-ti)
-- [Pathfinding is YAPF, an A* framework composed at compile time from policy templates and specialised per vehicle type](ai-repo-adrs-0026-pathfinding-is-yapf-an-a-framework-composed-at-compile-time)
+- [Pathfinding is YAPF, an A framework composed at compile time from policy templates and specialised per vehicle type](ai-repo-adrs-0026-pathfinding-is-yapf-an-a-framework-composed-at-compile-time)
 - [CMake is the only build system, and every directory declares its sources with add_files under explicit conditions](ai-repo-adrs-0027-cmake-is-the-only-build-system-and-every-directory-declares)
 - [Graphics, sounds and music come from replaceable base sets and NewGRFs, and the engine ships no proprietary data](ai-repo-adrs-0028-graphics-sounds-and-music-come-from-replaceable-base-sets-an)
 - [A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee)
@@ -183,7 +195,7 @@
 - [Supervised AI layer derived from the fork's history](ai-repo-features-supervised-ai-layer)
 - [Knowledge](ai-repo-knowledge-README)
 - [Candidate records](ai-repo-knowledge-candidates-README)
-- [A binary built from a modified work tree carries -m<hash> and is refused by a server of the same commit built clean (-g<hash>)](ai-repo-knowledge-candidates-a-build-from-a-modified-tree-cannot-join-a-clean-build)
+- [A binary built from a modified work tree carries -m and is refused by a server of the same commit built clean (-g)](ai-repo-knowledge-candidates-a-build-from-a-modified-tree-cannot-join-a-clean-build)
 - [A command handler draws Random() only in its execute pass; a draw in the test pass shifts the shared stream and desyncs](ai-repo-knowledge-candidates-a-command-test-pass-must-not-draw-random)
 - [Changing a setting from the console in a research run rewrites the user's openttd.cfg unless the run was started with -x](ai-repo-knowledge-candidates-a-console-setting-change-rewrites-the-users-config)
 - [A disaster vehicle's dest_tile holds an IndustryID (airplane, helicopter) or a VehicleID (small UFO) once it has a target](ai-repo-knowledge-candidates-a-disaster-dest-tile-can-hold-an-industry-or-vehicle-id)
@@ -205,7 +217,7 @@
 - [Cargo delivery income reaches company money when the vehicle leaves the station, not when it unloads](ai-repo-knowledge-candidates-delivery-income-is-booked-when-the-vehicle-leaves)
 - [-d desync=2 recomputes caches every tick and runs the rail pathfinder twice, so never time an experiment with it on](ai-repo-knowledge-candidates-desync-debug-level-two-changes-what-it-measures)
 - [Effect vehicles (smoke, sparks, explosions, bubbles) are lockstep game state, not client-side decoration](ai-repo-knowledge-candidates-effect-vehicles-are-game-state)
-- [In a condition chain, the Random() draw comes before any _settings_client test, or a local option changes the shared random stream](ai-repo-knowledge-candidates-evaluate-random-before-client-settings)
+- [In a condition chain, the Random() draw comes before any settings_client test, or a local option changes the shared random stream](ai-repo-knowledge-candidates-evaluate-random-before-client-settings)
 - [On threaded GUI drivers the game loop runs on the ottd:game thread under game_state_mutex; 'main thread' in fork records means that thread](ai-repo-knowledge-candidates-game-state-is-owned-by-the-game-thread-not-the-main-thread)
 - [GfxLoadSprites is the NewGRF load path, not only graphics: it runs LoadNewGRF on every peer, dedicated servers included](ai-repo-knowledge-candidates-gfxloadsprites-loads-every-newgrf)
 - [Link graph component handlers run on worker threads and may read only their LinkGraphJob, never pools, settings or Random()](ai-repo-knowledge-candidates-link-graph-handlers-read-only-their-job)
@@ -214,14 +226,14 @@
 - [A console command reached over rcon or the admin port passes server-only hooks, so a new command restricts remote callers itself](ai-repo-knowledge-candidates-rcon-and-admin-console-commands-pass-server-only-hooks)
 - [AIs and the Game Script run only on the server, and the Game Script keeps ticking while the game is paused](ai-repo-knowledge-candidates-scripts-run-only-on-the-server-and-the-game-script-runs-while-paused)
 - [A TextEffectID stored in a game object is per-client view state; game logic must never branch on it](ai-repo-knowledge-candidates-text-effect-ids-are-client-local)
-- [-c <file> makes the file's folder the working-dir search path, the config directory and the personal directory](ai-repo-knowledge-candidates-the-config-flag-moves-the-personal-directory)
+- [-c makes the file's folder the working-dir search path, the config directory and the personal directory](ai-repo-knowledge-candidates-the-config-flag-moves-the-personal-directory)
 - [Selecting an engine in the purchase window with a cargo filter builds, refits and sells a real vehicle on the local client](ai-repo-knowledge-candidates-the-purchase-window-cost-query-builds-a-real-vehicle)
 - [The YAPF rail segment cost cache is unsaved process state, flushed only through YapfNotifyTrackLayoutChange](ai-repo-knowledge-candidates-the-rail-segment-cost-cache-is-a-process-static)
 - [The network revision check is one function both roles run, so a local override is local: a stock server still rejects a mismatched client](ai-repo-knowledge-candidates-the-revision-check-is-one-function-both-roles-run)
 - [Strings in english.txt's ##id 0x6000 region are saved by number; inserting or moving a line there breaks savegames](ai-repo-knowledge-candidates-the-savegame-string-range-never-gets-new-ids)
 - [A town's generated name is not saved; it is regenerated from townnameparts and the compiled name tables on every read](ai-repo-knowledge-candidates-town-names-are-regenerated-from-the-name-tables)
 - [openttd://vehicles reports the front vehicle's cargo capacity only, so a train led by an engine shows 0](ai-repo-knowledge-candidates-vehicles-resource-gives-the-front-vehicles-capacity-only)
-- [The widget enums in src/widgets/*_widget.h are generated into the ScriptWindow API, so widgets are appended, never inserted](ai-repo-knowledge-candidates-widget-enums-are-part-of-the-script-api)
+- [The widget enums in src/widgets/widget.h are generated into the ScriptWindow API, so widgets are appended, never inserted](ai-repo-knowledge-candidates-widget-enums-are-part-of-the-script-api)
 - [Curated notes](ai-repo-knowledge-curated-README)
 - [Rewriting history under an active task leaves finish nothing to accept](ai-repo-knowledge-curated-a-history-rewrite-strands-the-active-task)
 - [A panel announces itself before its game's MCP server is up, so a catalogue read once at discovery lacks every resource route](ai-repo-knowledge-curated-a-panel-registers-before-its-game-is-up)
@@ -243,8 +255,8 @@
 - [A fixed loopback port can belong to another local service; a listener that binds only IPv6 then sends clients elsewhere](ai-repo-knowledge-curated-fixed-loopback-ports-collide)
 - [Every fork commit names the issue it served in a Refs trailer](ai-repo-knowledge-curated-fork-history-carries-issue-trailers)
 - [A default build and its 98/98 tests say nothing about research code; verify with the option ON](ai-repo-knowledge-curated-gated-code-is-invisible-to-a-default-build)
-- [Under set -o pipefail, `producer | grep -q` reports a match as a failure](ai-repo-knowledge-curated-grep-q-under-pipefail-is-a-false-negative)
-- [-g <file> loads a heightmap, savegame or scenario headlessly; -G is the map-generation random seed](ai-repo-knowledge-curated-heightmap-flag-is-lowercase-g)
+- [Under set -o pipefail, producer | grep -q reports a match as a failure](ai-repo-knowledge-curated-grep-q-under-pipefail-is-a-false-negative)
+- [-g loads a heightmap, savegame or scenario headlessly; -G is the map-generation random seed](ai-repo-knowledge-curated-heightmap-flag-is-lowercase-g)
 - [A link's capacity in the game's link graph is the capacity of the trips run over it, not of the vehicles assigned to it](ai-repo-knowledge-curated-link-graph-capacity-counts-trips-not-vehicles)
 - [On macOS a missing base graphics set hangs every headless run instead of failing it](ai-repo-knowledge-curated-macos-missing-baseset-hangs-headless-runs)
 - [Every MCP tool is exposed, but about 2% are ever called, and a call counts as covered before its arguments are checked](ai-repo-knowledge-curated-mcp-exercise-coverage-is-two-percent)
@@ -252,13 +264,13 @@
 - [Forcing Homebrew LLVM on a current Xcode breaks the build; probe the system compiler first](ai-repo-knowledge-curated-research-cli-keeps-the-system-compiler)
 - [A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis](ai-repo-knowledge-curated-road-stops-and-depots-need-their-entrance-road)
 - [PrismaticAI's rail pathfinder: land, level crossings, bridges and tunnels, each taken only as the game allows it](ai-repo-knowledge-curated-the-bots-rail-pathfinder-lays-plain-track-only)
-- [Multiplayer desync detection compares only _random.state[0] at sync frames; a divergence that never feeds Random() goes unseen](ai-repo-knowledge-curated-the-desync-check-compares-only-the-game-random-state)
+- [Multiplayer desync detection compares only random.state(0) at sync frames; a divergence that never feeds Random() goes unseen](ai-repo-knowledge-curated-the-desync-check-compares-only-the-game-random-state)
 - [The fork's openttd://map tile codes index a fixed string by TileType's numeric value; an upstream reorder mislabels tiles silently](ai-repo-knowledge-curated-the-mcp-map-encoding-follows-tiletype-order)
 - [Under the null sound driver no mixer channel is ever freed, so after eight effects every StartSound returns early](ai-repo-knowledge-curated-the-null-sound-driver-never-frees-a-mixer-channel)
 - [Under -v null, work queued with VideoDriver::QueueOnMainThread never runs, so an MCP screenshot writes no file](ai-repo-knowledge-curated-the-null-video-driver-never-drains-the-main-thread-queue)
 - [The owner auto-answers the bot's questions with openttd.view.ask.auto, so no 'Your bot asks' dialog interrupts play](ai-repo-knowledge-curated-the-owner-can-auto-answer-the-bots-questions)
 - [The planner predicts more profit per vehicle than the running lines earn](ai-repo-knowledge-curated-the-planner-overpredicts-what-a-line-earns)
-- [The main toolbar's click and menu tables and its tooltips are indexed by widget id, so a new WID_TN_* value must be added at the same position everywhere](ai-repo-knowledge-curated-toolbar-dispatch-tables-are-indexed-by-widget-id)
+- [The main toolbar's click and menu tables and its tooltips are indexed by widget id, so a new WID_TN value must be added at the same position everywhere](ai-repo-knowledge-curated-toolbar-dispatch-tables-are-indexed-by-widget-id)
 - [On 2026-11-15 the fork moved from 317 commits behind upstream to a linear series on top of it](ai-repo-knowledge-curated-upstream-rebase-2026-11-15)
 - [Mesh](ai-repo-mesh-README)
 - [Profiles](ai-repo-profiles-README)
@@ -351,7 +363,7 @@
 - [Consult an external model with derived context, and verify what it says](ai-repo-skills-consult-an-external-model-SKILL)
 - [Derive the .ai/ layer from the fork's history](ai-repo-skills-derive-the-ai-layer-from-history-SKILL)
 - [Load focused context for a change in the substrate or the fork](ai-repo-skills-load-focused-context-for-a-change-SKILL)
-- [Use cases](ai-repo-use-cases-README)
+- [Use cases (README)](ai-repo-use-cases-README)
 - [Load the map of exactly the subsystem a change touches](ai-repo-use-cases-load-the-subsystem-map-for-a-change)
 - [Resolve what governs a path of the fork before touching it](ai-repo-use-cases-resolve-the-fork-context-for-a-path)
 - [Prove the record derived from the fork history still holds together](ai-repo-use-cases-validate-the-derived-fork-record)
@@ -405,8 +417,12 @@
 - [World generation: GenerateWorld phases, TGP and the original generator, heightmaps, seeds, the scenario editor](ai-repo-workflows-substrate-world-generation-README)
 - [The task lifecycle](ai-repo-workflows-task-lifecycle)
 - [Following upstream: the rebase procedure](ai-repo-workflows-upstream-sync)
-- [Use cases](ai-repo-workflows-use-cases)
+- [Use cases (use-cases)](ai-repo-workflows-use-cases)
 
-**.github**
+</details>
+
+<details><summary><b>.github</b> (1)</summary>
 
 - [PULL_REQUEST_TEMPLATE](github-PULL_REQUEST_TEMPLATE)
+
+</details>

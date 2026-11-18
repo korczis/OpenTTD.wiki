@@ -1,30 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.economy-and-companies
-kind: context
-title: "Economy and companies: money, prices, inflation, loans, bankruptcy, mergers and cargodist"
-description: "Read before changing company finances, prices, periodic economy timers or the threaded link graph."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/economy*'
-  - 'src/company_base.h'
-  - 'src/company_cmd.*'
-  - 'src/company_func.h'
-  - 'src/company_type.h'
-  - 'src/misc_cmd.*'
-  - 'src/table/pricebase.h'
-  - 'src/linkgraph/**'
-  - 'src/saveload/economy_sl.cpp'
-  - 'src/saveload/company_sl.cpp'
-  - 'src/saveload/linkgraph_sl.cpp'
-  - 'src/table/settings/linkgraph_settings.ini'
-  - 'docs/linkgraph.md'
----
 
 # Economy and companies
 
@@ -109,3 +82,45 @@ infrastructure maintenance, bankruptcy and takeover, and cargodist: per-cargo `L
 - To change bankruptcy or takeover: start at `src/economy.cpp:CompanyCheckBankrupt`, `src/company_cmd.cpp:HandleBankruptcyTakeover`, `src/economy.cpp:CmdBuyCompany`; validate in a network game, since deletion is server-posted.
 - To change cargodist: start at `src/linkgraph/linkgraphschedule.cpp:LinkGraphSchedule::SpawnNext` and the handler in `src/linkgraph/mcf.cpp`; validate with `tools/gate.sh change` and a saved game with a running job reloaded.
 - To expose finances to an agent: extend `src/prismatic_mcp/prismatic_mcp_server.cpp:ResourceCompanies`; validate with `tools/gate.sh research`.
+
+---
+
+**Linked from 3 document(s):** [Game windows: main window, toolbars, status bar, intro, query and error windows, pickers, smallmap, graphs, company windows, framerate and help](ai-repo-workflows-substrate-game-windows-README) · [The cargodist link graph is computed in background threads and joined at a fixed economy date, pausing the game rather than joining late](ai-repo-adrs-0024-the-cargodist-link-graph-is-computed-in-background-threads-a) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.economy-and-companies
+kind: context
+title: 'Economy and companies: money, prices, inflation, loans, bankruptcy, mergers
+  and cargodist'
+description: Read before changing company finances, prices, periodic economy timers
+  or the threaded link graph.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/economy*
+- src/company_base.h
+- src/company_cmd.*
+- src/company_func.h
+- src/company_type.h
+- src/misc_cmd.*
+- src/table/pricebase.h
+- src/linkgraph/**
+- src/saveload/economy_sl.cpp
+- src/saveload/company_sl.cpp
+- src/saveload/linkgraph_sl.cpp
+- src/table/settings/linkgraph_settings.ini
+- docs/linkgraph.md
+```
+
+</details>

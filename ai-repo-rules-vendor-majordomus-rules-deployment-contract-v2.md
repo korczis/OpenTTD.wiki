@@ -1,22 +1,3 @@
----
-id: majordomus.deployment-contract
-version: 2
-kind: rule
-title: A deployment is described once, and every artifact built from it is generated from it
-description: A deployment of the executable is a canonical object of the layer against a closed contract; the container definition, its ignore file and the files of the provider it names are projections of it, never a second description.
-statement: A deployment is one object of the layer, valid against the deployment contract and carrying no credential; it names no provider unless it names one the contract knows, at an https address; the container image definition, its ignore file and every file of its provider are generated from it and are never authoritative.
-status: active
-class: blocking
-depends_on: [majordomus.ai-layout-integrity@1, majordomus.projection-integrity@1]
-tags: [deployment, schema, projection]
-
-x-majordomus:
-  validator: deployments
-  category: deployment
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  tests: [test/cases/84_deployment_contract.sh, test/cases/86_deployment_projections.sh, test/cases/3820_a_deployment_renders_its_providers_files.sh]
----
 
 # Rationale
 
@@ -86,3 +67,43 @@ generated files of the Majordomus repository's own object, the provider's among 
 header, their port and `generate --check`, and
 `test/cases/3820_a_deployment_renders_its_providers_files.sh` renders a provider's files
 from a fixture object.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.deployment-contract
+version: 2
+kind: rule
+title: A deployment is described once, and every artifact built from it is generated
+  from it
+description: A deployment of the executable is a canonical object of the layer against
+  a closed contract; the container definition, its ignore file and the files of the
+  provider it names are projections of it, never a second description.
+statement: A deployment is one object of the layer, valid against the deployment contract
+  and carrying no credential; it names no provider unless it names one the contract
+  knows, at an https address; the container image definition, its ignore file and
+  every file of its provider are generated from it and are never authoritative.
+status: active
+class: blocking
+depends_on:
+- majordomus.ai-layout-integrity@1
+- majordomus.projection-integrity@1
+tags:
+- deployment
+- schema
+- projection
+x-majordomus:
+  validator: deployments
+  category: deployment
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  tests:
+  - test/cases/84_deployment_contract.sh
+  - test/cases/86_deployment_projections.sh
+  - test/cases/3820_a_deployment_renders_its_providers_files.sh
+```
+
+</details>

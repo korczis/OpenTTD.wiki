@@ -1,21 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.unit-tests
-kind: context
-title: "Unit tests: the Catch2 openttd_test binary, its ctest registration, mocks, coverage and gate tiers"
-description: "Read before adding or changing a test under src/tests/, a mock, the Catch2 CMake glue, or before claiming a change is covered by a unit test."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/tests/**'
-  - 'src/3rdparty/icu/tests/**'
-  - 'cmake/Catch.cmake'
-  - 'cmake/CatchAddTests.cmake'
----
 
 # Unit tests
 
@@ -140,3 +122,36 @@ one file, `src/tests/test_prismatic_mcp.cpp` (also tracked by
 - To test a fork helper: keep it free of game state (as `src/prismatic_mcp/prismatic_mcp_detail.h`),
   add a `[prismatic_mcp]` case, validate with `tools/gate.sh research`.
 - To check that a test really ran: `ctest -N` in the build directory that the gate used.
+
+---
+
+**Linked from 7 document(s):** [Build and packaging: CMake options, add_files source lists, generated sources, version stamping, compilers, packaging and the fork's build profiles](ai-repo-workflows-substrate-build-and-packaging-README) · [Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random, strings, containers, debug output, safeguards and threads](ai-repo-workflows-substrate-core-utilities-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite](ai-repo-workflows-substrate-scripting-README) · [Third-party code: vendored fmt, nlohmann json, monocypher, Catch2, md5, ICU scriptrun, OpenGL headers and the social integration API, their licences and build](ai-repo-workflows-substrate-third-party-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.unit-tests
+kind: context
+title: 'Unit tests: the Catch2 openttd_test binary, its ctest registration, mocks,
+  coverage and gate tiers'
+description: Read before adding or changing a test under src/tests/, a mock, the Catch2
+  CMake glue, or before claiming a change is covered by a unit test.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/tests/**
+- src/3rdparty/icu/tests/**
+- cmake/Catch.cmake
+- cmake/CatchAddTests.cmake
+```
+
+</details>

@@ -1,15 +1,3 @@
----
-id: majordomus.one-worker-one-scope
-version: 1
-kind: rule
-title: One worker, one clear scope
-description: A task claims the paths it may touch, and touches only those.
-statement: Claim the paths a task needs when it starts; if the fix is elsewhere, stop and record it rather than widening the scope silently.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,23 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.one-worker-one-scope
+version: 1
+kind: rule
+title: One worker, one clear scope
+description: A task claims the paths it may touch, and touches only those.
+statement: Claim the paths a task needs when it starts; if the fix is elsewhere, stop
+  and record it rather than widening the scope silently.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

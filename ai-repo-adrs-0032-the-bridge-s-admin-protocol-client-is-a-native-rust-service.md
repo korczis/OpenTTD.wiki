@@ -1,23 +1,3 @@
----
-schema: adr/v1
-id: adr-0032
-kind: adr
-title: The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge
-status: proposed
-date: 2026-11-16
-tags:
-  - network
-  - bridge
-  - architecture
-related:
-  - file:research/prismatic-bridge/ARCHITECTURE.md
-  - file:.ai/repo/adrs/0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa.md
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0012
-    - file:research/prismatic-bridge/ARCHITECTURE.md
----
 
 # 32. The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge
 
@@ -106,3 +86,34 @@ follow-up issues, preserving the existing HTTP contract and port-for-port behavi
 - Maps: [network](ai-repo-workflows-substrate-network-README).
 - Related: [ADR 0016](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa)
   (the admin/observation path is why `src/` never changes).
+
+---
+
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Prismatic ↔ OpenTTD bridge — architecture design](research-prismatic-bridge-ARCHITECTURE)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0032
+kind: adr
+title: The bridge's admin-protocol client is a native Rust service (axum + tokio),
+  not the Python/FastAPI bridge
+status: proposed
+date: 2026-11-16
+tags:
+- network
+- bridge
+- architecture
+related:
+- file:research/prismatic-bridge/ARCHITECTURE.md
+- file:.ai/repo/adrs/0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa.md
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0012
+  - file:research/prismatic-bridge/ARCHITECTURE.md
+```
+
+</details>

@@ -1,42 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.game-windows
-kind: context
-title: "Game windows: main window, toolbars, status bar, intro, query and error windows, pickers, smallmap, graphs, company windows, framerate and help"
-description: "Read before adding or changing a feature window, a toolbar button or menu entry, a global hotkey, an error or query dialog, a graph, a picker, or a framerate measurement point."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/main_gui.cpp'
-  - 'src/toolbar_gui.*'
-  - 'src/statusbar_gui.*'
-  - 'src/intro_gui.cpp'
-  - 'src/misc_gui.cpp'
-  - 'src/osk_gui.cpp'
-  - 'src/picker*'
-  - 'src/querystring_gui.h'
-  - 'src/smallmap_gui.*'
-  - 'src/graph_gui.*'
-  - 'src/company_gui.*'
-  - 'src/company_manager_face.h'
-  - 'src/livery.h'
-  - 'src/framerate_*'
-  - 'src/help_gui.*'
-  - 'src/date_gui.*'
-  - 'src/error*'
-  - 'src/bootstrap_gui.cpp'
-  - 'src/slider*'
-  - 'src/sortlist_type.h'
-  - 'src/textfile_*'
-  - 'src/screenshot_gui.*'
-  - 'src/gui.h'
-  - 'src/table/animcursors.h'
-  - 'src/table/company_face.h'
----
 
 # Game windows
 
@@ -189,3 +150,58 @@ story, news and history](../goals-story-news-and-history/README.md).
 - To measure a subsystem: a `PerformanceElement` and a `PerformanceAccumulator`; check `fps` (`-D`).
 - To let an agent find a new window: give it an `ini_key` and a caption; check `openttd.ui.windows`
   through `tools/research/mcp-view-check`.
+
+---
+
+**Linked from 4 document(s):** [Goals, story, news and history: GS goals, story pages and league tables, the news queue, signs, cheats, the gamelog and highscores](ai-repo-workflows-substrate-goals-story-news-and-history-README) · [GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console](ai-repo-workflows-substrate-gui-and-console-README) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.game-windows
+kind: context
+title: 'Game windows: main window, toolbars, status bar, intro, query and error windows,
+  pickers, smallmap, graphs, company windows, framerate and help'
+description: Read before adding or changing a feature window, a toolbar button or
+  menu entry, a global hotkey, an error or query dialog, a graph, a picker, or a framerate
+  measurement point.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/main_gui.cpp
+- src/toolbar_gui.*
+- src/statusbar_gui.*
+- src/intro_gui.cpp
+- src/misc_gui.cpp
+- src/osk_gui.cpp
+- src/picker*
+- src/querystring_gui.h
+- src/smallmap_gui.*
+- src/graph_gui.*
+- src/company_gui.*
+- src/company_manager_face.h
+- src/livery.h
+- src/framerate_*
+- src/help_gui.*
+- src/date_gui.*
+- src/error*
+- src/bootstrap_gui.cpp
+- src/slider*
+- src/sortlist_type.h
+- src/textfile_*
+- src/screenshot_gui.*
+- src/gui.h
+- src/table/animcursors.h
+- src/table/company_face.h
+```
+
+</details>

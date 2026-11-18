@@ -27,3 +27,7 @@ Never author identity fields. `repository_id`, `branch`, `head`, `working_tree` 
 Escalate capability and effort only when the profile allows it and record that you did.
 Think as hard as the task needs and report as briefly as the profile says: execution
 depth is not output verbosity.
+
+---
+
+**Linked from 1 document(s):** [Workflows](ai-repo-workflows-README)

@@ -1,24 +1,3 @@
----
-id: majordomus.verification-integrity
-version: 1
-kind: rule
-title: Verification integrity
-description: Completion requires a verification command that actually ran and exited 0 over a tree that did not change under it; its exit code, duration and tree are recorded.
-statement: A completed outcome requires a verification command that ran and exited zero over a working tree that was the same before and after the run, with its exit code, duration and that tree's git id recorded.
-status: active
-class: blocking
-depends_on: [majordomus.verify-outcomes@1]
-tags: [verification, finish]
-
-x-majordomus:
-  validator: verification
-  category: verification
-  enforced_by: [finish]
-  policy_key: verification_ran
-  exit_code: 10
-  claims: [finish-contract, typed-outcome]
-  tests: [test/cases/19_end_to_end.sh, test/cases/572_verification_records_the_tree_it_proved.sh]
----
 
 # Rationale
 
@@ -40,3 +19,41 @@ A violation is a `FAIL` finding under the category `verification`, and the comma
 # Verification
 
 `mj_validate_verification` decides it, dispatched from `finish`. The behavioural cases `test/cases/19_end_to_end.sh` and `test/cases/572_verification_records_the_tree_it_proved.sh` prove it, and CI runs them.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.verification-integrity
+version: 1
+kind: rule
+title: Verification integrity
+description: Completion requires a verification command that actually ran and exited
+  0 over a tree that did not change under it; its exit code, duration and tree are
+  recorded.
+statement: A completed outcome requires a verification command that ran and exited
+  zero over a working tree that was the same before and after the run, with its exit
+  code, duration and that tree's git id recorded.
+status: active
+class: blocking
+depends_on:
+- majordomus.verify-outcomes@1
+tags:
+- verification
+- finish
+x-majordomus:
+  validator: verification
+  category: verification
+  enforced_by:
+  - finish
+  policy_key: verification_ran
+  exit_code: 10
+  claims:
+  - finish-contract
+  - typed-outcome
+  tests:
+  - test/cases/19_end_to_end.sh
+  - test/cases/572_verification_records_the_tree_it_proved.sh
+```
+
+</details>

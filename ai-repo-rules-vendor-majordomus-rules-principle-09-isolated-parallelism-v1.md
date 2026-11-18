@@ -1,15 +1,3 @@
----
-id: majordomus.isolated-parallelism
-version: 1
-kind: rule
-title: Parallel work requires isolation
-description: Do not start a second task in a checkout that already has one; overlapping claims across worktrees are reported.
-statement: Keep one active task per checkout, and treat a scope claimed by another worktree as a boundary to report, not to cross.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,24 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.isolated-parallelism
+version: 1
+kind: rule
+title: Parallel work requires isolation
+description: Do not start a second task in a checkout that already has one; overlapping
+  claims across worktrees are reported.
+statement: Keep one active task per checkout, and treat a scope claimed by another
+  worktree as a boundary to report, not to cross.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

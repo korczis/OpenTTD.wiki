@@ -1,23 +1,3 @@
----
-id: majordomus.record-changed-files
-version: 1
-kind: rule
-title: A record's changed_files names the work, not the tool's exhaust
-description: The changed_files block of a checkpoint, a handover or a closed session names what the episode produced. Paths a declaration already calls generated, projected or local are classified out, and the classification reads those declarations rather than a list of its own.
-statement: A record's changed_files is the working tree classified against the declarations that say what is derived — the scope file's generated and never-read sets, the policy's projection targets, the merge driver's derived trees, and the record stores themselves — never git status verbatim.
-status: active
-class: advisory
-depends_on: [majordomus.session-records@1, majordomus.handover-integrity@1]
-tags: [records, session, doctrine]
-
-x-majordomus:
-  validator: record_changed_files
-  category: records
-  enforced_by: [doctor]
-  exit_code: 10
-  claims: []
-  tests: [test/cases/136_changed_files_classifier.sh]
----
 
 # Rationale
 
@@ -85,3 +65,41 @@ each declaration in turn, writes one record of each kind, and asserts both halve
 work is named and that the exhaust is not. Its last section removes a declaration and proves
 the path comes back, which is what shows the exclusion came from the declaration and not
 from a constant in the classifier.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.record-changed-files
+version: 1
+kind: rule
+title: A record's changed_files names the work, not the tool's exhaust
+description: The changed_files block of a checkpoint, a handover or a closed session
+  names what the episode produced. Paths a declaration already calls generated, projected
+  or local are classified out, and the classification reads those declarations rather
+  than a list of its own.
+statement: A record's changed_files is the working tree classified against the declarations
+  that say what is derived — the scope file's generated and never-read sets, the policy's
+  projection targets, the merge driver's derived trees, and the record stores themselves
+  — never git status verbatim.
+status: active
+class: advisory
+depends_on:
+- majordomus.session-records@1
+- majordomus.handover-integrity@1
+tags:
+- records
+- session
+- doctrine
+x-majordomus:
+  validator: record_changed_files
+  category: records
+  enforced_by:
+  - doctor
+  exit_code: 10
+  claims: []
+  tests:
+  - test/cases/136_changed_files_classifier.sh
+```
+
+</details>

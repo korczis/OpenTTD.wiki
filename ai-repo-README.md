@@ -1,19 +1,3 @@
----
-schema: context/v1
-id: ai.repo
-kind: context
-title: Tracked repository context
-description: The tracked half of the layer and what each section under it is for.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 20
-layout:
-  lifecycle: canonical
-  excludes: [cache, runtime]
----
 
 # Tracked repository context
 
@@ -36,3 +20,30 @@ shared by every checkout. The sections, and what each one is for:
 
 Do not place machine-local sessions, caches, prompt history or active task state here.
 Those belong under `../local/`, which Git ignores.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo
+kind: context
+title: Tracked repository context
+description: The tracked half of the layer and what each section under it is for.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 20
+layout:
+  lifecycle: canonical
+  excludes:
+  - cache
+  - runtime
+```
+
+</details>

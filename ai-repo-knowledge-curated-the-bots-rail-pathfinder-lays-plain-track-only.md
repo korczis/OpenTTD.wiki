@@ -1,36 +1,3 @@
----
-schema: knowledge/v1
-id: the-bots-rail-pathfinder-lays-plain-track-only
-kind: knowledge
-class: constraint
-title: "PrismaticAI's rail pathfinder: land, level crossings, bridges and tunnels, each taken only as the game allows it"
-description: "When choosing which planned rail line the owner's bot builds, or reading why a bot company has no trains."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [bot, rail, pathfinding, planner, track-planning]
-about: tools/research/mcp-rhai/src/panel_bot.rs
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:research/results/duel-20261116T074419-seed20208.md
-    - file:tools/research/mcp-rhai/src/panel_bot.rs
-    - commit:60aef3caa5529bbe769e8c5c423615aefb7d196a
-    - file:tools/research/mcp-rhai/src/linecost.rs
-    - file:src/rail_cmd.cpp
-    - file:research/results/duel-20261116T082722-seed20208.md
-    - file:research/results/duel-20261117T012840-seed31337.md
-    - file:src/vehicle_base.h
-    - file:research/results/duel-20261117T032759-seed31337.md
-    - file:research/results/duel-20261117T041705-seed31337.md
-    - file:research/results/duel-20261117T045857-seed31337.md
-    - file:research/results/duel-20261117T053732-seed31337.md
-    - file:research/results/duel-20261117T100202-seed31337.md
-    - file:tools/research/mcp-rhai/src/yards.rs
-    - file:research/results/duel-20261117T155736-seed31337.md
-    - file:research/results/duel-20261117T180225-seed31337.md
----
 
 # Constraint
 
@@ -124,3 +91,49 @@ Three later findings on seed 31337 (bridge repository, branch feat/live-behaviou
   offline on `openttd://map` and `openttd://map/terrain`, with the bot's own stations put back.
 - The bot's own search may still miss a route that track-planning finds: the two searches differ.
   Replay the bot's search offline (above) to see which rule blocks it.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: the-bots-rail-pathfinder-lays-plain-track-only
+kind: knowledge
+class: constraint
+title: 'PrismaticAI''s rail pathfinder: land, level crossings, bridges and tunnels,
+  each taken only as the game allows it'
+description: When choosing which planned rail line the owner's bot builds, or reading
+  why a bot company has no trains.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- bot
+- rail
+- pathfinding
+- planner
+- track-planning
+about: tools/research/mcp-rhai/src/panel_bot.rs
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:research/results/duel-20261116T074419-seed20208.md
+  - file:tools/research/mcp-rhai/src/panel_bot.rs
+  - commit:60aef3caa5529bbe769e8c5c423615aefb7d196a
+  - file:tools/research/mcp-rhai/src/linecost.rs
+  - file:src/rail_cmd.cpp
+  - file:research/results/duel-20261116T082722-seed20208.md
+  - file:research/results/duel-20261117T012840-seed31337.md
+  - file:src/vehicle_base.h
+  - file:research/results/duel-20261117T032759-seed31337.md
+  - file:research/results/duel-20261117T041705-seed31337.md
+  - file:research/results/duel-20261117T045857-seed31337.md
+  - file:research/results/duel-20261117T053732-seed31337.md
+  - file:research/results/duel-20261117T100202-seed31337.md
+  - file:tools/research/mcp-rhai/src/yards.rs
+  - file:research/results/duel-20261117T155736-seed31337.md
+  - file:research/results/duel-20261117T180225-seed31337.md
+```
+
+</details>

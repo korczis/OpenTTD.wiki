@@ -1,27 +1,3 @@
----
-schema: knowledge/v1
-id: a-news-type-binds-its-display-setting-by-name
-kind: knowledge
-class: constraint
-title: "Each news type finds its display setting by a string name at the time an item is shown; a mismatch with the ini var is an assert or a crash, not a build error"
-description: "When adding a news type or renaming a news_display setting."
-status: candidate
-epistemics: observed
-date: 2026-11-16
-tags: [goals-story-news-and-history, settings]
-about: src/news_gui.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/news_gui.cpp
-    - file:src/table/settings/news_display_settings.ini
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/goals-story-news-and-history/README.md
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/settings/README.md
----
 
 # Statement
 
@@ -36,3 +12,36 @@ Add or rename the row and the ini entry together and show one such item before c
 
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-news-type-binds-its-display-setting-by-name` with evidence, or `majordomus knowledge reject a-news-type-binds-its-display-setting-by-name --reason ...`.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-news-type-binds-its-display-setting-by-name
+kind: knowledge
+class: constraint
+title: Each news type finds its display setting by a string name at the time an item
+  is shown; a mismatch with the ini var is an assert or a crash, not a build error
+description: When adding a news type or renaming a news_display setting.
+status: candidate
+epistemics: observed
+date: 2026-11-16
+tags:
+- goals-story-news-and-history
+- settings
+about: src/news_gui.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/news_gui.cpp
+  - file:src/table/settings/news_display_settings.ini
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/goals-story-news-and-history/README.md
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/settings/README.md
+```
+
+</details>

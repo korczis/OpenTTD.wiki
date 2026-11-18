@@ -1,23 +1,3 @@
----
-id: majordomus.policy-integrity
-version: 1
-kind: rule
-title: Policy integrity
-description: The policy and every profile parse, declare version 1, and carry no key the schema does not define.
-statement: The policy and every profile parse, declare a supported version, and carry no key the schema does not define.
-status: active
-class: blocking
-depends_on: [majordomus.minimum-sufficient-context@1]
-tags: [policy, profiles]
-
-x-majordomus:
-  validator: policy
-  category: policy
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [policy-parse, profile-validate]
-  tests: [test/cases/02_doctor_basic.sh]
----
 
 # Rationale
 
@@ -34,3 +14,38 @@ A violation is a `FAIL` finding under the category `policy`, and the command tha
 # Verification
 
 `mj_validate_policy` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/02_doctor_basic.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.policy-integrity
+version: 1
+kind: rule
+title: Policy integrity
+description: The policy and every profile parse, declare version 1, and carry no key
+  the schema does not define.
+statement: The policy and every profile parse, declare a supported version, and carry
+  no key the schema does not define.
+status: active
+class: blocking
+depends_on:
+- majordomus.minimum-sufficient-context@1
+tags:
+- policy
+- profiles
+x-majordomus:
+  validator: policy
+  category: policy
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - policy-parse
+  - profile-validate
+  tests:
+  - test/cases/02_doctor_basic.sh
+```
+
+</details>

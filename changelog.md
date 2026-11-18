@@ -8043,3 +8043,7 @@ Note: OpenTTD was migrated to GitHub for 1.9, so SVN revision and FlySpray numbe
 - Fix: Colours in map window for routes
 - Fix: Road drive side
 - Fix: 'Fund road construction' not clickable when unavailable
+
+---
+
+**Linked from 1 document(s):** [Releasing OpenTTD](docs-releasing_openttd)

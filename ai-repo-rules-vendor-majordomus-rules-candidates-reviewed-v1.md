@@ -1,23 +1,3 @@
----
-id: majordomus.candidates-reviewed
-version: 1
-kind: rule
-title: Candidates are reviewed
-description: A review queue that grows without bound is not reviewed. More candidates than the policy cap, a candidate that has waited longer than the policy age, or a candidate the tree does not track, is reported, not stopped; both numbers are declared once in the policy.
-statement: Candidates are reviewed, not accumulated. More records with status candidate than knowledge.candidates_max_files, a candidate whose review age exceeds knowledge.candidate_max_age_minutes, or a candidate under candidates/ that version control does not track, is a finding that names them; both numbers are declared once in the policy.
-status: active
-class: advisory
-depends_on: [majordomus.knowledge-integrity@1]
-tags: [knowledge, health, accumulation]
-
-x-majordomus:
-  validator: knowledge_accumulation
-  category: knowledge
-  enforced_by: [doctor]
-  exit_code: 0
-  claims: [candidates-reviewed-not-accumulated]
-  tests: [test/cases/711_candidates_are_reviewed_not_accumulated.sh]
----
 
 # Rationale
 
@@ -84,3 +64,41 @@ this rule's own class, naming the missing key, the way the retention caps are re
 case `test/cases/711_candidates_are_reviewed_not_accumulated.sh` proves it — the cap, the
 age, the untracked file and the missing key are each a finding of the right level, and
 `watch` is unaffected — and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.candidates-reviewed
+version: 1
+kind: rule
+title: Candidates are reviewed
+description: A review queue that grows without bound is not reviewed. More candidates
+  than the policy cap, a candidate that has waited longer than the policy age, or
+  a candidate the tree does not track, is reported, not stopped; both numbers are
+  declared once in the policy.
+statement: Candidates are reviewed, not accumulated. More records with status candidate
+  than knowledge.candidates_max_files, a candidate whose review age exceeds knowledge.candidate_max_age_minutes,
+  or a candidate under candidates/ that version control does not track, is a finding
+  that names them; both numbers are declared once in the policy.
+status: active
+class: advisory
+depends_on:
+- majordomus.knowledge-integrity@1
+tags:
+- knowledge
+- health
+- accumulation
+x-majordomus:
+  validator: knowledge_accumulation
+  category: knowledge
+  enforced_by:
+  - doctor
+  exit_code: 0
+  claims:
+  - candidates-reviewed-not-accumulated
+  tests:
+  - test/cases/711_candidates_are_reviewed_not_accumulated.sh
+```
+
+</details>

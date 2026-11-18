@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.knowledge
-kind: context
-title: Knowledge
-description: How repository knowledge is declared and discovered, never collected.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Knowledge
 
@@ -24,3 +11,29 @@ same order.
 the documentation, the source or the tests; those are referenced by the sources file and
 read where they live. Anything compiled from the sources — an index, a graph — is a
 rebuildable local product and belongs under `../../local/cache/`.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.knowledge
+kind: context
+title: Knowledge
+description: How repository knowledge is declared and discovered, never collected.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

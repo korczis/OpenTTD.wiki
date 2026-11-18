@@ -1,24 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.world-generation
-kind: context
-title: "World generation: GenerateWorld phases, TGP and the original generator, heightmaps, seeds, the scenario editor"
-description: "Read before changing map generation, a terrain generator, heightmap loading, the generation seed or its command-line flags, the scenario editor's new-map paths, or a research run that depends on a reproducible map."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/tgp.cpp'
-  - 'src/tgp.h'
-  - 'src/heightmap.*'
-  - 'src/genworld*'
-  - 'src/table/genland.h'
-  - 'src/table/heightmap_colours.h'
-  - 'docs/importing_town_data.md'
----
 
 # World generation
 
@@ -174,3 +153,40 @@ plumbing in `src/openttd.cpp` ([core loop](ai-repo-workflows-substrate-core-loop
   map change is intended; validate by generating fixed seeds before and after.
 - To add a generation step: insert it in `src/genworld.cpp:_GenerateWorld` after the phases whose
   maps must stay the same, with its own progress class.
+
+---
+
+**Linked from 4 document(s):** [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame](ai-repo-workflows-substrate-original-data-and-game-init-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.world-generation
+kind: context
+title: 'World generation: GenerateWorld phases, TGP and the original generator, heightmaps,
+  seeds, the scenario editor'
+description: Read before changing map generation, a terrain generator, heightmap loading,
+  the generation seed or its command-line flags, the scenario editor's new-map paths,
+  or a research run that depends on a reproducible map.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/tgp.cpp
+- src/tgp.h
+- src/heightmap.*
+- src/genworld*
+- src/table/genland.h
+- src/table/heightmap_colours.h
+- docs/importing_town_data.md
+```
+
+</details>

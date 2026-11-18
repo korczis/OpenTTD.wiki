@@ -1,23 +1,3 @@
----
-id: majordomus.knowledge-integrity
-version: 1
-kind: rule
-title: Knowledge integrity
-description: Every knowledge record is one evidenced, well-formed assertion. It is valid against its schema with no unknown key, its identity is unique and equals its file name, a verified record carries provenance, every reference it names resolves, a superseded record says what replaced it or why it was rejected, a candidate never claims to be verified, and no record carries a conversation.
-statement: Every knowledge record under candidates/ and curated/ is valid against knowledge/v1 with no unknown key; ids are unique across both directories and equal the file name; verified carries provenance and an extracted origin names evidence; every derived_from and relations target resolves; superseded names superseded_by or records its rejection; no record under candidates/ claims verified; no title, description or body carries a conversation.
-status: active
-class: blocking
-depends_on: []
-tags: [knowledge, integrity]
-
-x-majordomus:
-  validator: knowledge_integrity
-  category: knowledge
-  enforced_by: [check, doctor]
-  exit_code: 10
-  claims: [knowledge-integrity, knowledge-promotion-is-an-act]
-  tests: [test/cases/707_knowledge_check_refuses_malformed_records.sh, test/cases/709_knowledge_promotion_is_an_act.sh]
----
 
 # Rationale
 
@@ -76,3 +56,45 @@ claiming `verified`, a dangling reference, a duplicate id, an unknown key, a tra
 and a superseded record with no reason are each refused, the second that `verified` is
 written only by the promotion act with evidence and that rejection supersedes with a reason
 — and CI runs both.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.knowledge-integrity
+version: 1
+kind: rule
+title: Knowledge integrity
+description: Every knowledge record is one evidenced, well-formed assertion. It is
+  valid against its schema with no unknown key, its identity is unique and equals
+  its file name, a verified record carries provenance, every reference it names resolves,
+  a superseded record says what replaced it or why it was rejected, a candidate never
+  claims to be verified, and no record carries a conversation.
+statement: Every knowledge record under candidates/ and curated/ is valid against
+  knowledge/v1 with no unknown key; ids are unique across both directories and equal
+  the file name; verified carries provenance and an extracted origin names evidence;
+  every derived_from and relations target resolves; superseded names superseded_by
+  or records its rejection; no record under candidates/ claims verified; no title,
+  description or body carries a conversation.
+status: active
+class: blocking
+depends_on: []
+tags:
+- knowledge
+- integrity
+x-majordomus:
+  validator: knowledge_integrity
+  category: knowledge
+  enforced_by:
+  - check
+  - doctor
+  exit_code: 10
+  claims:
+  - knowledge-integrity
+  - knowledge-promotion-is-an-act
+  tests:
+  - test/cases/707_knowledge_check_refuses_malformed_records.sh
+  - test/cases/709_knowledge_promotion_is_an_act.sh
+```
+
+</details>

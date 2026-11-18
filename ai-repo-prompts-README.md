@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.prompts
-kind: context
-title: Prompt assets
-description: The provider-neutral prompts the tool renders, with the tokens it fills in.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Prompt assets
 
@@ -23,3 +10,26 @@ unsubstituted placeholder is worse than one that never rendered.
 These are assets, not policy. A prompt asks a worker to do something the rules already
 require; it never introduces a rule of its own, and it names commands and files rather
 than a provider's tools.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.prompts
+kind: context
+title: Prompt assets
+description: The provider-neutral prompts the tool renders, with the tokens it fills
+  in.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

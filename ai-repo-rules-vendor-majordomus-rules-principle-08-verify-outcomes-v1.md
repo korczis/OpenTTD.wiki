@@ -1,15 +1,3 @@
----
-id: majordomus.verify-outcomes
-version: 1
-kind: rule
-title: Verify outcomes, not activity
-description: A test that ran and passed is evidence; a sentence saying it did is not.
-statement: Accept a verification command's recorded exit code as evidence of completion, and accept nothing that merely describes verification.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,23 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.verify-outcomes
+version: 1
+kind: rule
+title: Verify outcomes, not activity
+description: A test that ran and passed is evidence; a sentence saying it did is not.
+statement: Accept a verification command's recorded exit code as evidence of completion,
+  and accept nothing that merely describes verification.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

@@ -1,7 +1,3 @@
----
-name: continue
-description: resume a task from durable state instead of from someone's memory
----
 
 # Resume a task from durable state instead of from someone's memory
 
@@ -20,3 +16,13 @@ Before changing anything:
 3. Stay inside the scope shown above. Touching anything else fails `majordomus check`.
 4. Checkpoint with `majordomus checkpoint` before you stop, and hand over with
    `majordomus handover` if the work is not finished.
+
+
+<details><summary>Record metadata (2 fields)</summary>
+
+```yaml
+name: continue
+description: resume a task from durable state instead of from someone's memory
+```
+
+</details>

@@ -1,24 +1,3 @@
----
-id: majordomus.note-integrity
-version: 1
-kind: rule
-title: Note integrity
-description: Every outcome needs a note carrying the sections that outcome requires, and no transcript.
-statement: Every outcome needs a note carrying the sections that outcome requires, and never a transcript.
-status: active
-class: blocking
-depends_on: [majordomus.handovers-carry-state@1]
-tags: [finish, records]
-
-x-majordomus:
-  validator: note
-  category: note
-  enforced_by: [finish]
-  policy_key: note_present
-  exit_code: 10
-  claims: [handover-record, no-transcripts]
-  tests: [test/cases/06_finish.sh]
----
 
 # Rationale
 
@@ -35,3 +14,38 @@ A violation is a `FAIL` finding under the category `note`, and the command that 
 # Verification
 
 `mj_validate_note` decides it, dispatched from `finish`. The behavioural case `test/cases/06_finish.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.note-integrity
+version: 1
+kind: rule
+title: Note integrity
+description: Every outcome needs a note carrying the sections that outcome requires,
+  and no transcript.
+statement: Every outcome needs a note carrying the sections that outcome requires,
+  and never a transcript.
+status: active
+class: blocking
+depends_on:
+- majordomus.handovers-carry-state@1
+tags:
+- finish
+- records
+x-majordomus:
+  validator: note
+  category: note
+  enforced_by:
+  - finish
+  policy_key: note_present
+  exit_code: 10
+  claims:
+  - handover-record
+  - no-transcripts
+  tests:
+  - test/cases/06_finish.sh
+```
+
+</details>

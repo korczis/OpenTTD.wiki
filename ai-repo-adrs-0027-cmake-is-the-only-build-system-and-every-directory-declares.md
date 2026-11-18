@@ -1,26 +1,3 @@
----
-schema: adr/v1
-id: adr-0027
-kind: adr
-title: CMake is the only build system, and every directory declares its sources with add_files under explicit conditions
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - build
-related:
-  - file:.ai/repo/workflows/substrate/build-and-packaging/README.md
-  - file:cmake/SourceList.cmake
-  - file:CMakeLists.txt
-  - file:cmake/Options.cmake
-provenance:
-  origin: extracted
-  derived_from:
-    - file:cmake/SourceList.cmake
-    - file:CMakeLists.txt
-    - file:cmake/Options.cmake
-    - issue:I0066
----
 
 # 27. CMake is the only build system, and every directory declares its sources with add_files under explicit conditions
 
@@ -57,3 +34,37 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
   (ADR 0004): a default build does not compile it (knowledge
   `gated-code-is-invisible-to-a-default-build`).
 - Map: [build and packaging](ai-repo-workflows-substrate-build-and-packaging-README).
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0027
+kind: adr
+title: CMake is the only build system, and every directory declares its sources with
+  add_files under explicit conditions
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- build
+related:
+- file:.ai/repo/workflows/substrate/build-and-packaging/README.md
+- file:cmake/SourceList.cmake
+- file:CMakeLists.txt
+- file:cmake/Options.cmake
+provenance:
+  origin: extracted
+  derived_from:
+  - file:cmake/SourceList.cmake
+  - file:CMakeLists.txt
+  - file:cmake/Options.cmake
+  - issue:I0066
+```
+
+</details>

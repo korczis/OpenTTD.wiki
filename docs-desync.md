@@ -264,3 +264,7 @@ Last updated: 2014-02-23
 
   Now you can use any (JSON) diff tool to compare the two savegames in a
   somewhat human readable way.
+
+---
+
+**Linked from 1 document(s):** [Debugging / reporting desyncs](docs-debugging_desyncs)

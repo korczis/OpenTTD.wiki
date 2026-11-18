@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.use-cases
-kind: context
-title: Use cases
-description: The tasks people perform with the tool, each one a file with the commands, rules and claims it names and the scenario that proves it.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Use cases
 
@@ -34,3 +21,26 @@ a draft never counts until it is made active.
 What a use case must not carry: a command's description, a rule's text, a claim's
 wording, captured output, a status somebody wrote by hand. Those are derived from the
 objects it names and from the evidence.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.use-cases
+kind: context
+title: Use cases
+description: The tasks people perform with the tool, each one a file with the commands,
+  rules and claims it names and the scenario that proves it.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

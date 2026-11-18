@@ -1,23 +1,3 @@
----
-schema: knowledge/v1
-id: a-running-bash-script-is-read-by-offset
-kind: knowledge
-class: lesson
-title: "Bash reads a running script by byte offset: edit it only by appending"
-description: "Before editing a tools/research shell script (mcp-duel, mcp-e2e, gate.sh ...) while a run of it may be in progress."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [bash, tooling, duel, concurrency]
-route: project
-provenance:
-  origin: authored
-  derived_from:
-    - file:tools/research/mcp-duel
-relations:
-  - type: relates_to
-    target: file:research/mcp-control.md
----
 
 # Lesson
 
@@ -35,3 +15,34 @@ one runs, either wait, or add the change only after the last byte the run has re
 safe: the run picks the new lines up). A change inside the body waits for the run to end. The
 README scoreboard step was appended to `mcp-duel` after its heredoc for this reason on 2026-11-17,
 with a 120-month duel running.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-running-bash-script-is-read-by-offset
+kind: knowledge
+class: lesson
+title: 'Bash reads a running script by byte offset: edit it only by appending'
+description: Before editing a tools/research shell script (mcp-duel, mcp-e2e, gate.sh
+  ...) while a run of it may be in progress.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- bash
+- tooling
+- duel
+- concurrency
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - file:tools/research/mcp-duel
+relations:
+- type: relates_to
+  target: file:research/mcp-control.md
+```
+
+</details>

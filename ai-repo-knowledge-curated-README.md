@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.knowledge.curated
-kind: context
-title: Curated notes
-description: What this repository chose to write about itself, discovered as a knowledge source class.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Curated notes
 
@@ -23,3 +10,26 @@ restate a decision record: those are sources of their own, discovered where they
 a copy here would be the second source of truth that goes stale first. Anything compiled
 from the sources — an index, a graph — is a rebuildable product and belongs under the
 checkout-local cache.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.knowledge.curated
+kind: context
+title: Curated notes
+description: What this repository chose to write about itself, discovered as a knowledge
+  source class.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

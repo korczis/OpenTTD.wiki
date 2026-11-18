@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0024
-kind: adr
-title: The cargodist link graph is computed in background threads and joined at a fixed economy date, pausing the game rather than joining late
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - economy
-  - threads
-  - determinism
-related:
-  - file:.ai/repo/workflows/substrate/economy-and-companies/README.md
-  - file:.ai/repo/workflows/substrate/core-loop/README.md
-  - file:src/linkgraph/linkgraphschedule.cpp
-  - file:docs/linkgraph.md
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/linkgraph/linkgraphschedule.cpp
-    - file:src/linkgraph/linkgraphjob.cpp
-    - file:docs/linkgraph.md
-    - issue:I0066
----
 
 # 24. The cargodist link graph is computed in background threads and joined at a fixed economy date, pausing the game rather than joining late
 
@@ -61,3 +36,39 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 - Economic experiments that change `linkgraph.*` settings change when results land; record them
   in the manifest.
 - Map: [economy and companies](ai-repo-workflows-substrate-economy-and-companies-README).
+
+---
+
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Economy and companies: money, prices, inflation, loans, bankruptcy, mergers and cargodist](ai-repo-workflows-substrate-economy-and-companies-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0024
+kind: adr
+title: The cargodist link graph is computed in background threads and joined at a
+  fixed economy date, pausing the game rather than joining late
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- economy
+- threads
+- determinism
+related:
+- file:.ai/repo/workflows/substrate/economy-and-companies/README.md
+- file:.ai/repo/workflows/substrate/core-loop/README.md
+- file:src/linkgraph/linkgraphschedule.cpp
+- file:docs/linkgraph.md
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/linkgraph/linkgraphschedule.cpp
+  - file:src/linkgraph/linkgraphjob.cpp
+  - file:docs/linkgraph.md
+  - issue:I0066
+```
+
+</details>

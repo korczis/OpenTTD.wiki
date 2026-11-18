@@ -1,38 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.map-and-tiles
-kind: context
-title: "Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels"
-description: "Read before changing how a tile is stored, dispatched, looped, terraformed, cleared or flooded."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/map.cpp'
-  - 'src/map_func.h'
-  - 'src/map_type.h'
-  - 'src/tile_type.h'
-  - 'src/tile_cmd.h'
-  - 'src/tile_map.h'
-  - 'src/tile_map.cpp'
-  - 'src/*_map.h'
-  - 'src/landscape*'
-  - 'src/terraform_cmd.*'
-  - 'src/clear_*'
-  - 'src/tree_cmd.*'
-  - 'src/water_cmd.*'
-  - 'src/water.h'
-  - 'src/tunnelbridge*'
-  - 'src/tunnel_map.cpp'
-  - 'src/bridge_map.cpp'
-  - 'src/bridge.h'
-  - 'src/void_cmd.cpp'
-  - 'src/saveload/map_sl.cpp'
-  - 'docs/landscape*.html'
----
 
 # Map and tiles
 
@@ -117,3 +82,53 @@ reshape land: terraform, clear, trees, canals/rivers/locks, bridges and tunnels.
 - To change terraform rules: start at `src/terraform_cmd.cpp:CmdTerraformLand`, then the per-type `terraform_tile_proc` (e.g. `src/tunnelbridge_cmd.cpp:TerraformTile_TunnelBridge`); validate with the `Terraforming` regression section.
 - To change flooding: start at `src/water_cmd.cpp:TileLoop_Water` and `src/water_cmd.cpp:DoFloodTile`, keep `ClearNeighbourNonFloodingStates` calls on every new clear path.
 - To expose map data to an agent: extend `src/prismatic_mcp/prismatic_mcp_world.cpp:Map` under the research gate; validate with `tools/gate.sh research`.
+
+---
+
+**Linked from 5 document(s):** [Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame](ai-repo-workflows-substrate-original-data-and-game-init-README) · [Rail, road and infrastructure: rail/road types, track bits, signals and path reservations, waypoints, airports, objects, tile areas](ai-repo-workflows-substrate-rail-road-and-infrastructure-README) · [The map is a flat array of tiles whose behaviour is dispatched by tile type through a table of tile procedures](ai-repo-adrs-0023-the-map-is-a-flat-array-of-tiles-whose-behaviour-is-dispatch) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README) · [World generation: GenerateWorld phases, TGP and the original generator, heightmaps, seeds, the scenario editor](ai-repo-workflows-substrate-world-generation-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.map-and-tiles
+kind: context
+title: 'Map and tiles: the tile array, per-type tile procs, terrain, water, trees,
+  bridges and tunnels'
+description: Read before changing how a tile is stored, dispatched, looped, terraformed,
+  cleared or flooded.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/map.cpp
+- src/map_func.h
+- src/map_type.h
+- src/tile_type.h
+- src/tile_cmd.h
+- src/tile_map.h
+- src/tile_map.cpp
+- src/*_map.h
+- src/landscape*
+- src/terraform_cmd.*
+- src/clear_*
+- src/tree_cmd.*
+- src/water_cmd.*
+- src/water.h
+- src/tunnelbridge*
+- src/tunnel_map.cpp
+- src/bridge_map.cpp
+- src/bridge.h
+- src/void_cmd.cpp
+- src/saveload/map_sl.cpp
+- docs/landscape*.html
+```
+
+</details>

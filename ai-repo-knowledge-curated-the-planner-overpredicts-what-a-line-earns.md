@@ -1,31 +1,3 @@
----
-schema: knowledge/v1
-id: the-planner-overpredicts-what-a-line-earns
-kind: knowledge
-class: fact
-title: "The planner predicts more profit per vehicle than the running lines earn"
-description: "Before trusting a plan's monthly_profit or score, or when choosing params for a new plan; read the game's own calibration first."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [planner, calibration, back-propagation, economy]
-route: project
-provenance:
-  origin: authored
-  derived_from:
-    - file:tools/research/mcp-rhai/src/calibrate.rs
-    - file:tools/research/mcp-rhai/src/plan.rs
-    - file:tools/research/mcp-rhai/src/cargo.rs
-    - file:research/mcp-control.md
-    - file:research/calibration.json
-    - file:research/results/duel-20261117T183356-seed31337.md
-    - file:research/results/duel-20261117T183400-seed31337.md
-    - file:research/results/duel-20261117T231417-seed20208.md
-    - file:research/results/duel-20261117T231419-seed20208.md
-relations:
-  - type: relates_to
-    target: file:.ai/repo/knowledge/curated/cargo-payment-and-vehicle-speed.md
----
 
 # Fact
 
@@ -67,3 +39,42 @@ is for its own fleet size, divided per vehicle.
   vehicles per line), not another A/B on one reading.
 - Re-measure after a change to the payment or load model, and with more vehicles per line; record
   the new reading here rather than a second record.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: the-planner-overpredicts-what-a-line-earns
+kind: knowledge
+class: fact
+title: The planner predicts more profit per vehicle than the running lines earn
+description: Before trusting a plan's monthly_profit or score, or when choosing params
+  for a new plan; read the game's own calibration first.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- planner
+- calibration
+- back-propagation
+- economy
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - file:tools/research/mcp-rhai/src/calibrate.rs
+  - file:tools/research/mcp-rhai/src/plan.rs
+  - file:tools/research/mcp-rhai/src/cargo.rs
+  - file:research/mcp-control.md
+  - file:research/calibration.json
+  - file:research/results/duel-20261117T183356-seed31337.md
+  - file:research/results/duel-20261117T183400-seed31337.md
+  - file:research/results/duel-20261117T231417-seed20208.md
+  - file:research/results/duel-20261117T231419-seed20208.md
+relations:
+- type: relates_to
+  target: file:.ai/repo/knowledge/curated/cargo-payment-and-vehicle-speed.md
+```
+
+</details>

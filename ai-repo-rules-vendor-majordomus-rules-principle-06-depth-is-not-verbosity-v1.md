@@ -1,15 +1,3 @@
----
-id: majordomus.depth-is-not-verbosity
-version: 1
-kind: rule
-title: Execution depth is not output verbosity
-description: Think as hard as the task needs; report as briefly as the profile says.
-statement: Keep the depth of work and the length of its report as two separate settings, each taken from the profile.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,23 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.depth-is-not-verbosity
+version: 1
+kind: rule
+title: Execution depth is not output verbosity
+description: Think as hard as the task needs; report as briefly as the profile says.
+statement: Keep the depth of work and the length of its report as two separate settings,
+  each taken from the profile.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

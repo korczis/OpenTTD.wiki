@@ -1,27 +1,3 @@
----
-schema: adr/v1
-id: adr-0003
-kind: adr
-title: Principles are adapted from Prismatic into this fork one way, and nothing flows back automatically
-status: proposed
-date: 2026-07-23
-tags:
-  - prismatic
-  - governance
-  - independence
-related:
-  - file:README.md
-  - file:AGENTS.md
-  - file:tools/gate.sh
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:6b102e510a9d5ffabc0dcfe0a03473d6ebec8054
-    - commit:5f9db99f0e1d738ffdc164f5e6755dae5f13cdaf
-    - commit:fed1e29f56876512cac1aff85a6d147ab5feb59f
-    - commit:765b9c144e9d319c85bac112265e7d08f363c77d
-    - file:README.md
----
 
 # 3. Principles are adapted from Prismatic into this fork one way, and nothing flows back automatically
 
@@ -60,3 +36,38 @@ model, where old versions must stay loadable.
   and what was rejected.
 - Agent-workflow claims made on Prismatic can be tested on a codebase none of those agents
   shaped.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0003
+kind: adr
+title: Principles are adapted from Prismatic into this fork one way, and nothing flows
+  back automatically
+status: proposed
+date: 2026-07-23
+tags:
+- prismatic
+- governance
+- independence
+related:
+- file:README.md
+- file:AGENTS.md
+- file:tools/gate.sh
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:6b102e510a9d5ffabc0dcfe0a03473d6ebec8054
+  - commit:5f9db99f0e1d738ffdc164f5e6755dae5f13cdaf
+  - commit:fed1e29f56876512cac1aff85a6d147ab5feb59f
+  - commit:765b9c144e9d319c85bac112265e7d08f363c77d
+  - file:README.md
+```
+
+</details>

@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.deployments
-kind: context
-title: Deployments
-description: One canonical object per deployment of this repository's service; every artifact built from it — the container image definition and its ignore file — is generated from it and none of them is authoritative.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Deployments
 
@@ -47,3 +34,27 @@ into a log.
 
 A repository that deploys nothing keeps this directory with its contract and no objects.
 `majordomus doctor` reports the section and finds nothing to refuse.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.deployments
+kind: context
+title: Deployments
+description: One canonical object per deployment of this repository's service; every
+  artifact built from it — the container image definition and its ignore file — is
+  generated from it and none of them is authoritative.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

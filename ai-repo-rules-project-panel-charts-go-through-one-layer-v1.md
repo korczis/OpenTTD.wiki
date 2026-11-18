@@ -1,15 +1,3 @@
----
-id: project.panel-charts-go-through-one-layer
-version: 1
-kind: rule
-title: Every chart of the panel goes through one layer, is registered, maximizable and linked
-description: The panel's charts (index.html overview, the plan DAG, the World page, the hub's viz page) are created only by components.js ecInit, listed in a registry with their address parameters and where a click leads, drawn on Flowbite Pro cards that maximize, and fed from data the panel derives (the server-side history, MCP reads). The stylesheet is rebuilt from its sources whenever markup gains a class.
-statement: Create a panel chart only through components.js ecInit, register it with its parameters and drill target, keep its parameters in the address, make its card maximizable, and commit a static/app.css rebuilt from input.css and the current markup.
-status: active
-class: blocking
-depends_on: [project.mcp-surfaces-are-derived@1, project.never-report-unrun-validation-as-pass@1]
-tags: [panel, echarts, flowbite, ui]
----
 
 # Rationale
 
@@ -59,3 +47,39 @@ classes the committed `app.css` did not contain, so they rendered half-styled, a
 A second `echarts.init`, an unregistered chart, or a stale `app.css` fails the node tests, which blocks
 the change. Majordomus has no validator for this rule; the tests, `mcp-overview-check` and review
 enforce it.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.panel-charts-go-through-one-layer
+version: 1
+kind: rule
+title: Every chart of the panel goes through one layer, is registered, maximizable
+  and linked
+description: The panel's charts (index.html overview, the plan DAG, the World page,
+  the hub's viz page) are created only by components.js ecInit, listed in a registry
+  with their address parameters and where a click leads, drawn on Flowbite Pro cards
+  that maximize, and fed from data the panel derives (the server-side history, MCP
+  reads). The stylesheet is rebuilt from its sources whenever markup gains a class.
+statement: Create a panel chart only through components.js ecInit, register it with
+  its parameters and drill target, keep its parameters in the address, make its card
+  maximizable, and commit a static/app.css rebuilt from input.css and the current
+  markup.
+status: active
+class: blocking
+depends_on:
+- project.mcp-surfaces-are-derived@1
+- project.never-report-unrun-validation-as-pass@1
+tags:
+- panel
+- echarts
+- flowbite
+- ui
+```
+
+</details>

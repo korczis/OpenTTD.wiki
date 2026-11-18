@@ -1,15 +1,3 @@
----
-id: project.research-code-is-gated-and-labelled
-version: 1
-kind: rule
-title: Research-only code is compile-gated, default-off, labelled at the point of change and removable
-description: Access to internals is allowed for scoped research, and the cost is containment. Research code compiles only under a default-OFF CMake option, carries a RESEARCH-ONLY, UNSTABLE or DEBUG-ONLY label, and never bleeds into a default or release build.
-statement: Put research-only code behind a default-OFF CMake option, label it RESEARCH-ONLY, UNSTABLE or DEBUG-ONLY where it is written, keep it to what the experiment needs, and keep default and release builds free of it.
-status: active
-class: blocking
-depends_on: []
-tags: [research, instrumentation, containment]
----
 
 # Rationale
 
@@ -36,3 +24,33 @@ Ungated research code, or a research symbol in a baseline-release binary, blocks
 # Related
 
 ADR 0004, ADR 0008, `cmake/Options.cmake`, `src/console_cmds.cpp`.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.research-code-is-gated-and-labelled
+version: 1
+kind: rule
+title: Research-only code is compile-gated, default-off, labelled at the point of
+  change and removable
+description: Access to internals is allowed for scoped research, and the cost is containment.
+  Research code compiles only under a default-OFF CMake option, carries a RESEARCH-ONLY,
+  UNSTABLE or DEBUG-ONLY label, and never bleeds into a default or release build.
+statement: Put research-only code behind a default-OFF CMake option, label it RESEARCH-ONLY,
+  UNSTABLE or DEBUG-ONLY where it is written, keep it to what the experiment needs,
+  and keep default and release builds free of it.
+status: active
+class: blocking
+depends_on: []
+tags:
+- research
+- instrumentation
+- containment
+```
+
+</details>

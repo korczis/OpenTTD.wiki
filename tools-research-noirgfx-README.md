@@ -57,7 +57,7 @@ Needs `uv`, `cmake`, a C++ compiler, `git`, `unzip` and Blender (`brew install -
 5. **Pack.** `.obg` with OpenTTD's checksums (data section only, see `build.py:grf_md5`), OpenGFX's
    GPL-2 licence, a readme, a deterministic tar and `manifest.json`.
 
-All colours, thresholds and the AI prompt live in [`style.toml`](https://github.com/korczis/OpenTTD/blob/509b07095c91a1dea9ca0a12046f965470e8588b/tools/research/noirgfx/style.toml); nothing else carries
+All colours, thresholds and the AI prompt live in [`style.toml`](https://github.com/korczis/OpenTTD/blob/71308c73d6ab0f5cb543c60aa6f4de85f2a79d7c/tools/research/noirgfx/style.toml); nothing else carries
 a number of its own.
 
 ## Limits (v1)
@@ -104,3 +104,7 @@ Both directories are gitignored. Without them `noirgfx build` stops and names th
 | `retro-urban/` | Retro Urban Kit | Kenney Game Assets 3 v28 |
 | `modular-buildings/` | Modular Buildings (100 assets) | Kenney Game Assets 2 v22 |
 | `watercraft/` | Watercraft pack (30 assets) | Kenney Game Assets 2 v22 |
+
+---
+
+**Linked from 2 document(s):** [NoirGFX: the SIG NIHL noir base graphics set](research-noirgfx-README) · [OpenTTD · NoirGFX & agent lab](Home)

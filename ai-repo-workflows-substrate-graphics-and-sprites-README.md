@@ -1,45 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.graphics-and-sprites
-kind: context
-title: "Graphics and sprites: blitters, sprite cache and loaders, zoom, palette animation, dirty-rect redraw, fonts, text layout and base sets"
-description: "Read before changing a blitter, the sprite cache or a sprite loader, zoom or palette code, the dirty-block redraw, fonts or text layout, screenshots, or base set discovery."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/blitter/**'
-  - 'src/spriteloader/**'
-  - 'src/fontcache/**'
-  - 'src/fontcache.*'
-  - 'src/gfx*'
-  - 'src/sprite.*'
-  - 'src/spritecache*'
-  - 'src/palette*'
-  - 'src/zoom_*'
-  - 'src/bmp.*'
-  - 'src/screenshot_*'
-  - 'src/base_media*'
-  - 'src/bootstrap_gui.cpp'
-  - 'src/texteff.*'
-  - 'src/transparency*'
-  - 'src/provider_manager.h'
-  - 'src/os/*/font_*'
-  - 'src/os/macosx/string_osx.*'
-  - 'src/os/windows/string_uniscribe.*'
-  - 'src/table/palettes.h'
-  - 'src/table/palette_convert.h'
-  - 'src/table/sprites.h'
-  - 'src/table/landscape_sprite.h'
-  - 'src/table/opengl_shader.h'
-  - 'src/table/hlsl_shader.h'
-  - 'src/table/string_colours.h'
-  - 'src/tests/mock_fontcache.h'
-  - 'src/tests/mock_spritecache.*'
----
 
 # Graphics and sprites
 
@@ -190,3 +148,61 @@ the fork's quiet screenshot lives in `src/screenshot.cpp`.
   `newgrf_developer_tools`), which tints each redrawn block.
 - To change base set selection: start at `BaseMedia::FindSets` and `DetermineBestSet`, keep
   `HandleBootstrap` failing cleanly when there is no screen.
+
+---
+
+**Linked from 7 document(s):** [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Graphics, sounds and music come from replaceable base sets and NewGRFs, and the engine ships no proprietary data](ai-repo-adrs-0028-graphics-sounds-and-music-come-from-replaceable-base-sets-an) · [GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console](ai-repo-workflows-substrate-gui-and-console-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [Platform backends are drivers registered in factories and chosen at runtime, so one binary can run with a window, headless or silent](ai-repo-adrs-0022-platform-backends-are-drivers-registered-in-factories-and-ch) · [Sound and music: sound and music drivers, the mixer thread, sound effects, sound loaders, base sound and music sets](ai-repo-workflows-substrate-sound-and-music-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.graphics-and-sprites
+kind: context
+title: 'Graphics and sprites: blitters, sprite cache and loaders, zoom, palette animation,
+  dirty-rect redraw, fonts, text layout and base sets'
+description: Read before changing a blitter, the sprite cache or a sprite loader,
+  zoom or palette code, the dirty-block redraw, fonts or text layout, screenshots,
+  or base set discovery.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/blitter/**
+- src/spriteloader/**
+- src/fontcache/**
+- src/fontcache.*
+- src/gfx*
+- src/sprite.*
+- src/spritecache*
+- src/palette*
+- src/zoom_*
+- src/bmp.*
+- src/screenshot_*
+- src/base_media*
+- src/bootstrap_gui.cpp
+- src/texteff.*
+- src/transparency*
+- src/provider_manager.h
+- src/os/*/font_*
+- src/os/macosx/string_osx.*
+- src/os/windows/string_uniscribe.*
+- src/table/palettes.h
+- src/table/palette_convert.h
+- src/table/sprites.h
+- src/table/landscape_sprite.h
+- src/table/opengl_shader.h
+- src/table/hlsl_shader.h
+- src/table/string_colours.h
+- src/tests/mock_fontcache.h
+- src/tests/mock_spritecache.*
+```
+
+</details>

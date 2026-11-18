@@ -1,7 +1,3 @@
----
-name: review
-description: review the working diff against the claimed scope and the finish contract
----
 
 # Review the working diff against the claimed scope and the finish contract
 
@@ -22,3 +18,13 @@ Report, in this order, and nothing else:
 5. Defects, most severe first, each with the file, the line and how it fails.
 
 Say "no findings" where there are none. Do not restate what the diff does.
+
+
+<details><summary>Record metadata (2 fields)</summary>
+
+```yaml
+name: review
+description: review the working diff against the claimed scope and the finish contract
+```
+
+</details>

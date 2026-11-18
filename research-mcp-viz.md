@@ -64,3 +64,7 @@ defects, both fixed:
 
 The pure option builders are tested with Node (13/13). ECharts server-side rendering of the live
 world graph drew the graph and its labels.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

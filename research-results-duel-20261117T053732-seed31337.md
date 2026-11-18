@@ -85,3 +85,7 @@ reverted, so the bot builds as in the best run; the next try needs the corridor 
 | 24 | 133773 | 5 | 207792 | 19759 |
 | 30 | 215211 | 9 | 382428 | 23774 |
 | 36 | **290634** | 9 | 558331 | 27853 |
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

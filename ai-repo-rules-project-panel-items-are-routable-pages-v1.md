@@ -1,15 +1,3 @@
----
-id: project.panel-items-are-routable-pages
-version: 1
-kind: rule
-title: Every tool, resource, duel and proof of the panel is a page of its own, reached by a click
-description: The panel's catalogue (every MCP tool, GUI client tool and resource), its duels and its derived proofs (the README scoreboard, transfer yards) each have a stable address served with its own title and description, are reached from every list or mark that names them, keep their filters in the address, and are backed by a panel route that OpenAPI, Swagger UI and Rhai derive. Facets and groups are read from the catalogue, never typed.
-statement: Give every panel item its own stable page with a server-side title and description, link every mention of it, keep filters and views in the address, back every button by a declared panel route, and derive every grouping from the catalogue itself.
-status: active
-class: blocking
-depends_on: [project.mcp-surfaces-are-derived@1, project.panel-charts-go-through-one-layer@1, project.never-report-unrun-validation-as-pass@1]
-tags: [panel, catalogue, ui, routing, flowbite]
----
 
 # Rationale
 
@@ -63,3 +51,42 @@ scoreboard could only be regenerated from a shell.
 A hand-listed facet, an item without its page, or a POST without a body schema fails the tests above,
 which blocks the change. Majordomus has no validator for this rule; the tests, `mcp-overview-check`
 and review enforce it.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.panel-items-are-routable-pages
+version: 1
+kind: rule
+title: Every tool, resource, duel and proof of the panel is a page of its own, reached
+  by a click
+description: The panel's catalogue (every MCP tool, GUI client tool and resource),
+  its duels and its derived proofs (the README scoreboard, transfer yards) each have
+  a stable address served with its own title and description, are reached from every
+  list or mark that names them, keep their filters in the address, and are backed
+  by a panel route that OpenAPI, Swagger UI and Rhai derive. Facets and groups are
+  read from the catalogue, never typed.
+statement: Give every panel item its own stable page with a server-side title and
+  description, link every mention of it, keep filters and views in the address, back
+  every button by a declared panel route, and derive every grouping from the catalogue
+  itself.
+status: active
+class: blocking
+depends_on:
+- project.mcp-surfaces-are-derived@1
+- project.panel-charts-go-through-one-layer@1
+- project.never-report-unrun-validation-as-pass@1
+tags:
+- panel
+- catalogue
+- ui
+- routing
+- flowbite
+```
+
+</details>

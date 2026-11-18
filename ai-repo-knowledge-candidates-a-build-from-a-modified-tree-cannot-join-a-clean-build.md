@@ -1,27 +1,3 @@
----
-schema: knowledge/v1
-id: a-build-from-a-modified-tree-cannot-join-a-clean-build
-kind: knowledge
-class: constraint
-title: "A binary built from a modified work tree carries -m<hash> and is refused by a server of the same commit built clean (-g<hash>)"
-description: "Before a multiplayer experiment, or when a client fails the version check against a server built from the same commit."
-status: candidate
-epistemics: observed
-date: 2026-11-16
-tags: [build-and-packaging, network]
-about: cmake/scripts/FindVersion.cmake
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:cmake/scripts/FindVersion.cmake
-    - file:src/network/core/network_game_info.cpp
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/build-and-packaging/README.md
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/network/README.md
----
 
 # Statement
 
@@ -39,3 +15,37 @@ change the string, the tree state does.
 
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-build-from-a-modified-tree-cannot-join-a-clean-build` with evidence, or `majordomus knowledge reject a-build-from-a-modified-tree-cannot-join-a-clean-build --reason ...`.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-build-from-a-modified-tree-cannot-join-a-clean-build
+kind: knowledge
+class: constraint
+title: A binary built from a modified work tree carries -m<hash> and is refused by
+  a server of the same commit built clean (-g<hash>)
+description: Before a multiplayer experiment, or when a client fails the version check
+  against a server built from the same commit.
+status: candidate
+epistemics: observed
+date: 2026-11-16
+tags:
+- build-and-packaging
+- network
+about: cmake/scripts/FindVersion.cmake
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:cmake/scripts/FindVersion.cmake
+  - file:src/network/core/network_game_info.cpp
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/build-and-packaging/README.md
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/network/README.md
+```
+
+</details>

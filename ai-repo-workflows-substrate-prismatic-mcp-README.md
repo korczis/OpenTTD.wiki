@@ -1,19 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.prismatic-mcp
-kind: context
-title: "PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary"
-description: "Read before changing src/prismatic_mcp/, its hooks in upstream files, or anything that lets an agent read or drive a running game."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/prismatic_mcp/**'
-  - 'src/tests/test_prismatic_mcp.cpp'
----
 
 # PrismaticMCP (fork only)
 
@@ -107,3 +91,34 @@ over MCP (Streamable HTTP, JSON-RPC) on loopback. Decided in ADR 0008 (server, a
 - To add a vehicle action (e.g. send to depot): add the action type in `IsKnownActionType`, validate its arguments in `ValidateAction`, post the existing command in `ExecuteAction`; gate it on its `CommandFlag`s against the process role (the kick trap above); read the vehicles map (`.ai/repo/workflows/substrate/vehicles-and-pathfinding/README.md`) for which command owns the state.
 - To add a GUI-only tool: `src/prismatic_mcp/prismatic_mcp_view.cpp:Tools`, refuse without `MainWindow`, issue no command.
 - To rebase onto upstream: `tools/knowledge/refs impact "$MB"..upstream/master` names this map when a hooked upstream file moved; `src/dropdown.cpp` reproduces `DropdownWindow` layout internals and is the most fragile hook.
+
+---
+
+**Linked from 5 document(s):** [Game windows: main window, toolbars, status bar, intro, query and error windows, pickers, smallmap, graphs, company windows, framerate and help](ai-repo-workflows-substrate-game-windows-README) · [Rail, road and infrastructure: rail/road types, track bits, signals and path reservations, waypoints, airports, objects, tile areas](ai-repo-workflows-substrate-rail-road-and-infrastructure-README) · [Third-party code: vendored fmt, nlohmann json, monocypher, Catch2, md5, ICU scriptrun, OpenGL headers and the social integration API, their licences and build](ai-repo-workflows-substrate-third-party-README) · [Unit tests: the Catch2 openttd_test binary, its ctest registration, mocks, coverage and gate tiers](ai-repo-workflows-substrate-unit-tests-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.prismatic-mcp
+kind: context
+title: 'PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and
+  input tools, and the approval boundary'
+description: Read before changing src/prismatic_mcp/, its hooks in upstream files,
+  or anything that lets an agent read or drive a running game.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/prismatic_mcp/**
+- src/tests/test_prismatic_mcp.cpp
+```
+
+</details>

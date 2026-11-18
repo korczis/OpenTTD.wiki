@@ -1,21 +1,3 @@
----
-schema: context/v1
-id: fork.substrate
-kind: context
-title: Working in OpenTTD's own code
-description: What binds a change to src/, the build system and the regression suite of the system under test.
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 200
-tracks:
-  - 'src/**'
-  - 'regression/**'
-  - 'CMakeLists.txt'
-  - 'cmake/**'
----
 
 # Working in OpenTTD's own code
 
@@ -81,3 +63,31 @@ fork code; everything else is upstream OpenTTD as read at the commit the map sta
   `heightmap-flag-is-lowercase-g`.
 - Architecture reference: the "Architecture" section of `CLAUDE.md`, `CODINGSTYLE.md`,
   `docs/savegame_format.md`, `docs/desync.md`.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate
+kind: context
+title: Working in OpenTTD's own code
+description: What binds a change to src/, the build system and the regression suite
+  of the system under test.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 200
+tracks:
+- src/**
+- regression/**
+- CMakeLists.txt
+- cmake/**
+```
+
+</details>

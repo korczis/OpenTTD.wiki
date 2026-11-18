@@ -1,23 +1,3 @@
----
-id: majordomus.prompt-continuity
-version: 1
-kind: rule
-title: A prompt record carries its own identity, is bounded, and is private
-description: Every captured prompt names the episode it belongs to or says why it cannot; the archive is readable by its owner alone, bounded by a declared retention policy, and never holds credential material verbatim.
-statement: A prompt record carries the canonical episode, provider session, repository and worktree it was captured in, or records explicitly that no episode could be resolved; the archive is mode 0600, bounded by prompts.retention_max_days and prompts.retention_max_bytes, and obvious credential material is replaced before it is persisted.
-status: active
-class: blocking
-depends_on: [majordomus.prompt-capture@1]
-tags: [prompts, continuity, privacy, retention]
-
-x-majordomus:
-  validator: prompt_continuity
-  category: prompts
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [prompt-continuity]
-  tests: [test/cases/140_prompt_continuity.sh]
----
 
 # Rationale
 
@@ -120,3 +100,42 @@ case `test/cases/140_prompt_continuity.sh` drives the provider's own hook shims 
 library functions — through a live episode, an orphan, a reconciliation and a prune, and puts
 a fake credential through the real capture path to assert the persisted representation does
 not carry it. CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.prompt-continuity
+version: 1
+kind: rule
+title: A prompt record carries its own identity, is bounded, and is private
+description: Every captured prompt names the episode it belongs to or says why it
+  cannot; the archive is readable by its owner alone, bounded by a declared retention
+  policy, and never holds credential material verbatim.
+statement: A prompt record carries the canonical episode, provider session, repository
+  and worktree it was captured in, or records explicitly that no episode could be
+  resolved; the archive is mode 0600, bounded by prompts.retention_max_days and prompts.retention_max_bytes,
+  and obvious credential material is replaced before it is persisted.
+status: active
+class: blocking
+depends_on:
+- majordomus.prompt-capture@1
+tags:
+- prompts
+- continuity
+- privacy
+- retention
+x-majordomus:
+  validator: prompt_continuity
+  category: prompts
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - prompt-continuity
+  tests:
+  - test/cases/140_prompt_continuity.sh
+```
+
+</details>

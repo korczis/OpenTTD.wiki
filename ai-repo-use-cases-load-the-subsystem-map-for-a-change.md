@@ -1,17 +1,3 @@
----
-id: load-the-subsystem-map-for-a-change
-kind: use-case
-title: 'Load the map of exactly the subsystem a change touches'
-summary: 'Resolve a source path to its subsystem map, so a worker reads the entry points, invariants, traps and tests of what it edits and nothing else.'
-category: policy
-status: active
-target: advisory
-weight: 20
-actors: [agent, contributor]
-difficulty: basic
-commands: [context]
-applications: [govern-a-research-fork-of-a-large-codebase]
----
 
 # Situation
 
@@ -64,3 +50,28 @@ then:
 
 The worker reads two or three maps of about a hundred lines each instead of the subsystem or the
 whole layer, and every symbol those maps cite was checked against the tree by `tools/knowledge/refs check`.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+id: load-the-subsystem-map-for-a-change
+kind: use-case
+title: Load the map of exactly the subsystem a change touches
+summary: Resolve a source path to its subsystem map, so a worker reads the entry points,
+  invariants, traps and tests of what it edits and nothing else.
+category: policy
+status: active
+target: advisory
+weight: 20
+actors:
+- agent
+- contributor
+difficulty: basic
+commands:
+- context
+applications:
+- govern-a-research-fork-of-a-large-codebase
+```
+
+</details>

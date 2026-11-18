@@ -1,23 +1,3 @@
----
-id: majordomus.prompt-integrity
-version: 1
-kind: rule
-title: Prompt integrity
-description: Every repository-local prompt asset renders, and every token in it is one the renderer knows.
-statement: Every reusable prompt asset renders, and every token in it is one the renderer knows.
-status: active
-class: blocking
-depends_on: [majordomus.minimum-sufficient-context@1]
-tags: [prompts]
-
-x-majordomus:
-  validator: prompts
-  category: prompt
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [prompt-assets]
-  tests: [test/cases/24_prompt_search.sh]
----
 
 # Rationale
 
@@ -34,3 +14,36 @@ A violation is a `FAIL` finding under the category `prompt`, and the command tha
 # Verification
 
 `mj_validate_prompts` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/24_prompt_search.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.prompt-integrity
+version: 1
+kind: rule
+title: Prompt integrity
+description: Every repository-local prompt asset renders, and every token in it is
+  one the renderer knows.
+statement: Every reusable prompt asset renders, and every token in it is one the renderer
+  knows.
+status: active
+class: blocking
+depends_on:
+- majordomus.minimum-sufficient-context@1
+tags:
+- prompts
+x-majordomus:
+  validator: prompts
+  category: prompt
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - prompt-assets
+  tests:
+  - test/cases/24_prompt_search.sh
+```
+
+</details>

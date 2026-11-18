@@ -1,15 +1,3 @@
----
-id: project.savegame-fields-are-version-gated
-version: 1
-kind: rule
-title: Saved fields are never removed, reordered or renumbered; new ones are version-gated
-description: Every revision loads every older savegame. A field that goes away keeps a version-gated load-and-discard path; a new field is added behind a SaveLoadVersion check.
-statement: Never remove, reorder or renumber an existing saved field or chunk; give an obsolete field a version-gated load-and-discard path and add a new field behind a SaveLoadVersion check.
-status: active
-class: blocking
-depends_on: []
-tags: [savegame, compatibility, substrate]
----
 
 # Rationale
 
@@ -30,3 +18,32 @@ A change that breaks loading an older savegame blocks.
 # Related
 
 ADR 0003, ADR 0008, `docs/savegame_format.md`.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.savegame-fields-are-version-gated
+version: 1
+kind: rule
+title: Saved fields are never removed, reordered or renumbered; new ones are version-gated
+description: Every revision loads every older savegame. A field that goes away keeps
+  a version-gated load-and-discard path; a new field is added behind a SaveLoadVersion
+  check.
+statement: Never remove, reorder or renumber an existing saved field or chunk; give
+  an obsolete field a version-gated load-and-discard path and add a new field behind
+  a SaveLoadVersion check.
+status: active
+class: blocking
+depends_on: []
+tags:
+- savegame
+- compatibility
+- substrate
+```
+
+</details>

@@ -1,33 +1,3 @@
----
-schema: knowledge/v1
-id: duels-run-side-by-side-are-noisy
-kind: knowledge
-class: fact
-title: "Duels run side by side on a loaded machine differ by 10% or more for the same bot"
-description: "Before reading an A/B duel result, or before running several duels at once; the 1% spread measured on a quiet machine does not hold under load."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [duel, noise, experiment, a-b]
-route: project
-provenance:
-  origin: authored
-  derived_from:
-    - file:research/results/duel-20261117T183400-seed31337.md
-    - file:research/results/duel-20261117T193920-seed31337.md
-    - file:research/results/duel-20261117T193812-seed31337.md
-    - file:research/results/duel-20261117T193926-seed20208.md
-    - file:research/results/duel-20261117T193930-seed20208.md
-    - file:tools/research/mcp-duel
-    - file:research/results/duel-20261117T195416-seed31337.md
-    - file:research/results/duel-20261117T195419-seed31337.md
-    - file:tools/research/mcp-rhai/src/panel.rs
-relations:
-  - type: relates_to
-    target: file:.ai/repo/knowledge/curated/the-planner-overpredicts-what-a-line-earns.md
-  - type: relates_to
-    target: file:.ai/repo/knowledge/curated/the-bots-rail-pathfinder-lays-plain-track-only.md
----
 
 # Fact
 
@@ -57,3 +27,49 @@ reading A/Bs against repeats.
   time when the result is meant to decide a default.
 - The paired corrected-calibration A/B of 2026-11-17 is such a case: seed 31337 −16.4%
   (794737 vs 950946), seed 20208 +43.5% (796631 vs 555180). Inconclusive; calibration stays off.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: duels-run-side-by-side-are-noisy
+kind: knowledge
+class: fact
+title: Duels run side by side on a loaded machine differ by 10% or more for the same
+  bot
+description: Before reading an A/B duel result, or before running several duels at
+  once; the 1% spread measured on a quiet machine does not hold under load.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- duel
+- noise
+- experiment
+- a-b
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - file:research/results/duel-20261117T183400-seed31337.md
+  - file:research/results/duel-20261117T193920-seed31337.md
+  - file:research/results/duel-20261117T193812-seed31337.md
+  - file:research/results/duel-20261117T193926-seed20208.md
+  - file:research/results/duel-20261117T193930-seed20208.md
+  - file:tools/research/mcp-duel
+  - file:research/results/duel-20261117T195416-seed31337.md
+  - file:research/results/duel-20261117T195419-seed31337.md
+  - file:tools/research/mcp-rhai/src/panel.rs
+relations:
+- type: relates_to
+  target: file:.ai/repo/knowledge/curated/the-planner-overpredicts-what-a-line-earns.md
+- type: relates_to
+  target: file:.ai/repo/knowledge/curated/the-bots-rail-pathfinder-lays-plain-track-only.md
+```
+
+</details>

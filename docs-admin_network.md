@@ -266,3 +266,7 @@ Last updated:    2024-03-26
     treated as such. Do not rely on IDs or names to be constant
     across different versions / revisions of OpenTTD.
     Data provided in this packet is for logging purposes only.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

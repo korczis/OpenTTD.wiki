@@ -1,24 +1,3 @@
----
-schema: adr/v1
-id: adr-0013
-kind: adr
-title: Every OpenTTD process may run its own MCP server, and its view tools act on the local viewport only, with no command and no approval
-status: proposed
-date: 2026-11-16
-tags:
-  - mcp
-  - gui
-related:
-  - file:.ai/repo/adrs/0008-an-agent-reaches-the-game-through-an-embedded-loopback-mcp-s.md
-  - rule:project.game-state-mutates-only-through-commands
-  - file:src/prismatic_mcp/prismatic_mcp_view.cpp
-  - file:src/console_cmds.cpp
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:0cd5925bd2bc229e991f75c4cc876c250bdbc882
-    - issue:I0038
----
 
 # 13. Every OpenTTD process may run its own MCP server, and its view tools act on the local viewport only, with no command and no approval
 
@@ -71,3 +50,35 @@ No other alternative is recorded in the history; none is invented here.
   `a-server-only-command-from-a-network-client-kicks-it`).
 - Amended by I0061: approvals are cleared when the server stops, the token rotates or the world changes.
   The refusal of a server-only action in a network client is in flight on `research/mcp-full-auto`.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0013
+kind: adr
+title: Every OpenTTD process may run its own MCP server, and its view tools act on
+  the local viewport only, with no command and no approval
+status: proposed
+date: 2026-11-16
+tags:
+- mcp
+- gui
+related:
+- file:.ai/repo/adrs/0008-an-agent-reaches-the-game-through-an-embedded-loopback-mcp-s.md
+- rule:project.game-state-mutates-only-through-commands
+- file:src/prismatic_mcp/prismatic_mcp_view.cpp
+- file:src/console_cmds.cpp
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:0cd5925bd2bc229e991f75c4cc876c250bdbc882
+  - issue:I0038
+```
+
+</details>

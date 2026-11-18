@@ -1,26 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.consists-groups-and-timetables
-kind: context
-title: "Consists, groups and timetables: front-vehicle state, vehicle groups and their statistics, timetables, the build-vehicle window, disasters, effect vehicles and the original engine tables"
-description: "Read before changing BaseConsist fields, a group or timetable command, group statistics, the build-vehicle window, a disaster or an effect vehicle, or the original engine/sprite/road-drive tables."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/base_consist.*'
-  - 'src/group*'
-  - 'src/timetable*'
-  - 'src/build_vehicle_gui.cpp'
-  - 'src/disaster_vehicle.*'
-  - 'src/effectvehicle*'
-  - 'src/table/engines.h'
-  - 'src/table/train_sprites.h'
-  - 'src/table/roadveh_movement.h'
----
 
 # Consists, groups and timetables
 
@@ -201,3 +178,43 @@ and nothing under `src/prismatic_mcp/` reads groups, timetables or disasters.
   field, validate with `tools/gate.sh change` and a long run with `-d desync=2`.
 - To change the purchase list: start at `src/build_vehicle_gui.cpp:BuildVehicleWindow::GenerateBuildList`;
   it is client-only, post purchases through `Command<Commands::BuildVehicle>::Post`.
+
+---
+
+**Linked from 4 document(s):** [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF](ai-repo-workflows-substrate-vehicles-and-pathfinding-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.consists-groups-and-timetables
+kind: context
+title: 'Consists, groups and timetables: front-vehicle state, vehicle groups and their
+  statistics, timetables, the build-vehicle window, disasters, effect vehicles and
+  the original engine tables'
+description: Read before changing BaseConsist fields, a group or timetable command,
+  group statistics, the build-vehicle window, a disaster or an effect vehicle, or
+  the original engine/sprite/road-drive tables.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/base_consist.*
+- src/group*
+- src/timetable*
+- src/build_vehicle_gui.cpp
+- src/disaster_vehicle.*
+- src/effectvehicle*
+- src/table/engines.h
+- src/table/train_sprites.h
+- src/table/roadveh_movement.h
+```
+
+</details>

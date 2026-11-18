@@ -1,27 +1,3 @@
----
-schema: adr/v1
-id: adr-0010
-kind: adr
-title: Majordomus supervises this fork and the .ai/ layer is its tracked governance record
-status: proposed
-date: 2026-11-15
-tags:
-  - majordomus
-  - governance
-  - supervision
-related:
-  - file:.ai/repo/policy.yaml
-  - file:.ai/manifest.yaml
-  - file:AGENTS.md
-  - file:CLAUDE.md
-  - file:GEMINI.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:81b26a6497a8f547a5f4358fa74d4e667a06560b
-    - file:.ai/repo/policy.yaml
-    - file:.ai/manifest.yaml
----
 
 # 10. Majordomus supervises this fork and the .ai/ layer is its tracked governance record
 
@@ -58,3 +34,38 @@ The pre-commit hook runs `majordomus doctor`, and the pre-push hook runs
   rewritten once to add them (issue I0020).
 - The personal tooling (`.claude/`, `.aiad/`, `.agents/`, `.codex/`) stays excluded and
   uncommitted.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0010
+kind: adr
+title: Majordomus supervises this fork and the .ai/ layer is its tracked governance
+  record
+status: proposed
+date: 2026-11-15
+tags:
+- majordomus
+- governance
+- supervision
+related:
+- file:.ai/repo/policy.yaml
+- file:.ai/manifest.yaml
+- file:AGENTS.md
+- file:CLAUDE.md
+- file:GEMINI.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:81b26a6497a8f547a5f4358fa74d4e667a06560b
+  - file:.ai/repo/policy.yaml
+  - file:.ai/manifest.yaml
+```
+
+</details>

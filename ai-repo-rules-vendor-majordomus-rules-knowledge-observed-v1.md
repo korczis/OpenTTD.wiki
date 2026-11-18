@@ -1,23 +1,3 @@
----
-id: majordomus.knowledge-observed
-version: 1
-kind: rule
-title: Knowledge observation
-description: While episodes keep closing, the knowledge they produced must keep being derived. A closed episode no derivation followed, once it is older than the freshness threshold, is a stopped writer; a lifecycle whose close path never calls the deriver while the policy switch is on is a writer that was never started.
-statement: While episodes keep closing, every closed episode must be followed by a knowledge derivation. The newest session.closed line must name an episode a knowledge.derived line names, or be younger than session.freshness.stale_minutes; and while session.knowledge_on_end is on, the lifecycle source that closes an episode must call the deriver.
-status: active
-class: blocking
-depends_on: [majordomus.lifecycle-observed@1]
-tags: [knowledge, sessions, continuity, health]
-
-x-majordomus:
-  validator: knowledge_lifecycle
-  category: knowledge
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [knowledge-writer-observed, knowledge-derived-at-the-boundary, knowledge-failure-is-recorded]
-  tests: [test/cases/563_knowledge_is_derived_at_the_boundary.sh, test/cases/565_knowledge_switch_and_failure_leave_evidence.sh, test/cases/708_health_sees_a_stopped_knowledge_writer.sh]
----
 
 # Rationale
 
@@ -79,3 +59,47 @@ that a switch that is off and a derivation that fails both leave evidence and ne
 the provider, the third that health goes red when the writer stops and clears when a
 derivation is written, and that a lifecycle source with the call removed is named — and CI
 runs all three.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.knowledge-observed
+version: 1
+kind: rule
+title: Knowledge observation
+description: While episodes keep closing, the knowledge they produced must keep being
+  derived. A closed episode no derivation followed, once it is older than the freshness
+  threshold, is a stopped writer; a lifecycle whose close path never calls the deriver
+  while the policy switch is on is a writer that was never started.
+statement: While episodes keep closing, every closed episode must be followed by a
+  knowledge derivation. The newest session.closed line must name an episode a knowledge.derived
+  line names, or be younger than session.freshness.stale_minutes; and while session.knowledge_on_end
+  is on, the lifecycle source that closes an episode must call the deriver.
+status: active
+class: blocking
+depends_on:
+- majordomus.lifecycle-observed@1
+tags:
+- knowledge
+- sessions
+- continuity
+- health
+x-majordomus:
+  validator: knowledge_lifecycle
+  category: knowledge
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - knowledge-writer-observed
+  - knowledge-derived-at-the-boundary
+  - knowledge-failure-is-recorded
+  tests:
+  - test/cases/563_knowledge_is_derived_at_the_boundary.sh
+  - test/cases/565_knowledge_switch_and_failure_leave_evidence.sh
+  - test/cases/708_health_sees_a_stopped_knowledge_writer.sh
+```
+
+</details>

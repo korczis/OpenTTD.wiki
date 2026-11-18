@@ -1,15 +1,3 @@
----
-id: project.personal-tooling-stays-uncommitted
-version: 1
-kind: rule
-title: The imported personal agent tooling stays local and uncommitted
-description: .claude/, .aiad/, .agents/ and .codex/ hold personal commands, agents, skills and hooks imported for reference. They are excluded through .git/info/exclude, never .gitignore, and never committed; a principle worth keeping is written once into the shared layer instead.
-statement: Never commit .claude/, .aiad/, .agents/ or .codex/; exclude them through .git/info/exclude, and write any principle worth keeping from them once into AGENTS.md or .ai/.
-status: active
-class: blocking
-depends_on: []
-tags: [tooling, privacy, layout]
----
 
 # Rationale
 
@@ -28,3 +16,33 @@ A staged path under one of the four directories blocks the commit.
 # Related
 
 `AGENTS.md` (`.claude/` and `.aiad/`), ADR 0010.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.personal-tooling-stays-uncommitted
+version: 1
+kind: rule
+title: The imported personal agent tooling stays local and uncommitted
+description: .claude/, .aiad/, .agents/ and .codex/ hold personal commands, agents,
+  skills and hooks imported for reference. They are excluded through .git/info/exclude,
+  never .gitignore, and never committed; a principle worth keeping is written once
+  into the shared layer instead.
+statement: Never commit .claude/, .aiad/, .agents/ or .codex/; exclude them through
+  .git/info/exclude, and write any principle worth keeping from them once into AGENTS.md
+  or .ai/.
+status: active
+class: blocking
+depends_on: []
+tags:
+- tooling
+- privacy
+- layout
+```
+
+</details>

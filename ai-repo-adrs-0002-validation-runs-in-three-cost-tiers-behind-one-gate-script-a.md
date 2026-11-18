@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0002
-kind: adr
-title: Validation runs in three cost tiers behind one gate script, and a report never claims a step that did not run
-status: proposed
-date: 2026-07-23
-tags:
-  - validation
-  - gating
-  - reporting
-related:
-  - rule:project.never-report-unrun-validation-as-pass
-  - file:tools/gate.sh
-  - file:research/README.md
-  - file:research/experiment-template.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:ad96e57c4ad014a28667773bfbcecd55a6669a8a
-    - commit:83133b7cef6be3c638c94e2226dde363881fdc7f
-    - file:tools/gate.sh
-    - file:research/README.md
-    - file:research/experiment-template.md
----
 
 # 2. Validation runs in three cost tiers behind one gate script, and a report never claims a step that did not run
 
@@ -62,3 +37,39 @@ run is reported as NOT RUN.
 - The baseline measured when the tiers landed: `tools/gate.sh change`, 98/98 ctest PASS.
 - The tier names are reused by `tools/research/research validate --gate` (ADR 0005).
 - The gate never commits or pushes and never touches files outside the repository.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0002
+kind: adr
+title: Validation runs in three cost tiers behind one gate script, and a report never
+  claims a step that did not run
+status: proposed
+date: 2026-07-23
+tags:
+- validation
+- gating
+- reporting
+related:
+- rule:project.never-report-unrun-validation-as-pass
+- file:tools/gate.sh
+- file:research/README.md
+- file:research/experiment-template.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:ad96e57c4ad014a28667773bfbcecd55a6669a8a
+  - commit:83133b7cef6be3c638c94e2226dde363881fdc7f
+  - file:tools/gate.sh
+  - file:research/README.md
+  - file:research/experiment-template.md
+```
+
+</details>

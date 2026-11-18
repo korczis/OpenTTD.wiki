@@ -1,31 +1,3 @@
----
-schema: knowledge/v1
-id: macos-missing-baseset-hangs-headless-runs
-kind: knowledge
-class: fact
-title: "On macOS a missing base graphics set hangs every headless run instead of failing it"
-description: "When a regression ctest case times out at 120 s, or a research run exits 124 with no research_status line."
-status: verified
-epistemics: observed
-date: 2026-11-15
-tags: [macos, regression, baseset, ctest, environment]
-about: research/baseset-prerequisite-macos.md
-route: documentation
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:b86f1cb7f7f6b399221df460776f60641694c438
-    - file:research/baseset-prerequisite-macos.md
-    - issue:I0008
-    - issue:I0021
-relations:
-  - type: documents
-    target: file:.ai/repo/project/issues/I0008.yaml
-  - type: supports
-    target: file:.ai/repo/project/issues/I0021.yaml
-  - type: relates_to
-    target: file:tools/gate.sh
----
 
 # Fact
 
@@ -49,3 +21,44 @@ that error is a modal Cocoa dialog (`NSAlert runModal`) even under `-vnull -snul
 Before reading a regression timeout as a code defect, check
 `ls ~/Documents/OpenTTD/baseset/`. The prerequisite lives outside the repository and no gate
 checks it.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: macos-missing-baseset-hangs-headless-runs
+kind: knowledge
+class: fact
+title: On macOS a missing base graphics set hangs every headless run instead of failing
+  it
+description: When a regression ctest case times out at 120 s, or a research run exits
+  124 with no research_status line.
+status: verified
+epistemics: observed
+date: 2026-11-15
+tags:
+- macos
+- regression
+- baseset
+- ctest
+- environment
+about: research/baseset-prerequisite-macos.md
+route: documentation
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:b86f1cb7f7f6b399221df460776f60641694c438
+  - file:research/baseset-prerequisite-macos.md
+  - issue:I0008
+  - issue:I0021
+relations:
+- type: documents
+  target: file:.ai/repo/project/issues/I0008.yaml
+- type: supports
+  target: file:.ai/repo/project/issues/I0021.yaml
+- type: relates_to
+  target: file:tools/gate.sh
+```
+
+</details>

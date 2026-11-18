@@ -62,3 +62,7 @@ Both compete for the same towns and industries. Values come from the console's `
 | 34 | 1952-11-04 | 648779 | 18014 |
 | 35 | 1952-12-05 | 738501 | 18773 |
 | 36 | 1953-01-05 | 794737 | 19132 |
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

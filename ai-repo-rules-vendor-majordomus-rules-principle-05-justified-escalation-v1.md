@@ -1,15 +1,3 @@
----
-id: majordomus.justified-escalation
-version: 1
-kind: rule
-title: Escalate capability and effort only when justified
-description: The profile sets the default capability and effort; escalation is recorded, never assumed.
-statement: Run at the profile's capability class and effort, and when you raise either, record that you did and why.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,24 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.justified-escalation
+version: 1
+kind: rule
+title: Escalate capability and effort only when justified
+description: The profile sets the default capability and effort; escalation is recorded,
+  never assumed.
+statement: Run at the profile's capability class and effort, and when you raise either,
+  record that you did and why.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

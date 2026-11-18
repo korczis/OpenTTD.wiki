@@ -1,23 +1,3 @@
----
-id: majordomus.bootstrap-integrity
-version: 1
-kind: rule
-title: Bootstrap integrity
-description: The path from a human reader to the AI layer is unbroken — README.md names AGENTS.md, every generated instruction file points at .ai/README.md, and none of them carries a rule of its own.
-statement: A person reaches the AI layer through README.md and AGENTS.md, every generated instruction file points at .ai/README.md, and none of them carries a rule of its own.
-status: active
-class: blocking
-depends_on: [majordomus.minimum-sufficient-context@1]
-tags: [bootstrap, projection]
-
-x-majordomus:
-  validator: bootstrap
-  category: bootstrap
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [projection-generation, context-budget, bootstrap-chain]
-  tests: [test/cases/03_update.sh, test/cases/899_a_bootstrap_names_only_rules_in_force.sh]
----
 
 # Rationale
 
@@ -39,3 +19,42 @@ A violation is a `FAIL` finding under the category `bootstrap` (`rule-refs` for 
 # Verification
 
 `mj_validate_bootstrap` decides it, dispatched from `doctor, watch`. The behavioural cases `test/cases/03_update.sh` and `test/cases/899_a_bootstrap_names_only_rules_in_force.sh` (the rule ids and both grades) prove it, and CI runs them.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.bootstrap-integrity
+version: 1
+kind: rule
+title: Bootstrap integrity
+description: The path from a human reader to the AI layer is unbroken — README.md
+  names AGENTS.md, every generated instruction file points at .ai/README.md, and none
+  of them carries a rule of its own.
+statement: A person reaches the AI layer through README.md and AGENTS.md, every generated
+  instruction file points at .ai/README.md, and none of them carries a rule of its
+  own.
+status: active
+class: blocking
+depends_on:
+- majordomus.minimum-sufficient-context@1
+tags:
+- bootstrap
+- projection
+x-majordomus:
+  validator: bootstrap
+  category: bootstrap
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - projection-generation
+  - context-budget
+  - bootstrap-chain
+  tests:
+  - test/cases/03_update.sh
+  - test/cases/899_a_bootstrap_names_only_rules_in_force.sh
+```
+
+</details>

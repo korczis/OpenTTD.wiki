@@ -1,19 +1,3 @@
----
-schema: context/v1
-id: ai.repo.rules
-kind: context
-title: Repository rules
-description: The rule object format, where rules live, how they are loaded and composed.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
-children:
-  require_contract: true
-  exempt: [.ai/repo/rules/vendor]
----
 
 # Repository rules
 
@@ -97,3 +81,29 @@ is not applied at all.
 The effective set is additive: every active vendored rule plus every active project rule.
 A project rule may add a constraint. There is no override mechanism: nothing here disables
 or weakens a vendored rule, and a project rule may not reuse a vendored identity.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.rules
+kind: context
+title: Repository rules
+description: The rule object format, where rules live, how they are loaded and composed.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+children:
+  require_contract: true
+  exempt:
+  - .ai/repo/rules/vendor
+```
+
+</details>

@@ -39,3 +39,7 @@ A separate process speaking the admin network, exposing REST.
 reuses existing primitives (listener, JSON, CSPRNG), adds no dependency/thread/savegame change, and
 keeps all game-state access on the main thread where it is safe by construction. The one cost — an
 inbound HTTP parser — is bounded and self-contained. See `04-architecture-decision-record.md`.
+
+---
+
+**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

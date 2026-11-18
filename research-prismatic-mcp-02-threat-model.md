@@ -69,3 +69,7 @@ scraping the token; the developer accidentally enabling a remote bind.
 
 Every item above maps to a test or an explicit "staged" note in `05-implementation-plan.md` and
 `09-testing.md`; nothing is claimed as covered that is not.
+
+---
+
+**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

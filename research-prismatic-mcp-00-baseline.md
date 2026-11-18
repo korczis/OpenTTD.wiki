@@ -73,3 +73,7 @@ confirms the in-game vertical is achievable on this machine.
 
 `PASS` — repository state recovered, toolchain verified building, policy and reusable primitives
 identified. Cleared to proceed to full system map and threat model.
+
+---
+
+**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

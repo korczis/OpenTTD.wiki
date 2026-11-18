@@ -25,3 +25,7 @@ What wasn't covered, what's uncertain, what would need a higher validation tier 
 ## Status
 
 One of: `PASS` / `FAIL` / `PARTIAL` / `NOT RUN` / `NOT APPLICABLE` — see `research/README.md` for definitions. If in doubt, pick the lower-confidence status.
+
+---
+
+**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)

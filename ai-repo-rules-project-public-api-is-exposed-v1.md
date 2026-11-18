@@ -1,15 +1,3 @@
----
-id: project.public-api-is-exposed
-version: 1
-kind: rule
-title: OpenTTD's public C++ API is exposed through MCP and OpenAPI, derived and measured
-description: Every game-state command (the Commands enum), every console command, and every static function of the Script API is reachable through MCP and documented in the panel's OpenAPI document, by derivation from the sources and the live catalogue, never by a hand-written list. Coverage is measured from the sources by tools/research/mcp-rhai's mcp-api-coverage.
-statement: Expose every Commands enum entry as openttd.cmd.<Name> (<Name> its Cmd* function without the prefix, as its DEF_CMD_TRAIT declares), every Script API static function as openttd.api.<Class>.<Function>, and every console command through the derived console surface, each with its OpenAPI route; keep mcp-api-coverage at 100% in every dimension.
-status: active
-class: blocking
-depends_on: [project.mcp-surfaces-are-derived@1, project.game-state-mutates-only-through-commands@1]
-tags: [mcp, openapi, api, coverage, derivation]
----
 
 # Rationale
 
@@ -61,3 +49,40 @@ console 87/87 reachable (3 gated). The rule is met in every dimension.
 
 `mcp-api-coverage` below 100% blocks a claim that the API is exposed. There is no Majordomus
 validator for it; the check and review enforce it.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.public-api-is-exposed
+version: 1
+kind: rule
+title: OpenTTD's public C++ API is exposed through MCP and OpenAPI, derived and measured
+description: Every game-state command (the Commands enum), every console command,
+  and every static function of the Script API is reachable through MCP and documented
+  in the panel's OpenAPI document, by derivation from the sources and the live catalogue,
+  never by a hand-written list. Coverage is measured from the sources by tools/research/mcp-rhai's
+  mcp-api-coverage.
+statement: Expose every Commands enum entry as openttd.cmd.<Name> (<Name> its Cmd*
+  function without the prefix, as its DEF_CMD_TRAIT declares), every Script API static
+  function as openttd.api.<Class>.<Function>, and every console command through the
+  derived console surface, each with its OpenAPI route; keep mcp-api-coverage at 100%
+  in every dimension.
+status: active
+class: blocking
+depends_on:
+- project.mcp-surfaces-are-derived@1
+- project.game-state-mutates-only-through-commands@1
+tags:
+- mcp
+- openapi
+- api
+- coverage
+- derivation
+```
+
+</details>

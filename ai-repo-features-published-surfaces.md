@@ -1,20 +1,4 @@
----
-schema: feature/v1
-id: published-surfaces
-kind: feature
-title: Published surfaces derived from the repository
-short_title: Surfaces
-headline: The site, the wiki and the Markdown index tables, all generated from what git tracks and the .ai/ layer, and checked on every commit.
-summary: tools/surfaces renders every tracked Markdown document to a GitHub Pages site and the GitHub wiki, keeps generated regions inside the documents current, and fails the commit on a stale region or a dangling link.
-status: stable
-weight: 60
-areas: [validation]
-audiences: [research-owner]
-docs: [tools/surfaces/README.md, README.md]
-adrs: [adr-0012]
-related: [supervised-ai-layer]
-tags: [site, wiki, pages, documentation, derivation]
----
+# Published surfaces derived from the repository
 
 ## What it does
 
@@ -35,3 +19,44 @@ tags: [site, wiki, pages, documentation, derivation]
 It publishes nothing a person writes for the site alone, and it does not edit upstream's
 documents: those are exempted from the link check by path in `surfaces.toml`. The wiki is
 overwritten on every sync, so an edit made there is lost.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (15 fields)</summary>
+
+```yaml
+schema: feature/v1
+id: published-surfaces
+kind: feature
+title: Published surfaces derived from the repository
+short_title: Surfaces
+headline: The site, the wiki and the Markdown index tables, all generated from what
+  git tracks and the .ai/ layer, and checked on every commit.
+summary: tools/surfaces renders every tracked Markdown document to a GitHub Pages
+  site and the GitHub wiki, keeps generated regions inside the documents current,
+  and fails the commit on a stale region or a dangling link.
+status: stable
+weight: 60
+areas:
+- validation
+audiences:
+- research-owner
+docs:
+- tools/surfaces/README.md
+- README.md
+adrs:
+- adr-0012
+related:
+- supervised-ai-layer
+tags:
+- site
+- wiki
+- pages
+- documentation
+- derivation
+```
+
+</details>

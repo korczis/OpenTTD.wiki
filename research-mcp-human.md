@@ -320,3 +320,7 @@ requests. Single clicks stay in the log.
   language needs its own phrases, or matching on the widget index the model also reports.
 - **Planner only sees the map.** The route ignores town authority ratings, costs and rail
   crossings. A failed drag shows the game's own error message, and the bot continues.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

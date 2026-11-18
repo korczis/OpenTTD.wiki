@@ -62,3 +62,7 @@ Both compete for the same towns and industries. Values come from the console's `
 | 34 | 1952-11-07 | 505988 | 20486 |
 | 35 | 1952-12-08 | 531312 | 21690 |
 | 36 | 1953-01-08 | 569771 | 22199 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

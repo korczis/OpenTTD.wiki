@@ -212,3 +212,7 @@ When saving, each `script-data-type` starts with the type marker saved as `uint8
   - (no data follows)
 
 The first data type is always a `SQSL_TABLE`.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

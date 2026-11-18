@@ -208,3 +208,7 @@ This is an issue with dual-stack Docker containers. If there is no default
 IPv6 resolver and IPv6 traffic is preferred, DNS requests will time out after
 5 seconds. To resolve this, use an IPv4 DNS server for your Docker container,
 for example by adding `--dns 1.1.1.1` to your `docker run` command.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)

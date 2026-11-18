@@ -173,3 +173,7 @@ win the game, and games run for years. The same rule holds for any investment th
 
 B, the unplanned bot, grew more here (95210 against 39873) when A served fewer industries. That fits A's
 own lines taking producers B would otherwise have reached.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

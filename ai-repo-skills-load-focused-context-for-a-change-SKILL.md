@@ -1,17 +1,3 @@
----
-schema: skill/v1
-id: load-focused-context-for-a-change
-version: 1
-title: Load focused context for a change in the substrate or the fork
-description: Resolve, from the paths a task will touch, the subsystem map, rules, decisions, knowledge and tests that apply, without reading the .ai/ tree or the subsystem end to end.
-status: draft
-tags: [context, navigation, knowledge, tests]
-related: [derive-the-ai-layer-from-history]
-inputs:
-  - the paths the task will change, or a symbol or concept to find them from
-outputs:
-  - the effective context chain for each path, the decisions and records it names, the tests and gate tier to run
----
 
 # Purpose
 
@@ -63,3 +49,31 @@ to run, and after the change, the impacted records you re-read with what you con
   `majordomus context resolve src/vehicle_base.h` gives the vehicles map (pools, who may mutate).
 - A savegame field: `majordomus context resolve src/saveload/vehicle_sl.cpp` gives the save/load map
   and rule `project.savegame-fields-are-version-gated`.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+schema: skill/v1
+id: load-focused-context-for-a-change
+version: 1
+title: Load focused context for a change in the substrate or the fork
+description: Resolve, from the paths a task will touch, the subsystem map, rules,
+  decisions, knowledge and tests that apply, without reading the .ai/ tree or the
+  subsystem end to end.
+status: draft
+tags:
+- context
+- navigation
+- knowledge
+- tests
+related:
+- derive-the-ai-layer-from-history
+inputs:
+- the paths the task will change, or a symbol or concept to find them from
+outputs:
+- the effective context chain for each path, the decisions and records it names, the
+  tests and gate tier to run
+```
+
+</details>

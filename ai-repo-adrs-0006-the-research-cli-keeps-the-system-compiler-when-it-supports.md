@@ -1,27 +1,3 @@
----
-schema: adr/v1
-id: adr-0006
-kind: adr
-title: The research CLI keeps the system compiler when it supports source_location and falls back to Homebrew LLVM only when it does not
-status: proposed
-date: 2026-07-24
-tags:
-  - toolchain
-  - macos
-  - build
-related:
-  - file:tools/research/lib/common.sh
-  - file:tools/research/research
-  - file:research/tooling.md
-  - file:CLAUDE.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:6f36288ff9cd5cd8e9a857c85575c6e75f87e350
-    - commit:19b32cafd6c8742b0eeb266017541b07403fc75e
-    - file:tools/research/lib/common.sh
-    - file:research/tooling.md
----
 
 # 6. The research CLI keeps the system compiler when it supports source_location and falls back to Homebrew LLVM only when it does not
 
@@ -51,3 +27,38 @@ An explicit `CC`/`CXX` always wins.
   2026-11-15).
 - The toolchain decision is recorded in each experiment's manifest with the rest of the build
   facts.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0006
+kind: adr
+title: The research CLI keeps the system compiler when it supports source_location
+  and falls back to Homebrew LLVM only when it does not
+status: proposed
+date: 2026-07-24
+tags:
+- toolchain
+- macos
+- build
+related:
+- file:tools/research/lib/common.sh
+- file:tools/research/research
+- file:research/tooling.md
+- file:CLAUDE.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:6f36288ff9cd5cd8e9a857c85575c6e75f87e350
+  - commit:19b32cafd6c8742b0eeb266017541b07403fc75e
+  - file:tools/research/lib/common.sh
+  - file:research/tooling.md
+```
+
+</details>

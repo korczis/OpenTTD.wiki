@@ -1,15 +1,3 @@
----
-id: project.no-upstream-interaction
-version: 1
-kind: rule
-title: Nothing from this fork reaches upstream OpenTTD
-description: korczis/OpenTTD is a personal research fork, public on GitHub; upstream's contribution policy closes LLM-generated work, and the research goal never needs a contribution. A push, issue or pull request against OpenTTD/OpenTTD is out of bounds, and the upstream remote is fetch-only.
-statement: Never push to, open an issue against, or open a pull request against OpenTTD/OpenTTD; keep every commit, branch and experiment in korczis/OpenTTD, and keep the upstream remote fetch-only.
-status: active
-class: blocking
-depends_on: []
-tags: [governance, upstream, fork]
----
 
 # Rationale
 
@@ -34,3 +22,33 @@ There is no tool validator: the push URL guard is mechanical, the rest is review
 # Related
 
 ADR 0001, ADR 0011, `AGENTS.md` (Ground rules).
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.no-upstream-interaction
+version: 1
+kind: rule
+title: Nothing from this fork reaches upstream OpenTTD
+description: korczis/OpenTTD is a personal research fork, public on GitHub; upstream's
+  contribution policy closes LLM-generated work, and the research goal never needs
+  a contribution. A push, issue or pull request against OpenTTD/OpenTTD is out of
+  bounds, and the upstream remote is fetch-only.
+statement: Never push to, open an issue against, or open a pull request against OpenTTD/OpenTTD;
+  keep every commit, branch and experiment in korczis/OpenTTD, and keep the upstream
+  remote fetch-only.
+status: active
+class: blocking
+depends_on: []
+tags:
+- governance
+- upstream
+- fork
+```
+
+</details>

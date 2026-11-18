@@ -1,24 +1,3 @@
----
-schema: context/v1
-id: fork.process
-kind: context
-title: Working on the fork's own process, site and history
-description: What binds a change to the fork's documentation, its site, its CI workflows and its history.
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 200
-tracks:
-  - 'README.md'
-  - 'AGENTS.md'
-  - 'CLAUDE.md'
-  - 'GEMINI.md'
-  - 'surfaces.toml'
-  - 'tools/surfaces/**'
-  - '.github/workflows/surfaces.yml'
----
 
 # Working on the fork's own process, site and history
 
@@ -38,3 +17,34 @@ tracks:
 - Knowledge `fork-history-carries-issue-trailers`, `upstream-rebase-2026-11-15`.
 - Commit messages end with `Refs: I00NN` for the issue they serve. The plan is under
   `.ai/repo/project/`; `majordomus plan next` names the next issue.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.process
+kind: context
+title: Working on the fork's own process, site and history
+description: What binds a change to the fork's documentation, its site, its CI workflows
+  and its history.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 200
+tracks:
+- README.md
+- AGENTS.md
+- CLAUDE.md
+- GEMINI.md
+- surfaces.toml
+- tools/surfaces/**
+- .github/workflows/surfaces.yml
+```
+
+</details>

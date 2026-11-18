@@ -47,3 +47,7 @@ also scores this kind of air route positive once a round trip counts both direct
 | 10 | None | 35853 | 37817 | 100000 | 12 | 0 |
 | 11 | None | 37021 | 40088 | 100000 | 12 | 0 |
 | 12 | None | 38514 | 42710 | 100000 | 12 | 0 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

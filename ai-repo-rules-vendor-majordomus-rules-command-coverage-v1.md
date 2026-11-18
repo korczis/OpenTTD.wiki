@@ -1,23 +1,3 @@
----
-id: majordomus.command-coverage
-version: 1
-kind: rule
-title: Every public command is exercised and refuted
-description: Every public command has a behavioural test and a negative test, computed from the registry and the coverage each case declares about itself rather than from a list someone maintains.
-statement: Coverage is owed to every public command from the moment it is registered; a case declares which commands it exercises and which failure modes it asserts, and a public command that no case declares in both layers is a failure.
-status: active
-class: blocking
-depends_on: [majordomus.verify-outcomes@1]
-tags: [command, tests]
-
-x-majordomus:
-  validator: command_coverage
-  category: command
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [command-coverage]
-  tests: [test/cases/31_command_coverage.sh]
----
 
 # Rationale
 
@@ -45,3 +25,39 @@ one reports the rule as skipped.
 
 `mj_validate_command_coverage` decides it, dispatched from `doctor, watch`. The behavioural
 case `test/cases/31_command_coverage.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.command-coverage
+version: 1
+kind: rule
+title: Every public command is exercised and refuted
+description: Every public command has a behavioural test and a negative test, computed
+  from the registry and the coverage each case declares about itself rather than from
+  a list someone maintains.
+statement: Coverage is owed to every public command from the moment it is registered;
+  a case declares which commands it exercises and which failure modes it asserts,
+  and a public command that no case declares in both layers is a failure.
+status: active
+class: blocking
+depends_on:
+- majordomus.verify-outcomes@1
+tags:
+- command
+- tests
+x-majordomus:
+  validator: command_coverage
+  category: command
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - command-coverage
+  tests:
+  - test/cases/31_command_coverage.sh
+```
+
+</details>

@@ -74,3 +74,7 @@ month from 14 on.
 | 24 | 171030 | 6 | 6631 |
 | 30 | 320504 | 6 | 7244 |
 | 36 | **444381** | 6 | 7805 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

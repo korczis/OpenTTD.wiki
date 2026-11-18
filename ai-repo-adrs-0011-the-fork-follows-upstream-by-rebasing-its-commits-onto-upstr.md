@@ -1,25 +1,3 @@
----
-schema: adr/v1
-id: adr-0011
-kind: adr
-title: The fork follows upstream by rebasing its commits onto upstream master, and upstream is a fetch-only remote
-status: proposed
-date: 2026-11-15
-tags:
-  - upstream
-  - history
-  - rebase
-related:
-  - rule:project.no-upstream-interaction
-  - file:AGENTS.md
-  - file:.ai/repo/adrs/0001-this-fork-is-a-private-research-target-and-never-interacts-w.md
-  - file:.ai/repo/workflows/upstream-sync.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:81b26a6497a8f547a5f4358fa74d4e667a06560b
-    - file:AGENTS.md
----
 
 # 11. The fork follows upstream by rebasing its commits onto upstream master, and upstream is a fetch-only remote
 
@@ -56,3 +34,36 @@ as one linear series on top of upstream.
 - The procedure is `.ai/repo/workflows/upstream-sync.md`.
 - The 2026-11-15 rebase: 24/24 patches unchanged, one overlapping file
   (`src/console_cmds.cpp`), no conflict.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0011
+kind: adr
+title: The fork follows upstream by rebasing its commits onto upstream master, and
+  upstream is a fetch-only remote
+status: proposed
+date: 2026-11-15
+tags:
+- upstream
+- history
+- rebase
+related:
+- rule:project.no-upstream-interaction
+- file:AGENTS.md
+- file:.ai/repo/adrs/0001-this-fork-is-a-private-research-target-and-never-interacts-w.md
+- file:.ai/repo/workflows/upstream-sync.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:81b26a6497a8f547a5f4358fa74d4e667a06560b
+  - file:AGENTS.md
+```
+
+</details>

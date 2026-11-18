@@ -117,3 +117,7 @@ cmake --build build-gate-research -j"$(sysctl -n hw.ncpu)" --target openttd open
 ```
 
 A default build (`OPTION_RESEARCH_INSTRUMENTATION=OFF`) does not contain any of this.
+
+---
+
+**Linked from 2 document(s):** [Playing on official public servers: the vanilla client](research-vanilla-client) · [Research / validation layer](research-README)

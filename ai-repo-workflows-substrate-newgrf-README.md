@@ -1,22 +1,4 @@
----
-schema: context/v1
-id: fork.substrate.newgrf
-kind: context
-title: "NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution"
-description: "When a change touches GRF loading or configuration, an action or Action 0 property handler, a callback/resolver, NewGRF storage, or GRF matching in savegames and multiplayer."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/newgrf.cpp'
-  - 'src/newgrf.h'
-  - 'src/newgrf_*'
-  - 'src/newgrf/**'
-  - 'src/saveload/newgrf_sl.*'
----
+# NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution
 
 ## Purpose and ownership
 
@@ -94,3 +76,38 @@ groups and resolvers. Owns the GRF configuration lists (`_grfconfig`, `_grfconfi
 - To trace a vehicle callback: start at `src/newgrf_engine.cpp:GetVehicleCallback`, then `src/newgrf_spritegroup.cpp:SpriteGroup::Resolve`; inspect with the NewGRF inspect window, validate under `-d desync=2`.
 - To diagnose "NewGRF mismatch" on join: compare MD5s via `ReceiveServerCheckNewGRFs` with `-d grf=1,net=3`.
 - To add an Action 0 property: edit the feature's newgrf_act0_<feature>.cpp in the `src/newgrf/` directory, keep saved results version-gated, validate with `tools/gate.sh change`.
+
+---
+
+**Linked from 7 document(s):** [Graphics and sprites: blitters, sprite cache and loaders, zoom, palette animation, dirty-rect redraw, fonts, text layout and base sets](ai-repo-workflows-substrate-graphics-and-sprites-README) · [Graphics, sounds and music come from replaceable base sets and NewGRFs, and the engine ships no proprietary data](ai-repo-adrs-0028-graphics-sounds-and-music-come-from-replaceable-base-sets-an) · [Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame](ai-repo-workflows-substrate-original-data-and-game-init-README) · [Rail, road and infrastructure: rail/road types, track bits, signals and path reservations, waypoints, airports, objects, tile areas](ai-repo-workflows-substrate-rail-road-and-infrastructure-README) · [Sound and music: sound and music drivers, the mixer thread, sound effects, sound loaders, base sound and music sets](ai-repo-workflows-substrate-sound-and-music-README) · [Strings and languages: english.txt, strgen, StringID and parameters, plurals, genders and cases, translations, text input and currencies](ai-repo-workflows-substrate-strings-and-languages-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.newgrf
+kind: context
+title: 'NewGRF: GRF scanning, staged loading, per-action and per-feature handlers,
+  callbacks and sprite-group resolution'
+description: When a change touches GRF loading or configuration, an action or Action
+  0 property handler, a callback/resolver, NewGRF storage, or GRF matching in savegames
+  and multiplayer.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/newgrf.cpp
+- src/newgrf.h
+- src/newgrf_*
+- src/newgrf/**
+- src/saveload/newgrf_sl.*
+```
+
+</details>

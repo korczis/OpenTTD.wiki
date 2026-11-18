@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.rules.project
-kind: context
-title: Project rules
-description: The rules this repository writes for itself, resolved together with the vendored baseline.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Project rules
 
@@ -28,3 +15,26 @@ in both directions. A rule without one is normative for whoever reads it and enf
 reviewer; `class` still says what a violation means. Write the second kind when the tool
 cannot decide the question — a validator that always passes is worse than admitting a
 reviewer owns it.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.rules.project
+kind: context
+title: Project rules
+description: The rules this repository writes for itself, resolved together with the
+  vendored baseline.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

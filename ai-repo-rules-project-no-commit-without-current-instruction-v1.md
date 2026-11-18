@@ -1,15 +1,3 @@
----
-id: project.no-commit-without-current-instruction
-version: 1
-kind: rule
-title: A commit or a push needs an explicit instruction for this change, now
-description: Approval in an earlier turn, or for a different change, does not carry forward. History rewrites and force pushes need the same instruction, naming the rewrite.
-statement: Commit, push, rewrite history or force-push only on an explicit, current instruction from the owner that covers this change.
-status: active
-class: blocking
-depends_on: []
-tags: [governance, git, consent]
----
 
 # Rationale
 
@@ -31,3 +19,31 @@ Without the instruction, the worker stops and asks; it does not commit "to be sa
 # Related
 
 ADR 0011, `AGENTS.md` (Ground rules).
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.no-commit-without-current-instruction
+version: 1
+kind: rule
+title: A commit or a push needs an explicit instruction for this change, now
+description: Approval in an earlier turn, or for a different change, does not carry
+  forward. History rewrites and force pushes need the same instruction, naming the
+  rewrite.
+statement: Commit, push, rewrite history or force-push only on an explicit, current
+  instruction from the owner that covers this change.
+status: active
+class: blocking
+depends_on: []
+tags:
+- governance
+- git
+- consent
+```
+
+</details>

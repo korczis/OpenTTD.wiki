@@ -1,23 +1,3 @@
----
-id: majordomus.session-lifecycle
-version: 1
-kind: rule
-title: The episode boundary is drawn below the model, and its working context is local
-description: Where a provider fires session events, the episode is opened and closed by that provider's hook rather than by the model, the start event hands the worker the bounded briefing the policy declares, and the working context each open freezes stays under the ignored half of the layer, carries the declared keys, and never carries a conversation.
-statement: An episode boundary a provider can observe is drawn by that provider's hook, proven by driving a payload through it; the start event hands the worker a briefing bounded by the policy and the other events write nothing to standard output; every open episode has a working context, and the store of working contexts is ignored, untracked, contract-shaped and free of transcripts.
-status: active
-class: blocking
-depends_on: [majordomus.sessions-are-workers@1, majordomus.session-records@1]
-tags: [session, provider, evidence]
-
-x-majordomus:
-  validator: session_lifecycle
-  category: session
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [session-lifecycle]
-  tests: [test/cases/54_session_lifecycle_hooks.sh]
----
 
 # Rationale
 
@@ -104,3 +84,45 @@ decides the provider state, both dispatched from `doctor, watch`. The behavioura
 `test/cases/54_session_lifecycle_hooks.sh` proves the wiring, the idempotence of every event,
 the briefing the start event writes and the silence of the other two; `test/cases/55_session_context.sh` proves the document's
 contract and the findings each mutation of it produces. ADR 0015 records the decision; ADR 0017 records the briefing and the compaction event.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.session-lifecycle
+version: 1
+kind: rule
+title: The episode boundary is drawn below the model, and its working context is local
+description: Where a provider fires session events, the episode is opened and closed
+  by that provider's hook rather than by the model, the start event hands the worker
+  the bounded briefing the policy declares, and the working context each open freezes
+  stays under the ignored half of the layer, carries the declared keys, and never
+  carries a conversation.
+statement: An episode boundary a provider can observe is drawn by that provider's
+  hook, proven by driving a payload through it; the start event hands the worker a
+  briefing bounded by the policy and the other events write nothing to standard output;
+  every open episode has a working context, and the store of working contexts is ignored,
+  untracked, contract-shaped and free of transcripts.
+status: active
+class: blocking
+depends_on:
+- majordomus.sessions-are-workers@1
+- majordomus.session-records@1
+tags:
+- session
+- provider
+- evidence
+x-majordomus:
+  validator: session_lifecycle
+  category: session
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - session-lifecycle
+  tests:
+  - test/cases/54_session_lifecycle_hooks.sh
+```
+
+</details>

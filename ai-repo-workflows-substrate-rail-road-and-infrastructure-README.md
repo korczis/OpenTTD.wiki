@@ -1,67 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.rail-road-and-infrastructure
-kind: context
-title: "Rail, road and infrastructure: rail/road types, track bits, signals and path reservations, waypoints, airports, objects, tile areas"
-description: "Read before changing track or road building, rail/road types, signals or PBS reservations, waypoints, airport layouts, objects (HQ, lighthouses), tile-area iterators, or the construction toolbars."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/rail.cpp'
-  - 'src/rail.h'
-  - 'src/rail_gui.*'
-  - 'src/rail_type.h'
-  - 'src/rail_cmd.*'
-  - 'src/road.*'
-  - 'src/road_func.h'
-  - 'src/road_gui.*'
-  - 'src/road_internal.h'
-  - 'src/road_map.cpp'
-  - 'src/road_type.h'
-  - 'src/road_cmd.*'
-  - 'src/elrail*'
-  - 'src/pbs.*'
-  - 'src/signal*'
-  - 'src/track_*'
-  - 'src/waypoint*'
-  - 'src/airport*'
-  - 'src/object*'
-  - 'src/bridge_gui.cpp'
-  - 'src/bridge_type.h'
-  - 'src/dock_gui.cpp'
-  - 'src/terraform_gui.*'
-  - 'src/tree_gui.cpp'
-  - 'src/autoslope.h'
-  - 'src/slope_*'
-  - 'src/direction_*'
-  - 'src/tilearea*'
-  - 'src/transport_type.h'
-  - 'src/animated_tile*'
-  - 'src/table/railtypes.h'
-  - 'src/table/roadtypes.h'
-  - 'src/table/airport_defaults.h'
-  - 'src/table/airport_movement.h'
-  - 'src/table/airporttile_ids.h'
-  - 'src/table/airporttiles.h'
-  - 'src/table/track_data.h'
-  - 'src/table/track_land.h'
-  - 'src/table/elrail_data.h'
-  - 'src/table/signal_data.h'
-  - 'src/table/object_land.h'
-  - 'src/table/road_land.h'
-  - 'src/table/autorail.h'
-  - 'src/table/bridge_land.h'
-  - 'src/saveload/labelmaps_sl.cpp'
-  - 'src/saveload/waypoint_sl.cpp'
-  - 'src/saveload/object_sl.cpp'
-  - 'src/saveload/airport_sl.cpp'
-  - 'src/saveload/animated_tile_sl.cpp'
-  - 'docs/elrail*'
----
 
 # Rail, road and infrastructure
 
@@ -242,3 +178,83 @@ object callbacks are [NewGRF](ai-repo-workflows-substrate-newgrf-README); the co
   `src/pbs.cpp:TryReserveRailTrack`; run a saved network of trains under `-d desync=2`.
 - To let research code build infrastructure: post `BuildRailLong`/`BuildRoadLong` as a company
   through `Command<>::Post` or a script; never write tiles directly (ADR 0008).
+
+---
+
+**Linked from 8 document(s):** [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [The map is a flat array of tiles whose behaviour is dispatched by tile type through a table of tile procedures](ai-repo-adrs-0023-the-map-is-a-flat-array-of-tiles-whose-behaviour-is-dispatch) · [Towns, industries, stations and cargo: who produces, who holds and who moves cargo](ai-repo-workflows-substrate-towns-industries-stations-README) · [Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF](ai-repo-workflows-substrate-vehicles-and-pathfinding-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README) · [World generation: GenerateWorld phases, TGP and the original generator, heightmaps, seeds, the scenario editor](ai-repo-workflows-substrate-world-generation-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.rail-road-and-infrastructure
+kind: context
+title: 'Rail, road and infrastructure: rail/road types, track bits, signals and path
+  reservations, waypoints, airports, objects, tile areas'
+description: Read before changing track or road building, rail/road types, signals
+  or PBS reservations, waypoints, airport layouts, objects (HQ, lighthouses), tile-area
+  iterators, or the construction toolbars.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/rail.cpp
+- src/rail.h
+- src/rail_gui.*
+- src/rail_type.h
+- src/rail_cmd.*
+- src/road.*
+- src/road_func.h
+- src/road_gui.*
+- src/road_internal.h
+- src/road_map.cpp
+- src/road_type.h
+- src/road_cmd.*
+- src/elrail*
+- src/pbs.*
+- src/signal*
+- src/track_*
+- src/waypoint*
+- src/airport*
+- src/object*
+- src/bridge_gui.cpp
+- src/bridge_type.h
+- src/dock_gui.cpp
+- src/terraform_gui.*
+- src/tree_gui.cpp
+- src/autoslope.h
+- src/slope_*
+- src/direction_*
+- src/tilearea*
+- src/transport_type.h
+- src/animated_tile*
+- src/table/railtypes.h
+- src/table/roadtypes.h
+- src/table/airport_defaults.h
+- src/table/airport_movement.h
+- src/table/airporttile_ids.h
+- src/table/airporttiles.h
+- src/table/track_data.h
+- src/table/track_land.h
+- src/table/elrail_data.h
+- src/table/signal_data.h
+- src/table/object_land.h
+- src/table/road_land.h
+- src/table/autorail.h
+- src/table/bridge_land.h
+- src/saveload/labelmaps_sl.cpp
+- src/saveload/waypoint_sl.cpp
+- src/saveload/object_sl.cpp
+- src/saveload/airport_sl.cpp
+- src/saveload/animated_tile_sl.cpp
+- docs/elrail*
+```
+
+</details>

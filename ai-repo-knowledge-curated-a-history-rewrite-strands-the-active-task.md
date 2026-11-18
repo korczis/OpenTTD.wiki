@@ -1,26 +1,3 @@
----
-schema: knowledge/v1
-id: a-history-rewrite-strands-the-active-task
-kind: knowledge
-class: lesson
-title: "Rewriting history under an active task leaves finish nothing to accept"
-description: "Before rewriting fork history while a Majordomus task is open, or when finish refuses with 'diverged from recorded head'."
-status: verified
-epistemics: observed
-date: 2026-11-15
-tags: [majordomus, history, lifecycle, push]
-route: project
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0020
-    - file:.ai/repo/skills/close-a-task-after-a-history-rewrite/SKILL.md
-relations:
-  - type: relates_to
-    target: file:.ai/repo/knowledge/curated/fork-history-carries-issue-trailers.md
-  - type: relates_to
-    target: file:.ai/repo/adrs/0010-majordomus-supervises-this-fork-and-the-ai-layer-is-its-trac.md
----
 
 # Lesson
 
@@ -38,3 +15,37 @@ procedure is the skill `close-a-task-after-a-history-rewrite`.
 
 Rewrite history before `majordomus start`, or close the task first and start a new one after
 the rewrite. A task that spans a rewrite cannot be finished, only handed over.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-history-rewrite-strands-the-active-task
+kind: knowledge
+class: lesson
+title: Rewriting history under an active task leaves finish nothing to accept
+description: Before rewriting fork history while a Majordomus task is open, or when
+  finish refuses with 'diverged from recorded head'.
+status: verified
+epistemics: observed
+date: 2026-11-15
+tags:
+- majordomus
+- history
+- lifecycle
+- push
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0020
+  - file:.ai/repo/skills/close-a-task-after-a-history-rewrite/SKILL.md
+relations:
+- type: relates_to
+  target: file:.ai/repo/knowledge/curated/fork-history-carries-issue-trailers.md
+- type: relates_to
+  target: file:.ai/repo/adrs/0010-majordomus-supervises-this-fork-and-the-ai-layer-is-its-trac.md
+```
+
+</details>

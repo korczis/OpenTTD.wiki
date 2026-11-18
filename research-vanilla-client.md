@@ -75,3 +75,7 @@ release revision, which is exactly what it expects, and your chosen name. Nothin
 `client_name = Player` and `participate_survey = no` (mode 600) and scans no fork AI. A join to a
 real public server has not been run by this tooling: the revision match is read from the build,
 and the first join is yours to make.
+
+---
+
+**Linked from 3 document(s):** [08 — Tool Catalog](research-prismatic-mcp-08-tool-catalog) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

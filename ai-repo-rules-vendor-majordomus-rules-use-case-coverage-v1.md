@@ -1,24 +1,3 @@
----
-id: majordomus.use-case-coverage
-version: 1
-kind: rule
-title: Use-case coverage
-description: Every public command, and every guaranteed claim and MCP tool the policy asks for, is named and run by at least one active use case whose scenario executes against the real tool; a gap is a failure or a report according to the policy, never silence.
-statement: A capability the policy requires coverage for is demonstrated by an executable use case, and a capability without one is a named gap.
-status: active
-class: blocking
-depends_on: [majordomus.catalogue-integrity@1]
-tags: [use-cases, evidence]
-
-x-majordomus:
-  validator: use_case_coverage
-  category: use-case
-  enforced_by: [doctor, check, finish]
-  policy_key: use_cases_covered
-  exit_code: 10
-  claims: [use-case-coverage]
-  tests: [test/cases/94_use_cases.sh]
----
 
 # Rationale
 
@@ -45,3 +24,41 @@ the policy key `use_cases_covered` refuses completion.
 
 `mj_validate_use_case_coverage` decides it, dispatched from `doctor, check, finish`. The
 behavioural case `test/cases/94_use_cases.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.use-case-coverage
+version: 1
+kind: rule
+title: Use-case coverage
+description: Every public command, and every guaranteed claim and MCP tool the policy
+  asks for, is named and run by at least one active use case whose scenario executes
+  against the real tool; a gap is a failure or a report according to the policy, never
+  silence.
+statement: A capability the policy requires coverage for is demonstrated by an executable
+  use case, and a capability without one is a named gap.
+status: active
+class: blocking
+depends_on:
+- majordomus.catalogue-integrity@1
+tags:
+- use-cases
+- evidence
+x-majordomus:
+  validator: use_case_coverage
+  category: use-case
+  enforced_by:
+  - doctor
+  - check
+  - finish
+  policy_key: use_cases_covered
+  exit_code: 10
+  claims:
+  - use-case-coverage
+  tests:
+  - test/cases/94_use_cases.sh
+```
+
+</details>

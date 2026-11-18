@@ -161,3 +161,7 @@ about 8500 a month at the end against B's 850.
 This run predates the bot's eight freight lines (bridge 4cf4a62), so it built four lines at most.
 The baseline is still the same bot without a plan. A duel against a strong AI (`mcp-duel
 --opponent AdmiralAI`) waits for that AI to be downloaded.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

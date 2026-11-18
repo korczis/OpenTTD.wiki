@@ -133,3 +133,7 @@ out of the text `prismatic_mcp approvals` prints.
 
 Observer effect: one catalogue build per command (two list calls), and the coverage increments
 for the calls themselves.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

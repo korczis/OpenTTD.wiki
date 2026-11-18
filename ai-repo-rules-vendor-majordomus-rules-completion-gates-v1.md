@@ -1,23 +1,3 @@
----
-id: majordomus.completion-gates
-version: 1
-kind: rule
-title: Completion is gated
-description: A task reaches the outcome completed only when no validation gate its own change set selects is known to be failing, and a gate's verdict discharges nothing once the files that select it have changed since the run.
-statement: The gates a change must pass are derived from the repository's CI model and the change's own paths; a gate known to be failing, or whose recorded run no longer describes the tree, refuses the outcome completed; a gate that has never reported is recorded as unverified and never as passing; and no surface may reach that judgement a second time.
-status: active
-class: blocking
-depends_on: [majordomus.obligation-closure@1]
-tags: [tasks, evidence, completion, ci]
-
-x-majordomus:
-  validator: completion_gates
-  category: gate
-  policy_key: gates_passed
-  enforced_by: [check, finish]
-  exit_code: 10
-  tests: [test/cases/131_completion_gates.sh, test/cases/578_an_unknown_gate_refuses_completed.sh]
----
 
 # Rationale
 
@@ -97,3 +77,43 @@ finding; `check` and every other outcome report it without refusing.
 `test/cases/131_completion_gates.sh` proves the verdicts, and
 `test/cases/578_an_unknown_gate_refuses_completed.sh` proves that an unreadable verdict refuses
 `completed` and nothing else; CI runs both.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.completion-gates
+version: 1
+kind: rule
+title: Completion is gated
+description: A task reaches the outcome completed only when no validation gate its
+  own change set selects is known to be failing, and a gate's verdict discharges nothing
+  once the files that select it have changed since the run.
+statement: The gates a change must pass are derived from the repository's CI model
+  and the change's own paths; a gate known to be failing, or whose recorded run no
+  longer describes the tree, refuses the outcome completed; a gate that has never
+  reported is recorded as unverified and never as passing; and no surface may reach
+  that judgement a second time.
+status: active
+class: blocking
+depends_on:
+- majordomus.obligation-closure@1
+tags:
+- tasks
+- evidence
+- completion
+- ci
+x-majordomus:
+  validator: completion_gates
+  category: gate
+  policy_key: gates_passed
+  enforced_by:
+  - check
+  - finish
+  exit_code: 10
+  tests:
+  - test/cases/131_completion_gates.sh
+  - test/cases/578_an_unknown_gate_refuses_completed.sh
+```
+
+</details>

@@ -543,3 +543,6 @@ cd openttd/.git/hooks
 ln -s -t . ../../../openttd_hooks/hooks/*
 ```
 
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

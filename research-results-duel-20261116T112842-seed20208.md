@@ -71,3 +71,7 @@ Runs on seed 20208 (36 months unless noted):
 
 Still open: bridges and tunnels in the bot (the passenger line on this seed needs a bridge), and
 capacity on one line (passing loops or signals), since a single track takes one train.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

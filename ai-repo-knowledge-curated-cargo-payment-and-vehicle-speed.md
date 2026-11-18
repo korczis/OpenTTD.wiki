@@ -1,31 +1,3 @@
----
-schema: knowledge/v1
-id: cargo-payment-and-vehicle-speed
-kind: knowledge
-class: fact
-title: "Income per delivery is distance times a time factor; ground vehicles cover about 0.036 tiles a day per km/h"
-description: "When a planner, bot or script estimates what a route earns, how long cargo is in transit, or which mode of transport pays."
-status: verified
-epistemics: observed
-date: 2026-11-16
-tags: [economy, cargo, payment, speed, planner, passengers, prices]
-about: src/economy.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0053
-    - issue:I0057
-    - file:src/aircraft_cmd.cpp
-    - file:src/economy.cpp
-    - file:src/table/cargo_const.h
-    - file:src/ground_vehicle.hpp
-    - file:src/vehicle_base.h
-    - file:src/train_cmd.cpp
-    - file:src/town_cmd.cpp
-    - file:src/table/pricebase.h
-    - file:tools/research/mcp-rhai/src/plan.rs
----
 
 # Fact
 
@@ -87,3 +59,46 @@ scaled by its engine's cost factor. The construction cost setting and inflation 
   which planner v3 reads. Still not modelled: station rating and catchment beyond the
   `supply_factor` parameter, terraforming and bridges. The planner says so in every answer
   (`not_modelled`).
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: cargo-payment-and-vehicle-speed
+kind: knowledge
+class: fact
+title: Income per delivery is distance times a time factor; ground vehicles cover
+  about 0.036 tiles a day per km/h
+description: When a planner, bot or script estimates what a route earns, how long
+  cargo is in transit, or which mode of transport pays.
+status: verified
+epistemics: observed
+date: 2026-11-16
+tags:
+- economy
+- cargo
+- payment
+- speed
+- planner
+- passengers
+- prices
+about: src/economy.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0053
+  - issue:I0057
+  - file:src/aircraft_cmd.cpp
+  - file:src/economy.cpp
+  - file:src/table/cargo_const.h
+  - file:src/ground_vehicle.hpp
+  - file:src/vehicle_base.h
+  - file:src/train_cmd.cpp
+  - file:src/town_cmd.cpp
+  - file:src/table/pricebase.h
+  - file:tools/research/mcp-rhai/src/plan.rs
+```
+
+</details>

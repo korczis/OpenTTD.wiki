@@ -81,3 +81,7 @@ packets and does no further inspection of the payload itself.
 Although in our experience most patch-packs also use the services as offered
 by openttd.org, it is possible they use different services. Please be mindful
 about this.
+
+---
+
+**Linked from 2 document(s):** [Contributing to OpenTTD](CONTRIBUTING) · [Multiplayer manual for OpenTTD](docs-multiplayer)

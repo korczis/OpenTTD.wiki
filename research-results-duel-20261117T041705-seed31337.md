@@ -81,3 +81,7 @@ re-plan was not needed (it is still unmeasured).
 
 One seed, one run each. The order rule is generic (score first), but the size of the gain depends on
 how far a passenger pair scores below the freight lines.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

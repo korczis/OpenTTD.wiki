@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.adrs
-kind: context
-title: Architecture decisions
-description: Accepted, durable decisions about how this repository is built.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Architecture decisions
 
@@ -43,9 +30,9 @@ themselves stay hand-written.
 | [adr-0013](ai-repo-adrs-0013-every-openttd-process-may-run-its-own-mcp-server-and-its-vie) | proposed | Every OpenTTD process may run its own MCP server, and its view tools act on the local viewport only, with no command and no approval |
 | [adr-0014](ai-repo-adrs-0014-interface-input-from-an-agent-is-armed-per-process-by-the-ow) | proposed | Interface input from an agent is armed per process by the owner and yields to the owner's mouse, and every action it causes is an ordinary client command |
 | [adr-0015](ai-repo-adrs-0015-the-fork-does-not-run-upstream-s-ci-workflows-on-push-pages) | proposed | The fork does not run upstream's CI workflows on push; Pages deploys from Surfaces alone |
-| [](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa) |  |  |
+| [adr-0016](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa) | proposed | Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire |
 | [adr-0017](ai-repo-adrs-0017-game-objects-live-in-typed-pools-addressed-by-strong-ids-nev) | proposed | Game objects live in typed pools addressed by strong IDs, never by persistent pointers |
-| [](ai-repo-adrs-0018-every-savegame-ever-written-stays-loadable-saved-fields-are) |  |  |
+| [adr-0018](ai-repo-adrs-0018-every-savegame-ever-written-stays-loadable-saved-fields-are) | proposed | Every savegame ever written stays loadable: saved fields are gated by SaveLoadVersion and old layouts are converted after load |
 | [adr-0019](ai-repo-adrs-0019-settings-are-declared-once-in-ini-tables-that-settingsgen-co) | proposed | Settings are declared once in ini tables that settingsgen compiles into the tables used by the config file, the savegame, the GUI and network sync |
 | [adr-0020](ai-repo-adrs-0020-player-facing-text-is-compiled-from-english-txt-by-strgen-an) | proposed | Player-facing text is compiled from english.txt by strgen, and translations arrive from eints and are never edited by hand |
 | [adr-0021](ai-repo-adrs-0021-ai-and-game-scripts-run-in-embedded-squirrel-against-a-gener) | proposed | AI and Game Scripts run in embedded Squirrel against a generated API, and old API versions are kept through compatibility scripts |
@@ -61,3 +48,29 @@ themselves stay hand-written.
 | [adr-0032](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service) | proposed | The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge |
 | [adr-0033](ai-repo-adrs-0033-every-panel-event-goes-out-on-zeromq-and-into-a-duckdb-store) | accepted | Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus |
 <!-- surfaces:end ai-adrs -->
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.adrs
+kind: context
+title: Architecture decisions
+description: Accepted, durable decisions about how this repository is built.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

@@ -71,3 +71,7 @@ and ended at 7.3 times B's value. Values from the duel's monthly lines:
 
 The fix from openttd-a0 (bridge b3e7722: a second line to the same site joins the company's
 station) was not yet installed in this run.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

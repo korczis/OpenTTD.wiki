@@ -1,24 +1,3 @@
----
-schema: adr/v1
-id: adr-0033
-kind: adr
-title: Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus
-status: accepted
-date: 2026-11-18
-tags:
-  - panel
-  - events
-  - data
-  - integration
-related:
-  - file:tools/research/mcp-rhai/src/panel.rs
-  - file:research/mcp-control.md
-  - file:.ai/repo/rules/project/mcp-surfaces-are-derived.v1.md
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0080
----
 
 # 33. Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus
 
@@ -87,3 +66,35 @@ Majordomus.
   (`store`, on by default here), and the panel runs without it, reporting "store: off" in
   `/api/status`.
 - The event tap is the one place to add further sinks.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0033
+kind: adr
+title: Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store,
+  per instance, from one tap on the bus
+status: accepted
+date: 2026-11-18
+tags:
+- panel
+- events
+- data
+- integration
+related:
+- file:tools/research/mcp-rhai/src/panel.rs
+- file:research/mcp-control.md
+- file:.ai/repo/rules/project/mcp-surfaces-are-derived.v1.md
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0080
+```
+
+</details>

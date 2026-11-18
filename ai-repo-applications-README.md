@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.applications
-kind: context
-title: Applications
-description: The contexts the tool suits, when each fits and when it does not, composed from use cases.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Applications
 
@@ -21,3 +8,26 @@ which use cases it composes, which rules and responsibilities it leans on; and a
 it back; `majordomus usecase validate` refuses a reference that resolves one way only.
 
 `does_not_fit_when` is required: a catalogue that only lists fits is marketing.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.applications
+kind: context
+title: Applications
+description: The contexts the tool suits, when each fits and when it does not, composed
+  from use cases.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

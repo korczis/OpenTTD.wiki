@@ -1,23 +1,3 @@
----
-id: majordomus.lifecycle-observed
-version: 1
-kind: rule
-title: Lifecycle observation
-description: A store that can be read is not a store that is being written. While episodes go on opening, the records a future worker resumes from must go on advancing, every lifecycle event received must leave evidence it arrived, and an episode that outlives the staleness threshold must be named rather than left open.
-statement: While episodes keep opening, the newest checkpoint and the newest handover for this worktree and branch must be within the policy's freshness thresholds; every provider lifecycle event received must be recorded before any guard runs; and an open episode older than the stale threshold is a finding.
-status: active
-class: blocking
-depends_on: [majordomus.handover-integrity@1]
-tags: [sessions, continuity, health]
-
-x-majordomus:
-  validator: lifecycle
-  category: lifecycle
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [session-lifecycle]
-  tests: [test/cases/130_lifecycle_survives_a_stale_task.sh, test/cases/132_health_sees_a_stopped_writer.sh]
----
 
 # Rationale
 
@@ -69,3 +49,43 @@ exits 10. Under `watch` the same violation is reported as drift and the command 
 `test/cases/132_health_sees_a_stopped_writer.sh` prove it — the first that the lifecycle now
 runs against the exact state that stopped it, the second that health goes red when the writer
 stops — and CI runs both.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.lifecycle-observed
+version: 1
+kind: rule
+title: Lifecycle observation
+description: A store that can be read is not a store that is being written. While
+  episodes go on opening, the records a future worker resumes from must go on advancing,
+  every lifecycle event received must leave evidence it arrived, and an episode that
+  outlives the staleness threshold must be named rather than left open.
+statement: While episodes keep opening, the newest checkpoint and the newest handover
+  for this worktree and branch must be within the policy's freshness thresholds; every
+  provider lifecycle event received must be recorded before any guard runs; and an
+  open episode older than the stale threshold is a finding.
+status: active
+class: blocking
+depends_on:
+- majordomus.handover-integrity@1
+tags:
+- sessions
+- continuity
+- health
+x-majordomus:
+  validator: lifecycle
+  category: lifecycle
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - session-lifecycle
+  tests:
+  - test/cases/130_lifecycle_survives_a_stale_task.sh
+  - test/cases/132_health_sees_a_stopped_writer.sh
+```
+
+</details>

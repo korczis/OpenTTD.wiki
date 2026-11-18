@@ -61,3 +61,7 @@ If you are interested in helping out in this way, please ask a maintainer on Dis
 
 We would like to thank Alice I. Cecile for [writing about Open Code Review](https://shaping.systems/blog/open-code-review/) and inspiring us to try expanding our process.
 This guide was heavily inspired by the [Bevy contributor's guide](https://bevy.org/learn/contribute/helping-out/how-you-can-help/), under the MIT License, thanks also to everyone involved in that project.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

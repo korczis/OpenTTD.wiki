@@ -1,18 +1,3 @@
----
-schema: context/v1
-id: ai.repo.why
-kind: context
-title: Why this exists
-description: The operational failure modes this repository's work is a response to, the audiences that recognise them and the areas they fall under, each one a file every projection is derived from.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
-children:
-  require_contract: false
----
 
 # Why this exists
 
@@ -71,3 +56,29 @@ majordomus why validate     # schema, references with the nearest candidate, qua
 ```
 
 An empty catalogue is a valid one. This section starts empty on purpose.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.why
+kind: context
+title: Why this exists
+description: The operational failure modes this repository's work is a response to,
+  the audiences that recognise them and the areas they fall under, each one a file
+  every projection is derived from.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+children:
+  require_contract: false
+```
+
+</details>

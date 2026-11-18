@@ -1,19 +1,3 @@
----
-schema: skill/v1
-id: derive-the-ai-layer-from-history
-version: 1
-title: Derive the .ai/ layer from the fork's history
-description: Turn the fork's own commits into linked ADRs, plan issues, knowledge, features and why records, and prove every link resolves.
-status: draft
-tags: [majordomus, knowledge, adr, plan, traceability]
-related: [close-a-task-after-a-history-rewrite]
-inputs:
-  - the upstream remote fetched (`git fetch upstream master --no-tags`)
-  - an active task scoped to `.ai`
-outputs:
-  - ADRs, issues, knowledge records and features that cite full commit hashes
-  - every Majordomus validator reporting zero failures
----
 
 # Purpose
 
@@ -50,3 +34,32 @@ while the history already holds what it should say.
 
 The new or updated records, the validators' zero-failure lines quoted in the task's evidence,
 and one commit whose trailers name the issues it served.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+schema: skill/v1
+id: derive-the-ai-layer-from-history
+version: 1
+title: Derive the .ai/ layer from the fork's history
+description: Turn the fork's own commits into linked ADRs, plan issues, knowledge,
+  features and why records, and prove every link resolves.
+status: draft
+tags:
+- majordomus
+- knowledge
+- adr
+- plan
+- traceability
+related:
+- close-a-task-after-a-history-rewrite
+inputs:
+- the upstream remote fetched (`git fetch upstream master --no-tags`)
+- an active task scoped to `.ai`
+outputs:
+- ADRs, issues, knowledge records and features that cite full commit hashes
+- every Majordomus validator reporting zero failures
+```
+
+</details>

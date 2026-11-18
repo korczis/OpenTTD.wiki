@@ -1,7 +1,3 @@
----
-name: handover
-description: produce a continuation record body for the current task
----
 
 # Produce a continuation record body for the current task
 
@@ -31,3 +27,13 @@ Rules the writer enforces and will reject you for breaking:
 - `Verification` names commands that actually ran, with their exit codes.
 
 Pipe the result into `majordomus handover`.
+
+
+<details><summary>Record metadata (2 fields)</summary>
+
+```yaml
+name: handover
+description: produce a continuation record body for the current task
+```
+
+</details>

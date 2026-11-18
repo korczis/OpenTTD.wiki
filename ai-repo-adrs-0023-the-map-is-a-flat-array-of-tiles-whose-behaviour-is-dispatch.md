@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0023
-kind: adr
-title: The map is a flat array of tiles whose behaviour is dispatched by tile type through a table of tile procedures
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - map
-  - tiles
-related:
-  - file:.ai/repo/workflows/substrate/map-and-tiles/README.md
-  - file:.ai/repo/workflows/substrate/rail-road-and-infrastructure/README.md
-  - file:.ai/repo/workflows/substrate/towns-industries-stations/README.md
-  - file:src/tile_cmd.h
-  - file:src/landscape.cpp
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/tile_cmd.h
-    - file:src/landscape.cpp
-    - file:src/map_func.h
-    - issue:I0066
----
 
 # 23. The map is a flat array of tiles whose behaviour is dispatched by tile type through a table of tile procedures
 
@@ -61,3 +36,39 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
   `the-mcp-map-encoding-follows-tiletype-order`): a new tile type upstream changes it.
 - Maps: [map and tiles](ai-repo-workflows-substrate-map-and-tiles-README),
   [infrastructure](ai-repo-workflows-substrate-rail-road-and-infrastructure-README).
+
+---
+
+**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [Towns, industries, stations and cargo: who produces, who holds and who moves cargo](ai-repo-workflows-substrate-towns-industries-stations-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0023
+kind: adr
+title: The map is a flat array of tiles whose behaviour is dispatched by tile type
+  through a table of tile procedures
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- map
+- tiles
+related:
+- file:.ai/repo/workflows/substrate/map-and-tiles/README.md
+- file:.ai/repo/workflows/substrate/rail-road-and-infrastructure/README.md
+- file:.ai/repo/workflows/substrate/towns-industries-stations/README.md
+- file:src/tile_cmd.h
+- file:src/landscape.cpp
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/tile_cmd.h
+  - file:src/landscape.cpp
+  - file:src/map_func.h
+  - issue:I0066
+```
+
+</details>

@@ -1,15 +1,3 @@
----
-id: majordomus.define-done-first
-version: 1
-kind: rule
-title: Define done before executing
-description: The finish contract is evaluated line by line, and nothing else counts as done.
-statement: Know the contract a task must meet before starting it, and let the contract, not the worker's word, decide whether it is finished.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,24 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.define-done-first
+version: 1
+kind: rule
+title: Define done before executing
+description: The finish contract is evaluated line by line, and nothing else counts
+  as done.
+statement: Know the contract a task must meet before starting it, and let the contract,
+  not the worker's word, decide whether it is finished.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

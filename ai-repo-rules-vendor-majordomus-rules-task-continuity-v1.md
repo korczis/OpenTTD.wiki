@@ -1,23 +1,3 @@
----
-id: majordomus.task-continuity
-version: 1
-kind: rule
-title: Task continuity
-description: A task finished as partial or blocked should leave a handover record, not only a note section.
-statement: A task finished as partial or blocked leaves a handover record, not only a note section.
-status: active
-class: advisory
-depends_on: [majordomus.handovers-carry-state@1]
-tags: [continuity, finish]
-
-x-majordomus:
-  validator: continuity
-  category: continuity
-  enforced_by: [finish]
-  exit_code: 0
-  claims: [handover-record]
-  tests: [test/cases/25_continuity_lifecycle.sh]
----
 
 # Rationale
 
@@ -34,3 +14,36 @@ A violation is a `WARN` finding under the category `continuity`; the command con
 # Verification
 
 `mj_validate_continuity` decides it, dispatched from `finish`. The behavioural case `test/cases/25_continuity_lifecycle.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.task-continuity
+version: 1
+kind: rule
+title: Task continuity
+description: A task finished as partial or blocked should leave a handover record,
+  not only a note section.
+statement: A task finished as partial or blocked leaves a handover record, not only
+  a note section.
+status: active
+class: advisory
+depends_on:
+- majordomus.handovers-carry-state@1
+tags:
+- continuity
+- finish
+x-majordomus:
+  validator: continuity
+  category: continuity
+  enforced_by:
+  - finish
+  exit_code: 0
+  claims:
+  - handover-record
+  tests:
+  - test/cases/25_continuity_lifecycle.sh
+```
+
+</details>

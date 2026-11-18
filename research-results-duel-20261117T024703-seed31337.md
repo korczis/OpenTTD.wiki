@@ -76,3 +76,7 @@ for a turn on the exit) targets that.
 | 24 | 257859 | 6 | 20267 |
 | 30 | 385879 | 6 | 23420 |
 | 36 | **518138** | 6 | 27849 |
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

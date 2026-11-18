@@ -79,3 +79,7 @@ Across the three seeds, with the bot of each run's last version (36 months):
 The baseline B is the same bot without the planner's portfolio: it builds four bus routes and
 never rail. A stronger opponent (another AI from BaNaNaS, or the same bot with a plan) is the next
 test of the planning itself.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

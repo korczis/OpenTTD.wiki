@@ -1,15 +1,3 @@
----
-id: project.published-surfaces-are-derived
-version: 1
-kind: rule
-title: Every published surface is derived, and a stale region or a dangling link blocks the change
-description: The site, the wiki and the generated Markdown regions are produced by tools/surfaces from tracked Markdown, git and the .ai/ layer. Nothing published is hand-written, and surfaces check passes before a change lands.
-statement: Publish documentation only through tools/surfaces, edit the source document and never a generated region, page or wiki entry, and keep tools/surfaces/surfaces check passing (no stale region, no relative link or anchor to nothing).
-status: active
-class: blocking
-depends_on: []
-tags: [documentation, publication, derivation]
----
 
 # Rationale
 
@@ -44,3 +32,33 @@ drift into a failure with a file and a line.
 # Related
 
 ADR 0012, `tools/surfaces/README.md`, `.github/workflows/surfaces.yml`, `surfaces.toml`.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.published-surfaces-are-derived
+version: 1
+kind: rule
+title: Every published surface is derived, and a stale region or a dangling link blocks
+  the change
+description: The site, the wiki and the generated Markdown regions are produced by
+  tools/surfaces from tracked Markdown, git and the .ai/ layer. Nothing published
+  is hand-written, and surfaces check passes before a change lands.
+statement: Publish documentation only through tools/surfaces, edit the source document
+  and never a generated region, page or wiki entry, and keep tools/surfaces/surfaces
+  check passing (no stale region, no relative link or anchor to nothing).
+status: active
+class: blocking
+depends_on: []
+tags:
+- documentation
+- publication
+- derivation
+```
+
+</details>

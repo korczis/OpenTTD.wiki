@@ -90,3 +90,7 @@ between two identical runs.
 **Decision:** the own plan is **off** (panel OWN_LINES 0) until a longer run shows whether its lines pay
 off. In 36 months they cost a fifth of the company's value. The bot keeps the feature (bridge 31fdb68,
 own_lines 0 by default).
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

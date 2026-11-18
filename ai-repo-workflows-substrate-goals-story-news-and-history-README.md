@@ -1,32 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.goals-story-news-and-history
-kind: context
-title: "Goals, story, news and history: GS goals, story pages and league tables, the news queue, signs, cheats, the gamelog and highscores"
-description: "Read before changing a goal, story page, league table, news item or sign (command, pool or window), a cheat, anything that writes or reads the gamelog, or the highscore table."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/goal*'
-  - 'src/story*'
-  - 'src/league*'
-  - 'src/news*'
-  - 'src/signs*'
-  - 'src/cheat*'
-  - 'src/gamelog*'
-  - 'src/highscore*'
-  - 'src/table/settings/news_display_settings.ini'
-  - 'src/saveload/goal_sl.cpp'
-  - 'src/saveload/story_sl.cpp'
-  - 'src/saveload/league_sl.cpp'
-  - 'src/saveload/signs_sl.cpp'
-  - 'src/saveload/cheat_sl.cpp'
-  - 'src/saveload/gamelog_sl.cpp'
----
 
 # Goals, story, news and history
 
@@ -185,3 +156,48 @@ windows](../game-windows/README.md); script classes: [scripting](ai-repo-workflo
   in the experiment manifest.
 - To touch a cheat: start at `src/cheat_gui.cpp:CheatWindow`, keep it offline-only, keep the
   `been_used` flag set; validate by saving and reloading.
+
+---
+
+**Linked from 5 document(s):** [Economy and companies: money, prices, inflation, loans, bankruptcy, mergers and cargodist](ai-repo-workflows-substrate-economy-and-companies-README) · [Game windows: main window, toolbars, status bar, intro, query and error windows, pickers, smallmap, graphs, company windows, framerate and help](ai-repo-workflows-substrate-game-windows-README) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite](ai-repo-workflows-substrate-scripting-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.goals-story-news-and-history
+kind: context
+title: 'Goals, story, news and history: GS goals, story pages and league tables, the
+  news queue, signs, cheats, the gamelog and highscores'
+description: Read before changing a goal, story page, league table, news item or sign
+  (command, pool or window), a cheat, anything that writes or reads the gamelog, or
+  the highscore table.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/goal*
+- src/story*
+- src/league*
+- src/news*
+- src/signs*
+- src/cheat*
+- src/gamelog*
+- src/highscore*
+- src/table/settings/news_display_settings.ini
+- src/saveload/goal_sl.cpp
+- src/saveload/story_sl.cpp
+- src/saveload/league_sl.cpp
+- src/saveload/signs_sl.cpp
+- src/saveload/cheat_sl.cpp
+- src/saveload/gamelog_sl.cpp
+```
+
+</details>

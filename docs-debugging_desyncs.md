@@ -57,3 +57,7 @@ will not be able to reproduce the desync and thus will be unable to fix it.
 
 You can find more theory on the causes and debugging of desyncs in the
 [desync documentation](docs-desync).
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)

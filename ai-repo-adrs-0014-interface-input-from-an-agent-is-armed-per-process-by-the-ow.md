@@ -1,25 +1,3 @@
----
-schema: adr/v1
-id: adr-0014
-kind: adr
-title: Interface input from an agent is armed per process by the owner and yields to the owner's mouse, and every action it causes is an ordinary client command
-status: proposed
-date: 2026-11-16
-tags:
-  - mcp
-  - security
-related:
-  - file:.ai/repo/adrs/0008-an-agent-reaches-the-game-through-an-embedded-loopback-mcp-s.md
-  - file:.ai/repo/adrs/0013-every-openttd-process-may-run-its-own-mcp-server-and-its-vie.md
-  - rule:project.game-state-mutates-only-through-commands
-  - file:src/prismatic_mcp/prismatic_mcp_ui.cpp
-  - file:research/mcp-human.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:f308b13c03b1778b7d4cf4a31f83749ffe35e024
-    - issue:I0044
----
 
 # 14. Interface input from an agent is armed per process by the owner and yields to the owner's mouse, and every action it causes is an ordinary client command
 
@@ -68,3 +46,36 @@ input path does not, and leaves to the owner whether that is the intended bounda
   an open dropdown's items; it is an upstream file the fork modifies and a rebase must carry.
 - Tests: `tools/research/mcp-human-e2e --test` asserts on the server's map; the C++ side's input
   path has no unit test (`src/tests/test_prismatic_mcp.cpp` covers the server's helpers).
+
+---
+
+**Linked from 2 document(s):** [04 — Architecture Decision Record (Phase 4)](research-prismatic-mcp-04-architecture-decision-record) · [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0014
+kind: adr
+title: Interface input from an agent is armed per process by the owner and yields
+  to the owner's mouse, and every action it causes is an ordinary client command
+status: proposed
+date: 2026-11-16
+tags:
+- mcp
+- security
+related:
+- file:.ai/repo/adrs/0008-an-agent-reaches-the-game-through-an-embedded-loopback-mcp-s.md
+- file:.ai/repo/adrs/0013-every-openttd-process-may-run-its-own-mcp-server-and-its-vie.md
+- rule:project.game-state-mutates-only-through-commands
+- file:src/prismatic_mcp/prismatic_mcp_ui.cpp
+- file:research/mcp-human.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:f308b13c03b1778b7d4cf4a31f83749ffe35e024
+  - issue:I0044
+```
+
+</details>

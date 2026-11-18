@@ -1,23 +1,3 @@
----
-schema: adr/v1
-id: adr-0012
-kind: adr
-title: Every published surface is derived from tracked Markdown, git and the .ai layer by one generic generator
-status: proposed
-date: 2026-11-15
-tags:
-  - site
-  - publication
-  - surfaces
-supersedes:
-  - adr-0009
-provenance:
-  origin: extracted
-  derived_from:
-    - file:tools/surfaces/surfaces.py
-    - file:.github/workflows/surfaces.yml
-    - decision:adr-0009
----
 
 # 12. Every published surface is derived from tracked Markdown, git and the .ai layer by one generic generator
 
@@ -83,3 +63,34 @@ discovers it.
 - Any edit made in the wiki is overwritten by the next sync.
 - The generator is written to be lifted into Majordomus as a shipped surface producer;
   nothing in it is specific to this fork.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0012
+kind: adr
+title: Every published surface is derived from tracked Markdown, git and the .ai layer
+  by one generic generator
+status: proposed
+date: 2026-11-15
+tags:
+- site
+- publication
+- surfaces
+supersedes:
+- adr-0009
+provenance:
+  origin: extracted
+  derived_from:
+  - file:tools/surfaces/surfaces.py
+  - file:.github/workflows/surfaces.yml
+  - decision:adr-0009
+```
+
+</details>

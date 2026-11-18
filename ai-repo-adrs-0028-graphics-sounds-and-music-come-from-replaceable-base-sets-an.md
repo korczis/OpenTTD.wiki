@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0028
-kind: adr
-title: Graphics, sounds and music come from replaceable base sets and NewGRFs, and the engine ships no proprietary data
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - graphics
-  - newgrf
-  - content
-related:
-  - file:.ai/repo/workflows/substrate/graphics-and-sprites/README.md
-  - file:.ai/repo/workflows/substrate/sound-and-music/README.md
-  - file:.ai/repo/workflows/substrate/newgrf/README.md
-  - file:src/base_media_base.h
-  - file:docs/directory_structure.md
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/base_media_base.h
-    - file:docs/directory_structure.md
-    - issue:I0066
----
 
 # 28. Graphics, sounds and music come from replaceable base sets and NewGRFs, and the engine ships no proprietary data
 
@@ -57,3 +32,39 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 - Research manifests record the base sets and NewGRFs used.
 - Maps: [graphics](ai-repo-workflows-substrate-graphics-and-sprites-README),
   [NewGRF](ai-repo-workflows-substrate-newgrf-README).
+
+---
+
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0028
+kind: adr
+title: Graphics, sounds and music come from replaceable base sets and NewGRFs, and
+  the engine ships no proprietary data
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- graphics
+- newgrf
+- content
+related:
+- file:.ai/repo/workflows/substrate/graphics-and-sprites/README.md
+- file:.ai/repo/workflows/substrate/sound-and-music/README.md
+- file:.ai/repo/workflows/substrate/newgrf/README.md
+- file:src/base_media_base.h
+- file:docs/directory_structure.md
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/base_media_base.h
+  - file:docs/directory_structure.md
+  - issue:I0066
+```
+
+</details>

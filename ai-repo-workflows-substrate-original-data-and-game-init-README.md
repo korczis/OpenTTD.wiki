@@ -1,28 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.original-data-and-game-init
-kind: context
-title: "Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame"
-description: "Read before editing a src/table/ data table of original TTD content (specs, draw layouts, town names, NewGRF debug variables) or the order of resets in InitializeGame."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/misc.cpp'
-  - 'src/table/build_industry.h'
-  - 'src/table/cargo_const.h'
-  - 'src/table/town_land.h'
-  - 'src/table/industry_land.h'
-  - 'src/table/station_land.h'
-  - 'src/table/clear_land.h'
-  - 'src/table/tree_land.h'
-  - 'src/table/water_land.h'
-  - 'src/table/townname.h'
-  - 'src/table/newgrf_debug_data.h'
----
 
 # Original data tables and game init
 
@@ -166,3 +141,43 @@ Two kinds of table, with different stakes:
   load path, validate with `tools/gate.sh change`.
 - To expose a NewGRF variable in the inspect window: add an `NIVariable` row in
   `src/table/newgrf_debug_data.h`, check it in a running game with the inspect tool.
+
+---
+
+**Linked from 3 document(s):** [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Towns, industries, stations and cargo: who produces, who holds and who moves cargo](ai-repo-workflows-substrate-towns-industries-stations-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.original-data-and-game-init
+kind: context
+title: 'Original data tables and game init: default industry, house and cargo specs,
+  tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame'
+description: Read before editing a src/table/ data table of original TTD content (specs,
+  draw layouts, town names, NewGRF debug variables) or the order of resets in InitializeGame.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/misc.cpp
+- src/table/build_industry.h
+- src/table/cargo_const.h
+- src/table/town_land.h
+- src/table/industry_land.h
+- src/table/station_land.h
+- src/table/clear_land.h
+- src/table/tree_land.h
+- src/table/water_land.h
+- src/table/townname.h
+- src/table/newgrf_debug_data.h
+```
+
+</details>

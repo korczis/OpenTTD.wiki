@@ -74,3 +74,7 @@ not differences of about 1%.
 | 24 | 185061 | 7 | 207792 | 19382 |
 | 30 | 374948 | 7 | 382428 | 23112 |
 | 36 | **552182** | 7 | 558331 | 27247 |
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

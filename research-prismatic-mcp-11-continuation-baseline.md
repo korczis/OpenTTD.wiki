@@ -33,3 +33,7 @@ session's own prior work, committed as `0a49a3dbb8`).
 MCP stack (no duplicate to consolidate). Continuation builds on it in place — same module, same
 console command, same architecture. The two known baseline gaps (native UI; dedicated-ON MCP build)
 are carried into the gap matrix, not silently skipped.
+
+---
+
+**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0020
-kind: adr
-title: Player-facing text is compiled from english.txt by strgen, and translations arrive from eints and are never edited by hand
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - strings
-  - translation
-  - build
-related:
-  - file:.ai/repo/workflows/substrate/strings-and-languages/README.md
-  - file:.ai/repo/workflows/substrate/build-and-packaging/README.md
-  - file:docs/eints.md
-  - file:src/lang/CMakeLists.txt
-provenance:
-  origin: extracted
-  derived_from:
-    - file:docs/eints.md
-    - file:src/lang/CMakeLists.txt
-    - file:src/strgen/strgen.cpp
-    - issue:I0066
----
 
 # 20. Player-facing text is compiled from english.txt by strgen, and translations arrive from eints and are never edited by hand
 
@@ -60,3 +35,39 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 - The fork's research strings, if any, go into `english.txt` behind the same gate as their code,
   and the fork ships no translations of them (ADR 0001: nothing goes upstream).
 - Map: [strings and languages](ai-repo-workflows-substrate-strings-and-languages-README).
+
+---
+
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console](ai-repo-workflows-substrate-gui-and-console-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0020
+kind: adr
+title: Player-facing text is compiled from english.txt by strgen, and translations
+  arrive from eints and are never edited by hand
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- strings
+- translation
+- build
+related:
+- file:.ai/repo/workflows/substrate/strings-and-languages/README.md
+- file:.ai/repo/workflows/substrate/build-and-packaging/README.md
+- file:docs/eints.md
+- file:src/lang/CMakeLists.txt
+provenance:
+  origin: extracted
+  derived_from:
+  - file:docs/eints.md
+  - file:src/lang/CMakeLists.txt
+  - file:src/strgen/strgen.cpp
+  - issue:I0066
+```
+
+</details>

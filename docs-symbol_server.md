@@ -32,3 +32,7 @@ minidump-stackwalk <crash.dmp> --symbols-url https://symbols.openttd.org
 
 For convenience, the above Symbol Server also check with Mozilla's Symbol Server in case any other library but OpenTTD is requested.
 This means files like `libc`, `kernel32.dll`, etc are all available on the above mentioned Symbol Server.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

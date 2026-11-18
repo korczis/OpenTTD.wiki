@@ -1,18 +1,3 @@
----
-id: majordomus.decision-threshold
-version: 1
-kind: rule
-title: The decision threshold
-description: A change that is hard to reverse records the decision behind it as a decision record, and names what it put in force; an ordinary change does not.
-statement: A change that alters an architecture, a durable contract, a data or storage semantic, a trust boundary, or the repository's own governance records a decision before it lands, and names in that record the rule, claim, document, implementation or case it put in force; nothing else needs one.
-status: active
-class: blocking
-depends_on: [majordomus.adr-integrity@1, majordomus.externalise-decisions@1]
-tags: [adrs, records, architecture]
-
-x-majordomus:
-  tests: [test/cases/99_adr.sh]
----
 
 # Rationale
 
@@ -66,3 +51,33 @@ records the change reaches instead of remembering them.
 Review, with `majordomus adr affected --base <ref>` as the aid: it lists the decisions whose
 own file or whose named paths the change set touches. `test/cases/99_adr.sh` proves that
 listing, and the format checks it depends on, by mutation.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.decision-threshold
+version: 1
+kind: rule
+title: The decision threshold
+description: A change that is hard to reverse records the decision behind it as a
+  decision record, and names what it put in force; an ordinary change does not.
+statement: A change that alters an architecture, a durable contract, a data or storage
+  semantic, a trust boundary, or the repository's own governance records a decision
+  before it lands, and names in that record the rule, claim, document, implementation
+  or case it put in force; nothing else needs one.
+status: active
+class: blocking
+depends_on:
+- majordomus.adr-integrity@1
+- majordomus.externalise-decisions@1
+tags:
+- adrs
+- records
+- architecture
+x-majordomus:
+  tests:
+  - test/cases/99_adr.sh
+```
+
+</details>

@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.knowledge.candidates
-kind: context
-title: Candidate records
-description: What the tool derived from the ledger and git at an episode boundary and nobody has reviewed yet, discovered as a knowledge source class.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Candidate records
 
@@ -44,3 +31,26 @@ The directory is tracked for the reason every closed session record is: a record
 machine can read is a record nobody reads. Add a candidate beside the session record it
 names; `doctor` names the ones version control does not hold, and the queue is measured
 against the policy's cap and age so that it is reviewed rather than accumulated.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.knowledge.candidates
+kind: context
+title: Candidate records
+description: What the tool derived from the ledger and git at an episode boundary
+  and nobody has reviewed yet, discovered as a knowledge source class.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

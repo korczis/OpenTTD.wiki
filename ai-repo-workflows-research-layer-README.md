@@ -1,19 +1,3 @@
----
-schema: context/v1
-id: fork.research-layer
-kind: context
-title: Working in the fork's research and gate tooling
-description: What binds a change to research/, tools/gate.sh and tools/research/, the fork's experimental scaffolding.
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 200
-tracks:
-  - 'research/**'
-  - 'tools/**'
----
 
 # Working in the fork's research and gate tooling
 
@@ -34,3 +18,29 @@ procedure for an experiment is `.ai/repo/workflows/research-experiment.md`.
   `bridge-control-is-coarse-ai-restart`.
 - Verify a change here with `bash tools/research/test/research_test.sh` and
   `tools/gate.sh change`.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.research-layer
+kind: context
+title: Working in the fork's research and gate tooling
+description: What binds a change to research/, tools/gate.sh and tools/research/,
+  the fork's experimental scaffolding.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 200
+tracks:
+- research/**
+- tools/**
+```
+
+</details>

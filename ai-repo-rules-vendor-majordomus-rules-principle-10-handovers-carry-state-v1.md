@@ -1,15 +1,3 @@
----
-id: majordomus.handovers-carry-state
-version: 1
-kind: rule
-title: Handovers transfer state, not transcripts
-description: A handover says what is true now and the one next action; never conversation history.
-statement: Write a handover as the current state and the next action, with computed front matter, and never paste a transcript, a diff or a narrative of the session into any record.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,25 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.handovers-carry-state
+version: 1
+kind: rule
+title: Handovers transfer state, not transcripts
+description: A handover says what is true now and the one next action; never conversation
+  history.
+statement: Write a handover as the current state and the next action, with computed
+  front matter, and never paste a transcript, a diff or a narrative of the session
+  into any record.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

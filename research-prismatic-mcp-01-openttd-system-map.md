@@ -138,3 +138,7 @@ control API with far less index-sync risk, giving a verifiable vertical first.
 nlohmann/json **3.11.3** vendored at `src/3rdparty/nlohmann/json.hpp`, `JSON_ASSERT` pre-wired in
 `stdafx.h:286`; used already by `crashlog.cpp`, `genworld.cpp`, `script/api/script_admin.cpp`. Include
 `"3rdparty/nlohmann/json.hpp"` and use `::array()`/`::parse`/`operator[]`. **No new dependency.**
+
+---
+
+**Linked from 3 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

@@ -170,3 +170,7 @@ from a held game. Before that change, two runs of one bot differed by up to 52%.
 of a few percent, or even +10.4%, are therefore not established. Diagonal track (+81%) and the script
 budget (+67%) are far larger than that. The own-lines question (0, 8 or 24) should be measured again
 with held-game duels, paired.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

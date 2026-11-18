@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0019
-kind: adr
-title: Settings are declared once in ini tables that settingsgen compiles into the tables used by the config file, the savegame, the GUI and network sync
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - settings
-  - build
-related:
-  - file:.ai/repo/workflows/substrate/settings/README.md
-  - file:.ai/repo/workflows/substrate/build-and-packaging/README.md
-  - file:.ai/repo/workflows/substrate/saveload/README.md
-  - file:.ai/repo/workflows/substrate/network/README.md
-  - file:src/settingsgen/settingsgen.cpp
-  - file:src/table/settings/CMakeLists.txt
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/settingsgen/settingsgen.cpp
-    - file:src/table/settings/CMakeLists.txt
-    - issue:I0066
----
 
 # 19. Settings are declared once in ini tables that settingsgen compiles into the tables used by the config file, the savegame, the GUI and network sync
 
@@ -62,3 +37,39 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 - Research runs record the settings that matter in `manifest.json` (ADR 0005) rather than trusting
   the machine's config.
 - Map: [settings](ai-repo-workflows-substrate-settings-README).
+
+---
+
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [Settings: declaration tables, settingsgen, config files, savegame and network sync](ai-repo-workflows-substrate-settings-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0019
+kind: adr
+title: Settings are declared once in ini tables that settingsgen compiles into the
+  tables used by the config file, the savegame, the GUI and network sync
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- settings
+- build
+related:
+- file:.ai/repo/workflows/substrate/settings/README.md
+- file:.ai/repo/workflows/substrate/build-and-packaging/README.md
+- file:.ai/repo/workflows/substrate/saveload/README.md
+- file:.ai/repo/workflows/substrate/network/README.md
+- file:src/settingsgen/settingsgen.cpp
+- file:src/table/settings/CMakeLists.txt
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/settingsgen/settingsgen.cpp
+  - file:src/table/settings/CMakeLists.txt
+  - issue:I0066
+```
+
+</details>

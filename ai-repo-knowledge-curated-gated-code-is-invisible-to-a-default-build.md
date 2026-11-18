@@ -1,28 +1,3 @@
----
-schema: knowledge/v1
-id: gated-code-is-invisible-to-a-default-build
-kind: knowledge
-class: lesson
-title: "A default build and its 98/98 tests say nothing about research code; verify with the option ON"
-description: "When rebasing onto upstream, merging, or changing a header the gated code includes."
-status: verified
-epistemics: decided
-date: 2026-11-15
-tags: [research, instrumentation, verification, upstream]
-about: cmake/Options.cmake
-route: enforcement
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0021
-    - file:cmake/Options.cmake
-    - file:src/console_cmds.cpp
-relations:
-  - type: supports
-    target: file:.ai/repo/rules/project/research-code-is-gated-and-labelled.v1.md
-  - type: documents
-    target: file:.ai/repo/workflows/upstream-sync.md
----
 
 # Lesson
 
@@ -39,3 +14,40 @@ tree applied all five commits without a conflict in `src/`, and the result still
 with `OPTION_PRISMATIC_MCP_SERVER=ON`: upstream had replaced `Debug(net, 1, ...)` with
 `Debug(Facility::Net, Severity::..., ...)`. `tools/gate.sh change` built and passed 98/98 on it all
 along; `tools/gate.sh research` failed with 20 errors until the calls were ported.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: gated-code-is-invisible-to-a-default-build
+kind: knowledge
+class: lesson
+title: A default build and its 98/98 tests say nothing about research code; verify
+  with the option ON
+description: When rebasing onto upstream, merging, or changing a header the gated
+  code includes.
+status: verified
+epistemics: decided
+date: 2026-11-15
+tags:
+- research
+- instrumentation
+- verification
+- upstream
+about: cmake/Options.cmake
+route: enforcement
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0021
+  - file:cmake/Options.cmake
+  - file:src/console_cmds.cpp
+relations:
+- type: supports
+  target: file:.ai/repo/rules/project/research-code-is-gated-and-labelled.v1.md
+- type: documents
+  target: file:.ai/repo/workflows/upstream-sync.md
+```
+
+</details>

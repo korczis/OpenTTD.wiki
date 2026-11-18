@@ -1,22 +1,3 @@
----
-id: majordomus.knowledge-graph
-version: 1
-kind: rule
-title: Knowledge graph integrity
-description: The graph the knowledge compiler builds from what the repository states has one node per identity, no edge with a missing end or without provenance, and no declared path or tracked source that no longer exists; a broken owned reference is a failure, a broken link an author wrote in prose is not.
-statement: No two sources claim one node id; every edge Majordomus derives from a structured field names an existing node at both ends and the line it was observed on; every declared path and every tracked source exists in the working tree. A link written in prose that resolves to nothing is reported and never fails.
-status: active
-class: advisory
-depends_on: []
-tags: [knowledge, integrity]
-
-x-majordomus:
-  validator: knowledge_graph
-  category: knowledge
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  tests: [test/cases/3075_knowledge_validate_judges_the_graph.sh, test/cases/74_knowledge_edges.sh]
----
 
 # Rationale
 
@@ -69,3 +50,39 @@ deleted from the working tree, an edge without provenance, a broken link in pros
 proves the command's verdict, the doctor and watch levels, that doctor names the graph
 buildable, and that nothing is written. `test/cases/74_knowledge_edges.sh` proves the
 compiler's own refusals.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.knowledge-graph
+version: 1
+kind: rule
+title: Knowledge graph integrity
+description: The graph the knowledge compiler builds from what the repository states
+  has one node per identity, no edge with a missing end or without provenance, and
+  no declared path or tracked source that no longer exists; a broken owned reference
+  is a failure, a broken link an author wrote in prose is not.
+statement: No two sources claim one node id; every edge Majordomus derives from a
+  structured field names an existing node at both ends and the line it was observed
+  on; every declared path and every tracked source exists in the working tree. A link
+  written in prose that resolves to nothing is reported and never fails.
+status: active
+class: advisory
+depends_on: []
+tags:
+- knowledge
+- integrity
+x-majordomus:
+  validator: knowledge_graph
+  category: knowledge
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  tests:
+  - test/cases/3075_knowledge_validate_judges_the_graph.sh
+  - test/cases/74_knowledge_edges.sh
+```
+
+</details>

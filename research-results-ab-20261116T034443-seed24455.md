@@ -57,3 +57,7 @@ on links that carry less than their vehicles can.
 | 10 | 1950-11-12 | 35293 | 62423 | 100000 | 8 | 0 |
 | 11 | 1950-12-03 | 35091 | 62749 | 100000 | 8 | 0 |
 | 12 | 1951-01-03 | 35250 | 63672 | 100000 | 8 | 0 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

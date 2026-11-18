@@ -28,3 +28,7 @@ CPUs.
 Another option to avoid excessive lags is to reduce the accuracy of link
 graph calculations. Generally the accuracy is inversely correlated to the
 CPU requirements of the MCF algorithm.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

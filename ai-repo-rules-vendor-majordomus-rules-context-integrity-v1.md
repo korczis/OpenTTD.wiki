@@ -1,23 +1,3 @@
----
-id: majordomus.context-integrity
-version: 1
-kind: rule
-title: Context integrity
-description: Every directory of the AI layer carries a context document, each one carries the contract, they compose into one deterministic chain for every path, and a tree that does not validate resolves nothing.
-statement: Every directory of the layer carries a context document unless the contract governing it exempts its children, every document carries the contract with a unique identity, every reference resolves within its ancestor chain, no final document is superseded, no descendant weakens what an ancestor requires, and the effective context for any path is computed from the tree root down in one deterministic order.
-status: active
-class: blocking
-depends_on: [majordomus.ai-layout-integrity@1, majordomus.minimum-sufficient-context@1]
-tags: [context, layout, ai]
-
-x-majordomus:
-  validator: context
-  category: context
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [context-documents, context-coverage, context-impact]
-  tests: [test/cases/69_context_documents.sh]
----
 
 # Rationale
 
@@ -51,3 +31,45 @@ answer for a tree with any problem rather than answering partially.
 
 `mj_validate_context` decides it, dispatched from `doctor, watch`. The behavioural case
 `test/cases/69_context_documents.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.context-integrity
+version: 1
+kind: rule
+title: Context integrity
+description: Every directory of the AI layer carries a context document, each one
+  carries the contract, they compose into one deterministic chain for every path,
+  and a tree that does not validate resolves nothing.
+statement: Every directory of the layer carries a context document unless the contract
+  governing it exempts its children, every document carries the contract with a unique
+  identity, every reference resolves within its ancestor chain, no final document
+  is superseded, no descendant weakens what an ancestor requires, and the effective
+  context for any path is computed from the tree root down in one deterministic order.
+status: active
+class: blocking
+depends_on:
+- majordomus.ai-layout-integrity@1
+- majordomus.minimum-sufficient-context@1
+tags:
+- context
+- layout
+- ai
+x-majordomus:
+  validator: context
+  category: context
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - context-documents
+  - context-coverage
+  - context-impact
+  tests:
+  - test/cases/69_context_documents.sh
+```
+
+</details>

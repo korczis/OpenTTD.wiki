@@ -96,3 +96,7 @@ What did not work:
 | 36 | **454403** | 5 | 27228 |
 
 This is one seed. Repeating it on 20208 and 4242 would show whether the gain holds.
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

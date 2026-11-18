@@ -1,30 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.sound-and-music
-kind: context
-title: "Sound and music: sound and music drivers, the mixer thread, sound effects, sound loaders, base sound and music sets"
-description: "Read before changing a sound or music driver, the mixer, a sound loader or resampler, how a game event plays a sound effect, the music player, or base sound/music set handling."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/sound/**'
-  - 'src/music/**'
-  - 'src/sound.cpp'
-  - 'src/sound_func.h'
-  - 'src/sound_type.h'
-  - 'src/mixer.*'
-  - 'src/music.cpp'
-  - 'src/music_gui.cpp'
-  - 'src/soundloader*'
-  - 'src/soundresampler*'
-  - 'src/base_media_sounds.h'
-  - 'src/base_media_music.h'
-  - 'src/driver.*'
----
 
 # Sound and music
 
@@ -169,3 +142,46 @@ it never enters game state and may differ on every peer (ADR 0016). No fork hunk
   16 bit, non-zero rate) true.
 - To change the music player: start at `MusicSystem` in `src/music_gui.cpp`; keep randomness on
   `InteractiveRandom`.
+
+---
+
+**Linked from 5 document(s):** [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Graphics and sprites: blitters, sprite cache and loaders, zoom, palette animation, dirty-rect redraw, fonts, text layout and base sets](ai-repo-workflows-substrate-graphics-and-sprites-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [Platform backends are drivers registered in factories and chosen at runtime, so one binary can run with a window, headless or silent](ai-repo-adrs-0022-platform-backends-are-drivers-registered-in-factories-and-ch) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.sound-and-music
+kind: context
+title: 'Sound and music: sound and music drivers, the mixer thread, sound effects,
+  sound loaders, base sound and music sets'
+description: Read before changing a sound or music driver, the mixer, a sound loader
+  or resampler, how a game event plays a sound effect, the music player, or base sound/music
+  set handling.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/sound/**
+- src/music/**
+- src/sound.cpp
+- src/sound_func.h
+- src/sound_type.h
+- src/mixer.*
+- src/music.cpp
+- src/music_gui.cpp
+- src/soundloader*
+- src/soundresampler*
+- src/base_media_sounds.h
+- src/base_media_music.h
+- src/driver.*
+```
+
+</details>

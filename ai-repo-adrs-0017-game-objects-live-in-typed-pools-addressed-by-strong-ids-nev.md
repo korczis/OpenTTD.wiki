@@ -1,28 +1,3 @@
----
-schema: adr/v1
-id: adr-0017
-kind: adr
-title: Game objects live in typed pools addressed by strong IDs, never by persistent pointers
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - core
-  - saveload
-  - network
-related:
-  - file:.ai/repo/workflows/substrate/core-utilities/README.md
-  - file:.ai/repo/workflows/substrate/vehicles-and-pathfinding/README.md
-  - file:.ai/repo/workflows/substrate/towns-industries-stations/README.md
-  - file:.ai/repo/workflows/substrate/saveload/README.md
-  - file:src/core/pool_type.hpp
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/core/pool_type.hpp
-    - file:src/core/pool_func.hpp
-    - issue:I0066
----
 
 # 17. Game objects live in typed pools addressed by strong IDs, never by persistent pointers
 
@@ -69,3 +44,39 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 - Maps: [core utilities](ai-repo-workflows-substrate-core-utilities-README),
   [saveload](ai-repo-workflows-substrate-saveload-README),
   [vehicles](ai-repo-workflows-substrate-vehicles-and-pathfinding-README).
+
+---
+
+**Linked from 5 document(s):** [Architecture decisions](ai-repo-adrs-README) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Towns, industries, stations and cargo: who produces, who holds and who moves cargo](ai-repo-workflows-substrate-towns-industries-stations-README) · [Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF](ai-repo-workflows-substrate-vehicles-and-pathfinding-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0017
+kind: adr
+title: Game objects live in typed pools addressed by strong IDs, never by persistent
+  pointers
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- core
+- saveload
+- network
+related:
+- file:.ai/repo/workflows/substrate/core-utilities/README.md
+- file:.ai/repo/workflows/substrate/vehicles-and-pathfinding/README.md
+- file:.ai/repo/workflows/substrate/towns-industries-stations/README.md
+- file:.ai/repo/workflows/substrate/saveload/README.md
+- file:src/core/pool_type.hpp
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/core/pool_type.hpp
+  - file:src/core/pool_func.hpp
+  - issue:I0066
+```
+
+</details>

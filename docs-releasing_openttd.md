@@ -56,3 +56,7 @@ For help and/or access to either or both, please contact TrueBrain.
 
 1. Merge the website PR. This will publish the release post.
 2. Make announcements on social media and store pages. You may need to coordinate with other developers who can make posts on TT-Forums, Twitter, Reddit, Fosstodon, Discord, Steam, GOG, Microsoft Store, etc.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

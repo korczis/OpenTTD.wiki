@@ -119,3 +119,7 @@ If there are many changes, ask someone with Admin access to eints, so they can m
 
 You cannot revert translations changes via PR. Eints merges translations from git and from web by keeping a translation history, and committing the newest translation to git.
 If you revert to an old translation in git, eints will simply think git did not yet get the newer translation, and commit it again.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

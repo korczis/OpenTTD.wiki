@@ -1,31 +1,3 @@
----
-schema: knowledge/v1
-id: a-dragged-build-succeeds-when-any-piece-was-built
-kind: knowledge
-class: lesson
-title: "A dragged rail or road build reports success when any piece was built; with the GUI's arguments it stops silently at the first obstacle after that"
-description: "When a caller (GUI, the fork's mcp-human player, research code) builds track or road with BuildRailLong or BuildRoadLong and treats success as 'the whole run exists'."
-status: candidate
-epistemics: observed
-date: 2026-11-16
-tags: [rail, road, commands, mcp-human]
-about: src/rail_cmd.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/rail_cmd.cpp
-    - file:src/road_cmd.cpp
-    - file:src/rail_gui.cpp
-    - file:src/road_gui.cpp
-    - file:src/script/api/script_rail.cpp
-    - file:src/script/api/script_road.cpp
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/rail-road-and-infrastructure/README.md
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/prismatic-mcp/README.md
----
 
 # Statement
 
@@ -47,3 +19,44 @@ Also: the Doxygen of `src/rail_cmd.cpp:CmdBuildRailroadTrack` swaps the descript
 
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-dragged-build-succeeds-when-any-piece-was-built` with evidence, or `majordomus knowledge reject a-dragged-build-succeeds-when-any-piece-was-built --reason ...`.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-dragged-build-succeeds-when-any-piece-was-built
+kind: knowledge
+class: lesson
+title: A dragged rail or road build reports success when any piece was built; with
+  the GUI's arguments it stops silently at the first obstacle after that
+description: When a caller (GUI, the fork's mcp-human player, research code) builds
+  track or road with BuildRailLong or BuildRoadLong and treats success as 'the whole
+  run exists'.
+status: candidate
+epistemics: observed
+date: 2026-11-16
+tags:
+- rail
+- road
+- commands
+- mcp-human
+about: src/rail_cmd.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/rail_cmd.cpp
+  - file:src/road_cmd.cpp
+  - file:src/rail_gui.cpp
+  - file:src/road_gui.cpp
+  - file:src/script/api/script_rail.cpp
+  - file:src/script/api/script_road.cpp
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/rail-road-and-infrastructure/README.md
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/prismatic-mcp/README.md
+```
+
+</details>

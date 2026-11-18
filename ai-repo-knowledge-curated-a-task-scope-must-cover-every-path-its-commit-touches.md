@@ -1,21 +1,3 @@
----
-schema: knowledge/v1
-id: a-task-scope-must-cover-every-path-its-commit-touches
-kind: knowledge
-class: lesson
-title: "A task's scope must cover every path its commits touch; finish and the pre-push hook refuse anything outside it"
-description: "When starting a Majordomus task for work that spans C++, tools/research, docs and the .ai layer."
-status: verified
-epistemics: observed
-date: 2026-11-16
-tags: [majordomus, lifecycle, scope, pre-push]
-about: .ai/repo/workflows/task-lifecycle.md
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0056
----
 
 # Lesson
 
@@ -35,3 +17,33 @@ push then went through.
   with the wider scope before committing the new paths.
 - When a refusal does happen, report it and close with a note that names the paths outside the
   scope. Do not work around it.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-task-scope-must-cover-every-path-its-commit-touches
+kind: knowledge
+class: lesson
+title: A task's scope must cover every path its commits touch; finish and the pre-push
+  hook refuse anything outside it
+description: When starting a Majordomus task for work that spans C++, tools/research,
+  docs and the .ai layer.
+status: verified
+epistemics: observed
+date: 2026-11-16
+tags:
+- majordomus
+- lifecycle
+- scope
+- pre-push
+about: .ai/repo/workflows/task-lifecycle.md
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0056
+```
+
+</details>

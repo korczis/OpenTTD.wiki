@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.profiles
-kind: context
-title: Profiles
-description: How much context, effort and ceremony a task gets, declared per working mode.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Profiles
 
@@ -26,3 +13,26 @@ how much the tool spends on helping.
 
 Add one by writing the file and running `majordomus doctor`, which parses every profile
 and resolves the default.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.profiles
+kind: context
+title: Profiles
+description: How much context, effort and ceremony a task gets, declared per working
+  mode.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

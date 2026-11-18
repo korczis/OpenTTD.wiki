@@ -1,23 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.settings
-kind: context
-title: "Settings: declaration tables, settingsgen, config files, savegame and network sync"
-description: "Read before adding or changing a setting, its flags or callbacks, the config-file layout, or any code that writes a setting at runtime."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/settings*'
-  - 'src/settingsgen/**'
-  - 'src/table/settings/**'
-  - 'src/table/settings.h.*'
-  - 'src/settingentry_gui.*'
-  - 'src/saveload/settings_sl.cpp'
----
 
 # Settings
 
@@ -135,3 +115,37 @@ synchronized in network games. Setting semantics belong to the subsystem that re
 - To make a setting client-only: add `SettingFlag::NotInSave` (and `NoNetworkSync`), and check
   `src/saveload/settings_sl.cpp:GetSettingsDesc` for the load effect.
 
+---
+
+**Linked from 4 document(s):** [Build and packaging: CMake options, add_files source lists, generated sources, version stamping, compilers, packaging and the fork's build profiles](ai-repo-workflows-substrate-build-and-packaging-README) · [Platform and files: OS glue, search paths and Subdirectory, tar and file scanning, ini files, the driver registry, crash logs, threads, survey and plugins](ai-repo-workflows-substrate-platform-and-files-README) · [Settings are declared once in ini tables that settingsgen compiles into the tables used by the config file, the savegame, the GUI and network sync](ai-repo-adrs-0019-settings-are-declared-once-in-ini-tables-that-settingsgen-co) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.settings
+kind: context
+title: 'Settings: declaration tables, settingsgen, config files, savegame and network
+  sync'
+description: Read before adding or changing a setting, its flags or callbacks, the
+  config-file layout, or any code that writes a setting at runtime.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/settings*
+- src/settingsgen/**
+- src/table/settings/**
+- src/table/settings.h.*
+- src/settingentry_gui.*
+- src/saveload/settings_sl.cpp
+```
+
+</details>

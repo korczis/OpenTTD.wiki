@@ -1,18 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.network
-kind: context
-title: "Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator"
-description: "Read before changing anything under src/network/, or when a feature must work in a multiplayer game, over rcon or the admin port."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/network/**'
----
 
 # Network
 
@@ -99,3 +84,33 @@ command procs (`src/command.cpp`, `*_cmd.cpp`); it only queues, ships and replay
 - To let an external tool steer the game: start at the admin port (`src/network/network_admin.cpp`) or the MCP server (ADR 0008); the effect itself still goes through `Command<...>::Post`, never through a packet handler; validate with `tools/gate.sh research` when the code is research-gated.
 - To investigate a desync: run the server with `-d desync=1`, keep `commands-out.log` and the `dmp_cmds_*.sav` files, then replay per `docs/desync.md` section 3 with `DEBUG_DUMP_COMMANDS` in a local build only.
 - To tighten what a client may send: start at `src/network/network_server.cpp:ServerNetworkGameSocketHandler::ReceiveClientCommand`, then the command's flags in its `*_cmd.h`; validate with `tools/gate.sh change`.
+
+---
+
+**Linked from 6 document(s):** [A research-gated, local-only override accepts a mismatched peer revision for a loopback R&D game, without spoofing the build's own revision](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee) · [Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa) · [The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service) · [Third-party code: vendored fmt, nlohmann json, monocypher, Catch2, md5, ICU scriptrun, OpenGL headers and the social integration API, their licences and build](ai-repo-workflows-substrate-third-party-README) · [Unit tests: the Catch2 openttd_test binary, its ctest registration, mocks, coverage and gate tiers](ai-repo-workflows-substrate-unit-tests-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.network
+kind: context
+title: 'Network: lockstep multiplayer transport, command distribution, desync checks,
+  admin port and coordinator'
+description: Read before changing anything under src/network/, or when a feature must
+  work in a multiplayer game, over rcon or the admin port.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/network/**
+```
+
+</details>

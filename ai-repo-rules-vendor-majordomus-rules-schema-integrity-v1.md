@@ -1,22 +1,3 @@
----
-id: majordomus.schema-integrity
-version: 1
-kind: rule
-title: Every object has a schema, and the rules resolve in one stated order
-description: The order the rules apply in is written down rather than left in the code; every kind the tool reads declares a schema, every schema is named by a kind, and every path under the repository's AI layer is claimed by a source so that nothing is carried through unvalidated.
-statement: The effective rule set resolves in one deterministic order — the vendored baseline in manifest order, then the project's own, as a dependency graph — and every object kind declares a schema, every schema is named by a kind, and every path under .ai/repo/ is claimed by a source mapping.
-status: active
-class: blocking
-depends_on: [majordomus.sessions-are-workers@1]
-tags: [schema, rules, order, contract]
-
-x-majordomus:
-  validator: schema_integrity
-  category: schema
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  tests: [test/cases/32_schema_integrity.sh]
----
 
 # Rationale
 
@@ -73,3 +54,41 @@ exits 10. Under `watch` the same violation is reported as drift and the command 
 `mj_validate_schema_integrity` decides all three, dispatched from `doctor, watch`. The
 behavioural case `test/cases/32_schema_integrity.sh` proves them by removing a kind's schema,
 adding a schema no kind names, and adding a path no source claims, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.schema-integrity
+version: 1
+kind: rule
+title: Every object has a schema, and the rules resolve in one stated order
+description: The order the rules apply in is written down rather than left in the
+  code; every kind the tool reads declares a schema, every schema is named by a kind,
+  and every path under the repository's AI layer is claimed by a source so that nothing
+  is carried through unvalidated.
+statement: The effective rule set resolves in one deterministic order — the vendored
+  baseline in manifest order, then the project's own, as a dependency graph — and
+  every object kind declares a schema, every schema is named by a kind, and every
+  path under .ai/repo/ is claimed by a source mapping.
+status: active
+class: blocking
+depends_on:
+- majordomus.sessions-are-workers@1
+tags:
+- schema
+- rules
+- order
+- contract
+x-majordomus:
+  validator: schema_integrity
+  category: schema
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  tests:
+  - test/cases/32_schema_integrity.sh
+```
+
+</details>

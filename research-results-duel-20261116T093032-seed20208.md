@@ -71,3 +71,7 @@ Runs on seed 20208, all 36 months except the first (24):
 What is still open: the passenger line Ganingbury–Sontburg has no path, because its exit is walled
 in by the town. The bot needs level crossings for it. A runs one train; adding trains on a busy
 line is the next lever.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

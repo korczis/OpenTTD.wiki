@@ -139,3 +139,7 @@ The produced CSV file contains the following fields:
   callbacks that give a numeric result, this is the callback result value.
   For lookups that result in an industry production or tilelayout, this
   is the sprite index of the action 2 defining the production/tilelayout.
+
+---
+
+**Linked from 1 document(s):** [Contributing to OpenTTD](CONTRIBUTING)

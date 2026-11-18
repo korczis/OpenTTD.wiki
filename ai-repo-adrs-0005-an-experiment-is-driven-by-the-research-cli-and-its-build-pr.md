@@ -1,30 +1,3 @@
----
-schema: adr/v1
-id: adr-0005
-kind: adr
-title: An experiment is driven by the research CLI and its build profile, runtime flags and evidence are recorded in a versioned manifest
-status: proposed
-date: 2026-07-24
-tags:
-  - research
-  - reproducibility
-  - evidence
-related:
-  - file:tools/research/research
-  - file:research/tooling.md
-  - file:tools/research/schema/experiment-manifest.schema.json
-  - file:tools/research/test/research_test.sh
-  - file:.ai/repo/adrs/0002-validation-runs-in-three-cost-tiers-behind-one-gate-script-a.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:8c4cc4fc322f036c032aa6241073f5f0e20a3b5e
-    - commit:19b32cafd6c8742b0eeb266017541b07403fc75e
-    - commit:84be696a48cbe847ce3a72a6fae28c26e387b861
-    - file:tools/research/research
-    - file:research/tooling.md
-    - file:tools/research/schema/experiment-manifest.schema.json
----
 
 # 5. An experiment is driven by the research CLI and its build profile, runtime flags and evidence are recorded in a versioned manifest
 
@@ -65,3 +38,41 @@ profile.
 - Every command needs `--experiment-id`, including `build`; a bare `build` exits 2.
 - The headless run feeds commands on stdin after a fixed delay, and that start-up race is a
   documented limitation: under heavy load the `research_status` line can be lost.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0005
+kind: adr
+title: An experiment is driven by the research CLI and its build profile, runtime
+  flags and evidence are recorded in a versioned manifest
+status: proposed
+date: 2026-07-24
+tags:
+- research
+- reproducibility
+- evidence
+related:
+- file:tools/research/research
+- file:research/tooling.md
+- file:tools/research/schema/experiment-manifest.schema.json
+- file:tools/research/test/research_test.sh
+- file:.ai/repo/adrs/0002-validation-runs-in-three-cost-tiers-behind-one-gate-script-a.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:8c4cc4fc322f036c032aa6241073f5f0e20a3b5e
+  - commit:19b32cafd6c8742b0eeb266017541b07403fc75e
+  - commit:84be696a48cbe847ce3a72a6fae28c26e387b861
+  - file:tools/research/research
+  - file:research/tooling.md
+  - file:tools/research/schema/experiment-manifest.schema.json
+```
+
+</details>

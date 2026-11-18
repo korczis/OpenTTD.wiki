@@ -1,26 +1,3 @@
----
-schema: adr/v1
-id: adr-0026
-kind: adr
-title: Pathfinding is YAPF, an A* framework composed at compile time from policy templates and specialised per vehicle type
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - pathfinding
-  - vehicles
-related:
-  - file:.ai/repo/workflows/substrate/vehicles-and-pathfinding/README.md
-  - file:.ai/repo/workflows/substrate/rail-road-and-infrastructure/README.md
-  - file:src/pathfinder/yapf/yapf_base.hpp
-  - file:src/pathfinder/yapf/yapf_rail.cpp
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/pathfinder/yapf/yapf_base.hpp
-    - file:src/pathfinder/yapf/yapf_rail.cpp
-    - issue:I0066
----
 
 # 26. Pathfinding is YAPF, an A* framework composed at compile time from policy templates and specialised per vehicle type
 
@@ -54,3 +31,37 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 - The fork's route-drivability checks for the bot ask the game rather than re-implementing YAPF.
 - Map: [vehicles and pathfinding](ai-repo-workflows-substrate-vehicles-and-pathfinding-README).
+
+---
+
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF](ai-repo-workflows-substrate-vehicles-and-pathfinding-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0026
+kind: adr
+title: Pathfinding is YAPF, an A* framework composed at compile time from policy templates
+  and specialised per vehicle type
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- pathfinding
+- vehicles
+related:
+- file:.ai/repo/workflows/substrate/vehicles-and-pathfinding/README.md
+- file:.ai/repo/workflows/substrate/rail-road-and-infrastructure/README.md
+- file:src/pathfinder/yapf/yapf_base.hpp
+- file:src/pathfinder/yapf/yapf_rail.cpp
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/pathfinder/yapf/yapf_base.hpp
+  - file:src/pathfinder/yapf/yapf_rail.cpp
+  - issue:I0066
+```
+
+</details>

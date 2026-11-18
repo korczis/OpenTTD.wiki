@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.mesh
-kind: context
-title: Mesh
-description: One canonical object that says whether this repository's servers take part in the mesh, over which transports, and which machines' keys they trust; a machine whose key is not listed keeps it closed.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Mesh
 
@@ -38,3 +25,27 @@ its key. Turning the mesh off for the whole repository is `enabled: false`.
 machine's signing key never leaves the machine it was created on. The schema is `mesh/v1`
 and the kind `mesh-declaration`; `majordomus mesh doctor` checks the declaration and this
 machine's place in it.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.mesh
+kind: context
+title: Mesh
+description: One canonical object that says whether this repository's servers take
+  part in the mesh, over which transports, and which machines' keys they trust; a
+  machine whose key is not listed keeps it closed.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

@@ -1,29 +1,4 @@
----
-schema: context/v1
-id: fork.substrate.vehicles-and-pathfinding
-kind: context
-title: "Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF"
-description: "When a change reads or moves vehicles, edits orders/engines/autoreplace, or touches a pathfinder or its caches."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/vehicle*'
-  - 'src/ground_vehicle.*'
-  - 'src/articulated_vehicles.*'
-  - 'src/train*'
-  - 'src/roadveh*'
-  - 'src/ship*'
-  - 'src/aircraft*'
-  - 'src/order*'
-  - 'src/depot*'
-  - 'src/autoreplace*'
-  - 'src/engine*'
-  - 'src/pathfinder/**'
----
+# Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF
 
 ## Purpose and ownership
 
@@ -112,3 +87,44 @@ state is part of the lockstep-simulated game state.
 - To add a cached vehicle property: add it to the cache struct, recompute in the type's `UpdateCache`/`ConsistChanged`, extend `src/cachecheck.cpp:CheckCaches`, then run a game with `-d desync=2`.
 - To change order semantics: start at `src/order_cmd.cpp:ProcessOrders` and `UpdateOrderDest`, keep `src/saveload/order_sl.cpp` version-gated, validate with `regression_regression`.
 - To instrument vehicle ticks for research: hook next to `src/vehicle.cpp:CallVehicleTicks` behind `OTTD_RESEARCH_INSTRUMENTATION`, validate with `tools/gate.sh research`.
+
+---
+
+**Linked from 6 document(s):** [Consists, groups and timetables: front-vehicle state, vehicle groups and their statistics, timetables, the build-vehicle window, disasters, effect vehicles and the original engine tables](ai-repo-workflows-substrate-consists-groups-and-timetables-README) · [Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random, strings, containers, debug output, safeguards and threads](ai-repo-workflows-substrate-core-utilities-README) · [Game objects live in typed pools addressed by strong IDs, never by persistent pointers](ai-repo-adrs-0017-game-objects-live-in-typed-pools-addressed-by-strong-ids-nev) · [Pathfinding is YAPF, an A framework composed at compile time from policy templates and specialised per vehicle type](ai-repo-adrs-0026-pathfinding-is-yapf-an-a-framework-composed-at-compile-time) · [Rail, road and infrastructure: rail/road types, track bits, signals and path reservations, waypoints, airports, objects, tile areas](ai-repo-workflows-substrate-rail-road-and-infrastructure-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.vehicles-and-pathfinding
+kind: context
+title: 'Vehicles and pathfinding: the vehicle pool, per-type controllers, orders,
+  depots, autoreplace, engines and YAPF'
+description: When a change reads or moves vehicles, edits orders/engines/autoreplace,
+  or touches a pathfinder or its caches.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/vehicle*
+- src/ground_vehicle.*
+- src/articulated_vehicles.*
+- src/train*
+- src/roadveh*
+- src/ship*
+- src/aircraft*
+- src/order*
+- src/depot*
+- src/autoreplace*
+- src/engine*
+- src/pathfinder/**
+```
+
+</details>

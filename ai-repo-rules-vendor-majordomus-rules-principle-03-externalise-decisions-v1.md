@@ -1,15 +1,3 @@
----
-id: majordomus.externalise-decisions
-version: 1
-kind: rule
-title: Externalise decisions and durable state
-description: A decision you make goes into a record, dated, with what was rejected and why; a question for a person goes into the questions store.
-statement: Record every choice between real alternatives with its reason, and every blocker that waits on a person, in the stores the commands read; never leave either in prose only you can find.
-status: active
-class: advisory
-depends_on: []
-tags: [principle]
----
 
 # Rationale
 
@@ -26,3 +14,25 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 # Verification
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: majordomus.externalise-decisions
+version: 1
+kind: rule
+title: Externalise decisions and durable state
+description: A decision you make goes into a record, dated, with what was rejected
+  and why; a question for a person goes into the questions store.
+statement: Record every choice between real alternatives with its reason, and every
+  blocker that waits on a person, in the stores the commands read; never leave either
+  in prose only you can find.
+status: active
+class: advisory
+depends_on: []
+tags:
+- principle
+```
+
+</details>

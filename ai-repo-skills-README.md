@@ -1,18 +1,3 @@
----
-schema: context/v1
-id: ai.repo.skills
-kind: context
-title: Skills
-description: Reusable provider-neutral operational procedures, loaded only when the task is about them.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
-children:
-  require_contract: false
----
 
 # Skills
 
@@ -118,3 +103,28 @@ kind, `site/data/generated/skills.json` and `site/content/skills/` (by
 regenerated from the files here, and the drift checks CI runs (`generate --check`,
 `generate-site-data --check`) fail while one is behind. No list of skills exists anywhere
 by hand; the inventory is this directory.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.skills
+kind: context
+title: Skills
+description: Reusable provider-neutral operational procedures, loaded only when the
+  task is about them.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+children:
+  require_contract: false
+```
+
+</details>

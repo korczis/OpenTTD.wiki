@@ -59,3 +59,7 @@ PrismaticAI's `rail.nut` `FindRailPath` lays plain track over buildable land onl
 gives the bot only lines it can build (no bridge, tunnel or crossing in the track counts); on the
 main stack it then built a 292-tile coal line and a 182-tile passenger line with trains. B
 (unplanned) also stayed at four buses. The duel is rerun with the fix.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

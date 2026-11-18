@@ -139,3 +139,6 @@ When you cannot find openttd.cfg you should look in the directories as
 described in this document. If you do not have an openttd.cfg OpenTTD will
 create one after closing.
 
+---
+
+**Linked from 2 document(s):** [Fonts for OpenTTD](docs-fonts) · [OpenTTD · NoirGFX & agent lab](Home)

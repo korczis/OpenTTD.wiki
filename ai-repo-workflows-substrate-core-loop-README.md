@@ -1,22 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.core-loop
-kind: context
-title: "Core loop: process lifecycle, the real-time pump, the game tick, timers and pause"
-description: "Read before touching startup/shutdown, GameLoop/StateGameLoop, a video driver's MainLoop, a timer, the date, world generation or pause handling."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/openttd.cpp'
-  - 'src/openttd.h'
-  - 'src/video/**'
-  - 'src/timer/**'
-  - 'src/genworld*'
----
 
 # Core loop
 
@@ -134,3 +115,37 @@ inside a tick (vehicles, tiles, economy) or the network frame logic, only their 
   `tools/gate.sh change`.
 - To observe per-tick state for an experiment: start at `src/openttd.cpp:StateGameLoop`, read (never
   write) state behind a research guard, validate with `tools/gate.sh research`.
+
+---
+
+**Linked from 11 document(s):** [Consists, groups and timetables: front-vehicle state, vehicle groups and their statistics, timetables, the build-vehicle window, disasters, effect vehicles and the original engine tables](ai-repo-workflows-substrate-consists-groups-and-timetables-README) · [Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random, strings, containers, debug output, safeguards and threads](ai-repo-workflows-substrate-core-utilities-README) · [Game time runs on separate tick, calendar, economy and real-time timers, and periodic work subscribes to the one that matches its meaning](ai-repo-adrs-0025-game-time-runs-on-separate-tick-calendar-economy-and-real-ti) · [Game windows: main window, toolbars, status bar, intro, query and error windows, pickers, smallmap, graphs, company windows, framerate and help](ai-repo-workflows-substrate-game-windows-README) · [Graphics and sprites: blitters, sprite cache and loaders, zoom, palette animation, dirty-rect redraw, fonts, text layout and base sets](ai-repo-workflows-substrate-graphics-and-sprites-README) · [Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire](ai-repo-adrs-0016-multiplayer-is-deterministic-lockstep-every-peer-runs-the-sa) · [Original data tables and game init: default industry, house and cargo specs, tile draw layouts, town-name parts, NewGRF inspect tables, and InitializeGame](ai-repo-workflows-substrate-original-data-and-game-init-README) · [Platform and files: OS glue, search paths and Subdirectory, tar and file scanning, ini files, the driver registry, crash logs, threads, survey and plugins](ai-repo-workflows-substrate-platform-and-files-README) · [Sound and music: sound and music drivers, the mixer thread, sound effects, sound loaders, base sound and music sets](ai-repo-workflows-substrate-sound-and-music-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README) · [World generation: GenerateWorld phases, TGP and the original generator, heightmaps, seeds, the scenario editor](ai-repo-workflows-substrate-world-generation-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.core-loop
+kind: context
+title: 'Core loop: process lifecycle, the real-time pump, the game tick, timers and
+  pause'
+description: Read before touching startup/shutdown, GameLoop/StateGameLoop, a video
+  driver's MainLoop, a timer, the date, world generation or pause handling.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/openttd.cpp
+- src/openttd.h
+- src/video/**
+- src/timer/**
+- src/genworld*
+```
+
+</details>

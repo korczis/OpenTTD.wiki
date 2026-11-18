@@ -80,3 +80,7 @@ dropped. The next run measures it.
 | 24 | 229755 | 5 | 207792 | 20019 |
 | 30 | 328055 | 6 | 382428 | 24127 |
 | 36 | **468228** | 6 | 558331 | 28331 |
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

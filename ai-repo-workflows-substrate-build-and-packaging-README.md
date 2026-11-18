@@ -1,26 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.build-and-packaging
-kind: context
-title: "Build and packaging: CMake options, add_files source lists, generated sources, version stamping, compilers, packaging and the fork's build profiles"
-description: "Read before changing a CMakeLists.txt or cmake/ module, adding or moving a source file, adding a CMake option or dependency, touching version stamping or packaging, or choosing which build configuration validates a change."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'CMakeLists.txt'
-  - 'src/CMakeLists.txt'
-  - 'src/**/CMakeLists.txt'
-  - 'cmake/**'
-  - 'media/CMakeLists.txt'
-  - 'media/**/CMakeLists.txt'
-  - 'bin/CMakeLists.txt'
-  - 'src/rev.*'
-  - 'COMPILING.md'
----
 
 # Build and packaging
 
@@ -163,3 +140,42 @@ The fork's validation front ends (`tools/gate.sh`, `tools/research/research`) wr
   and `--profile baseline-release` with one experiment id; `report` records both configurations.
 - To make a release-like package: configure `-DCMAKE_BUILD_TYPE=RelWithDebInfo
   -DOPTION_USE_ASSERTS=OFF`, build, `cmake --build <dir> --target package`.
+
+---
+
+**Linked from 5 document(s):** [CMake is the only build system, and every directory declares its sources with add_files under explicit conditions](ai-repo-adrs-0027-cmake-is-the-only-build-system-and-every-directory-declares) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [Platform and files: OS glue, search paths and Subdirectory, tar and file scanning, ini files, the driver registry, crash logs, threads, survey and plugins](ai-repo-workflows-substrate-platform-and-files-README) · [Strings and languages: english.txt, strgen, StringID and parameters, plurals, genders and cases, translations, text input and currencies](ai-repo-workflows-substrate-strings-and-languages-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.build-and-packaging
+kind: context
+title: 'Build and packaging: CMake options, add_files source lists, generated sources,
+  version stamping, compilers, packaging and the fork''s build profiles'
+description: Read before changing a CMakeLists.txt or cmake/ module, adding or moving
+  a source file, adding a CMake option or dependency, touching version stamping or
+  packaging, or choosing which build configuration validates a change.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- CMakeLists.txt
+- src/CMakeLists.txt
+- src/**/CMakeLists.txt
+- cmake/**
+- media/CMakeLists.txt
+- media/**/CMakeLists.txt
+- bin/CMakeLists.txt
+- src/rev.*
+- COMPILING.md
+```
+
+</details>

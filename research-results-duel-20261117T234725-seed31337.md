@@ -176,3 +176,7 @@ from the rival, who ended at 61159 instead of 79076. That does not help the plan
 
 This is one seed of three. Seeds 20208 and 4242 run as their own held pairs, and the default of
 `own_lines` is decided on all three.
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

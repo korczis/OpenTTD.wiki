@@ -1,28 +1,3 @@
----
-schema: knowledge/v1
-id: mcp-exercise-coverage-is-two-percent
-kind: knowledge
-class: fact
-title: "Every MCP tool is exposed, but about 2% are ever called, and a call counts as covered before its arguments are checked"
-description: "Before claiming MCP coverage, reading openttd://mcp/coverage, or extending tools/research/mcp-coverage-check; the measured gap and the smallest generic way to close it."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [mcp, coverage, testing, probe]
-route: project
-provenance:
-  origin: authored
-  derived_from:
-    - file:tools/research/mcp-coverage-check
-    - file:src/prismatic_mcp/prismatic_mcp_coverage.cpp
-    - file:src/prismatic_mcp/prismatic_mcp_server.cpp
-    - file:src/prismatic_mcp/prismatic_mcp_api.cpp
-    - file:tools/research/mcp-human-e2e
-    - file:research/prismatic-mcp/09-testing.md
-relations:
-  - type: relates_to
-    target: file:.ai/repo/rules/project/mcp-surfaces-are-derived.v1.md
----
 
 # Fact
 
@@ -66,3 +41,41 @@ Close it generically, deriving everything from `tools/list` (no tool named):
 
 Only `openttd.decision.submit` then needs a real call, which stays on the throwaway `--exercise` path.
 Until this lands, report MCP coverage as exposure complete, exercise about 2%, never as "covered".
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: mcp-exercise-coverage-is-two-percent
+kind: knowledge
+class: fact
+title: Every MCP tool is exposed, but about 2% are ever called, and a call counts
+  as covered before its arguments are checked
+description: Before claiming MCP coverage, reading openttd://mcp/coverage, or extending
+  tools/research/mcp-coverage-check; the measured gap and the smallest generic way
+  to close it.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- mcp
+- coverage
+- testing
+- probe
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - file:tools/research/mcp-coverage-check
+  - file:src/prismatic_mcp/prismatic_mcp_coverage.cpp
+  - file:src/prismatic_mcp/prismatic_mcp_server.cpp
+  - file:src/prismatic_mcp/prismatic_mcp_api.cpp
+  - file:tools/research/mcp-human-e2e
+  - file:research/prismatic-mcp/09-testing.md
+relations:
+- type: relates_to
+  target: file:.ai/repo/rules/project/mcp-surfaces-are-derived.v1.md
+```
+
+</details>

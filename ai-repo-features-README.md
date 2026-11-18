@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.features
-kind: context
-title: Product features
-description: What this repository's product does for a person, one feature per file, each made of things the other registries already own; every surface that presents a feature is derived from these files.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Product features
 
@@ -48,3 +35,27 @@ majordomus product validate     # schema, references with the nearest candidate,
 ```
 
 An empty section is a valid one. This section starts empty on purpose.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.features
+kind: context
+title: Product features
+description: What this repository's product does for a person, one feature per file,
+  each made of things the other registries already own; every surface that presents
+  a feature is derived from these files.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

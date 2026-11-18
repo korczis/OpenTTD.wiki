@@ -1,23 +1,3 @@
----
-id: majordomus.roadmap-integrity
-version: 1
-kind: rule
-title: The roadmap is a projection, never a document
-description: No document is a second authority for the roadmap, and no milestone types its own version. While a hand-written roadmap table exists, it can neither list a release no milestone was released in nor hide one that carried a milestone; a milestone's release (released_in) is inferred from the release records, never typed.
-statement: No document is a second authority for the roadmap; a milestone's release is inferred from the release records, never typed, and a hand-written table can neither list a release no milestone was released in nor hide one that carried a milestone.
-status: active
-class: blocking
-depends_on: [majordomus.define-done-first@1]
-tags: [plan, roadmap]
-
-x-majordomus:
-  validator: roadmap
-  category: roadmap
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [roadmap-derived]
-  tests: [test/cases/49_roadmap_doctrine.sh, test/cases/3102_a_milestone_version_is_inferred.sh]
----
 
 # Rationale
 
@@ -45,3 +25,42 @@ A violation is a `FAIL` finding under the category `roadmap`, and the command th
 # Verification
 
 `mj_validate_roadmap` decides it, dispatched from `doctor, watch`. The behavioural cases `test/cases/49_roadmap_doctrine.sh` and `test/cases/3102_a_milestone_version_is_inferred.sh` prove it, and CI runs them.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.roadmap-integrity
+version: 1
+kind: rule
+title: The roadmap is a projection, never a document
+description: No document is a second authority for the roadmap, and no milestone types
+  its own version. While a hand-written roadmap table exists, it can neither list
+  a release no milestone was released in nor hide one that carried a milestone; a
+  milestone's release (released_in) is inferred from the release records, never typed.
+statement: No document is a second authority for the roadmap; a milestone's release
+  is inferred from the release records, never typed, and a hand-written table can
+  neither list a release no milestone was released in nor hide one that carried a
+  milestone.
+status: active
+class: blocking
+depends_on:
+- majordomus.define-done-first@1
+tags:
+- plan
+- roadmap
+x-majordomus:
+  validator: roadmap
+  category: roadmap
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - roadmap-derived
+  tests:
+  - test/cases/49_roadmap_doctrine.sh
+  - test/cases/3102_a_milestone_version_is_inferred.sh
+```
+
+</details>

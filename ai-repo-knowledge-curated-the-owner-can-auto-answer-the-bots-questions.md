@@ -1,27 +1,3 @@
----
-schema: knowledge/v1
-id: the-owner-can-auto-answer-the-bots-questions
-kind: knowledge
-class: convention
-title: "The owner auto-answers the bot's questions with openttd.view.ask.auto, so no 'Your bot asks' dialog interrupts play"
-description: "When the bot asks yes/no questions through openttd.view.ask and the owner does not want to click each red dialog."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [prismatic-mcp, gui, owner-switch]
-about: src/prismatic_mcp/prismatic_mcp_view.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/prismatic_mcp/prismatic_mcp_view.cpp
-    - file:tools/research/mcp-e2e
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/prismatic-mcp/README.md
-  - type: relates_to
-    target: file:.ai/repo/adrs/0014-interface-input-from-an-agent-is-armed-per-process-by-the-ow.md
----
 
 # Statement
 
@@ -66,3 +42,38 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/prismatic_mcp/prismatic_mcp_view.cpp:65-67 hold the owner switch (_ask_auto), its countdown (_ask_countdown) and ASK_COUNTDOWN_MAX = 600; :82-90 the countdown widgets and the bar that empties.
 - :234 and :281 return no tools on _network_dedicated, so the switch is a GUI-client tool.
 The owner's request is quoted verbatim in the record with its session id.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: the-owner-can-auto-answer-the-bots-questions
+kind: knowledge
+class: convention
+title: The owner auto-answers the bot's questions with openttd.view.ask.auto, so no
+  'Your bot asks' dialog interrupts play
+description: When the bot asks yes/no questions through openttd.view.ask and the owner
+  does not want to click each red dialog.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- prismatic-mcp
+- gui
+- owner-switch
+about: src/prismatic_mcp/prismatic_mcp_view.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/prismatic_mcp/prismatic_mcp_view.cpp
+  - file:tools/research/mcp-e2e
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/prismatic-mcp/README.md
+- type: relates_to
+  target: file:.ai/repo/adrs/0014-interface-input-from-an-agent-is-armed-per-process-by-the-ow.md
+```
+
+</details>

@@ -1,15 +1,3 @@
----
-id: project.mcp-surfaces-are-derived
-version: 1
-kind: rule
-title: Every MCP surface is derived from one declaration, never listed by hand
-description: REST routes, OpenAPI operations, Swagger UI, Rhai functions, event kinds and the bot's settings form come from the live MCP catalogue (tools/list, resources/list), the panel's own route table, the console's list_cmds and each AI's declared settings. A new tool, command or setting reaches every surface without a change to the others.
-statement: Derive every surface of the MCP integration from the live catalogue and the one route table; do not hand-list tools, routes, functions or settings in a second place.
-status: active
-class: blocking
-depends_on: [project.never-report-unrun-validation-as-pass@1]
-tags: [mcp, openapi, rhai, derivation]
----
 
 # Rationale
 
@@ -69,3 +57,35 @@ time the C++ side adds a tool, and a stale surface claims capability the game do
 A surface that lists something by hand, or a failing `mcp-panel-check`, blocks the change. There is
 no Majordomus validator for it yet (its use cases run Majordomus's own commands only);
 `mcp-panel-check`, `mcp-view-check` and review enforce it.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.mcp-surfaces-are-derived
+version: 1
+kind: rule
+title: Every MCP surface is derived from one declaration, never listed by hand
+description: REST routes, OpenAPI operations, Swagger UI, Rhai functions, event kinds
+  and the bot's settings form come from the live MCP catalogue (tools/list, resources/list),
+  the panel's own route table, the console's list_cmds and each AI's declared settings.
+  A new tool, command or setting reaches every surface without a change to the others.
+statement: Derive every surface of the MCP integration from the live catalogue and
+  the one route table; do not hand-list tools, routes, functions or settings in a
+  second place.
+status: active
+class: blocking
+depends_on:
+- project.never-report-unrun-validation-as-pass@1
+tags:
+- mcp
+- openapi
+- rhai
+- derivation
+```
+
+</details>

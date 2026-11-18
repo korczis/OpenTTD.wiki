@@ -1,16 +1,3 @@
----
-schema: context/v1
-id: ai.repo.workflows
-kind: context
-title: Workflows
-description: The multi-step processes a worker follows here, and when each applies.
-status: active
-scope: subtree
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 100
----
 
 # Workflows
 
@@ -23,3 +10,25 @@ and the workflows show when to apply them.
 | [`task-lifecycle.md`](ai-repo-workflows-task-lifecycle) | every session: start, orient, checkpoint, check, hand over or finish |
 | [`plan.md`](ai-repo-workflows-plan) | the repository has a plan under `../project/` and work is taken from it |
 | [`continuity.md`](ai-repo-workflows-continuity) | resuming after a session ended, or leaving work for one that has not begun |
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+schema: context/v1
+id: ai.repo.workflows
+kind: context
+title: Workflows
+description: The multi-step processes a worker follows here, and when each applies.
+status: active
+scope: subtree
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 100
+```
+
+</details>

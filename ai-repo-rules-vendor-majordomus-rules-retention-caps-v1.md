@@ -1,23 +1,3 @@
----
-id: majordomus.retention-caps
-version: 1
-kind: rule
-title: Retention caps
-description: The ledger, the handovers, the checkpoints and the session records stay under the caps the policy sets, so durable state does not grow without bound.
-statement: The ledger, the handovers, the checkpoints and the session records stay under the caps the policy sets, and a cap is met by moving records aside, never by deleting one.
-status: active
-class: blocking
-depends_on: [majordomus.sessions-are-workers@1]
-tags: [retention]
-
-x-majordomus:
-  validator: retention
-  category: retention
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [retention-caps]
-  tests: [test/cases/02_doctor_basic.sh, test/cases/2985_session_records_are_capped_and_archived.sh]
----
 
 # Rationale
 
@@ -34,3 +14,38 @@ A violation is a `FAIL` finding under the category `retention`, and the command 
 # Verification
 
 `mj_validate_retention` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/02_doctor_basic.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.retention-caps
+version: 1
+kind: rule
+title: Retention caps
+description: The ledger, the handovers, the checkpoints and the session records stay
+  under the caps the policy sets, so durable state does not grow without bound.
+statement: The ledger, the handovers, the checkpoints and the session records stay
+  under the caps the policy sets, and a cap is met by moving records aside, never
+  by deleting one.
+status: active
+class: blocking
+depends_on:
+- majordomus.sessions-are-workers@1
+tags:
+- retention
+x-majordomus:
+  validator: retention
+  category: retention
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - retention-caps
+  tests:
+  - test/cases/02_doctor_basic.sh
+  - test/cases/2985_session_records_are_capped_and_archived.sh
+```
+
+</details>

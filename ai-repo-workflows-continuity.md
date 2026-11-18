@@ -34,3 +34,7 @@ Several checkouts of one repository may share a machine. Before writing, run `gi
 and `majordomus check --overlap`: another worktree's active task may claim a path you are
 about to touch. A task's base commit goes stale when someone else commits to the branch;
 close with a handover and start again at the current commit.
+
+---
+
+**Linked from 1 document(s):** [Workflows](ai-repo-workflows-README)

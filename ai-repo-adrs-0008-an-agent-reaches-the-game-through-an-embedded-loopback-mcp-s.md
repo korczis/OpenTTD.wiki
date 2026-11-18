@@ -1,30 +1,3 @@
----
-schema: adr/v1
-id: adr-0008
-kind: adr
-title: An agent reaches the game through an embedded loopback MCP server whose mutations pass a digest-bound human approval and the command system
-status: proposed
-date: 2026-07-24
-tags:
-  - mcp
-  - research
-  - security
-  - determinism
-related:
-  - rule:project.game-state-mutates-only-through-commands
-  - rule:project.research-code-is-gated-and-labelled
-  - file:src/command.cpp
-  - file:src/network/core/address.cpp
-  - file:.ai/repo/adrs/0004-research-access-to-internals-is-permitted-and-research-code-.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:0a49a3dbb85e7b87daf4cd16097040e433de623a
-    - commit:3bfd9a096ca7a8638b6cddc70909f8c3bef69f76
-    - commit:64d95df5ae0b02c7e89ecf2bf60d4ddcdabe592f
-    - commit:b9a92468ce38fecb489aed83fe84f2f113f5eb8c
-    - commit:5129fc214aa96c0732a51070e0bf731d66e82529
----
 
 # 8. An agent reaches the game through an embedded loopback MCP server whose mutations pass a digest-bound human approval and the command system
 
@@ -74,3 +47,41 @@ branch `research/prismatic-mcp-server`:
 - The branch carries its own decision record,
   `research/prismatic-mcp/04-architecture-decision-record.md`. This ADR states the decision
   for the layer and points there for the 20-question design review.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0008
+kind: adr
+title: An agent reaches the game through an embedded loopback MCP server whose mutations
+  pass a digest-bound human approval and the command system
+status: proposed
+date: 2026-07-24
+tags:
+- mcp
+- research
+- security
+- determinism
+related:
+- rule:project.game-state-mutates-only-through-commands
+- rule:project.research-code-is-gated-and-labelled
+- file:src/command.cpp
+- file:src/network/core/address.cpp
+- file:.ai/repo/adrs/0004-research-access-to-internals-is-permitted-and-research-code-.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:0a49a3dbb85e7b87daf4cd16097040e433de623a
+  - commit:3bfd9a096ca7a8638b6cddc70909f8c3bef69f76
+  - commit:64d95df5ae0b02c7e89ecf2bf60d4ddcdabe592f
+  - commit:b9a92468ce38fecb489aed83fe84f2f113f5eb8c
+  - commit:5129fc214aa96c0732a51070e0bf731d66e82529
+```
+
+</details>

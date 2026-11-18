@@ -17,3 +17,7 @@ milestone rests on, or when a person reprioritised. Not because it looked more u
 Trivial exceptions are a typo, a broken link, or a fix forced from outside the repository.
 
 A repository with no `project/` section populated has no plan, and `plan` says so.
+
+---
+
+**Linked from 1 document(s):** [Workflows](ai-repo-workflows-README)

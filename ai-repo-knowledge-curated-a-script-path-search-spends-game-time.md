@@ -1,22 +1,3 @@
----
-schema: knowledge/v1
-id: a-script-path-search-spends-game-time
-kind: knowledge
-class: lesson
-title: "A path search in an AI script spends game time: raise the opcode budget and weight the heuristic"
-description: "When a Squirrel AI (PrismaticAI) plans long rail or road lines, or an A/B run shows a bot idle for months."
-status: verified
-epistemics: observed
-date: 2026-11-16
-tags: [ai, squirrel, pathfinding, performance, settings]
-about: src/table/settings/script_settings.ini
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0064
-    - file:src/table/settings/script_settings.ini
----
 
 # Lesson
 
@@ -35,3 +16,35 @@ run measured the slowness of the search, not the planner, so it was stopped.
   the line it finds is at most twice the optimum, in practice a few percent longer.
 - When a result shows the bot idle while it plans, read the `bot_log` that `mcp-ab` stores before
   judging the strategy.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-script-path-search-spends-game-time
+kind: knowledge
+class: lesson
+title: 'A path search in an AI script spends game time: raise the opcode budget and
+  weight the heuristic'
+description: When a Squirrel AI (PrismaticAI) plans long rail or road lines, or an
+  A/B run shows a bot idle for months.
+status: verified
+epistemics: observed
+date: 2026-11-16
+tags:
+- ai
+- squirrel
+- pathfinding
+- performance
+- settings
+about: src/table/settings/script_settings.ini
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0064
+  - file:src/table/settings/script_settings.ini
+```
+
+</details>

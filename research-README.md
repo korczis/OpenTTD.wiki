@@ -4,7 +4,7 @@ This directory is part of this fork's own process scaffolding, not upstream Open
 
 ## Gating model
 
-Four layers, increasing in cost. Match the layer to the size of the change — don't run `full` for a one-line doc fix, and don't call a source change "done" on `smoke` alone.
+Six layers: four `tools/gate.sh` tiers of increasing cost, the experiment report, and the published-surfaces check. Match the layer to the size of the change — don't run `full` for a one-line doc fix, and don't call a source change "done" on `smoke` alone.
 
 | Layer | Entry point | Cost | When |
 |---|---|---|---|
@@ -15,7 +15,7 @@ Four layers, increasing in cost. Match the layer to the size of the change — d
 | Research/evaluation | this directory | n/a | records what was actually done and validated for an experiment |
 | Published surfaces | `tools/surfaces/surfaces check` | seconds | runs inside `change`, the pre-commit hook and CI: Markdown regions current, every relative link and anchor resolving |
 
-`tools/gate.sh --help` documents the exact commands each layer runs. A tier that had to leave the `regression_*` cases out because no base graphics set is reachable says so, reports them as NOT RUN and exits 3 (PARTIAL), never PASS -- see [baseset-prerequisite-macos.md](research-baseset-prerequisite-macos). All three are thin wrappers around this repo's own existing CMake/CTest toolchain (see `CLAUDE.md`) — there is no separate lint/format gate because no such tool (e.g. a `.clang-format` config) currently exists in this codebase; don't fake one.
+`tools/gate.sh --help` documents the exact commands each layer runs. A tier that had to leave the `regression_*` cases out because no base graphics set is reachable says so, reports them as NOT RUN and exits 3 (PARTIAL), never PASS -- see [baseset-prerequisite-macos.md](research-baseset-prerequisite-macos). The four `tools/gate.sh` tiers are thin wrappers around this repo's own existing CMake/CTest toolchain (see `CLAUDE.md`) — there is no separate lint/format gate because no such tool (e.g. a `.clang-format` config) currently exists in this codebase; don't fake one.
 
 ## Internals, debugging, and instrumentation
 
@@ -66,12 +66,12 @@ Generated from each document's title and first paragraph (`tools/surfaces/surfac
 | [10 — In-Game Runbook & Verified Vertical](research-prismatic-mcp-10-in-game-runbook) | The read-only vertical, executed against a real running OpenTTD (MCP-enabled dedicated server, loaded from a fixture savegame) on 2026-07-24. Every line below is captured output, not illustration. |
 | [11 — Continuation Baseline (Phase 2 Recovery)](research-prismatic-mcp-11-continuation-baseline) | Recovered actual state before writing continuation code, per the continuation mission §2-3. Source: direct inspection of the working tree this session (the Phase-1 implementation is this session's own prior work,... |
 | [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) | One canonical MCP stack in src/prismatic_mcp/ (transport + JSON-RPC + resources), serviced on the main thread from GameLoop()->Poll(). Continuation adds — in the same module, no second stack — a typed... |
-| [16 — Decision Contract & Approval Workflow](research-prismatic-mcp-16-decision-contract) | Implemented in src/prismatic_mcp/prismatic_mcp_server.cpp. Verified live (Vertical B). |
+| [16 — Decision Contract & Approval Workflow](research-prismatic-mcp-16-decision-contract) | Implemented in src/prismatic_mcp/prismatic_mcp_server.cpp. Verified live (Vertical B), and on every run of tools/research/mcp-live-check. |
 | [18 — Continuation Testing](research-prismatic-mcp-18-continuation-testing) | Uses the repository's existing Catch2 framework (no second framework), registered via add_test_files(... test_prismatic_mcp.cpp) in src/tests/CMakeLists.txt and auto-discovered by catch_discover_tests(openttd_test).... |
 | [19 — Continuation Runbook](research-prismatic-mcp-19-continuation-runbook) | Exact commands for the verified Decision-Contract vertical (Vertical B). Every line was run. |
 | [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) | A RESEARCH-ONLY, compile-gated, loopback-only Model Context Protocol server embedded inside this personal OpenTTD research fork. It exposes live OpenTTD internal state to MCP clients (Claude Code, MCP Inspector, the... |
 | [Determinism A/B (I0026) — the read-only MCP path does not perturb the simulation](research-prismatic-mcp-determinism-ab) | Status: PASS. One map seed run three times, headless, through tools/research/determinism-ab: an idle run, an idle control, and a run hammered with read-only MCP reads for its whole length. At every shared game-day... |
-| [Exposure Coverage Matrix](research-prismatic-mcp-exposure-coverage-matrix) | Honest coverage of internal domains using the mission's status vocabulary. This build exposes a deliberately small read-only slice; the rest is catalogued as designed-but-not-yet-adapted, not pretended-covered. |
+| [Exposure Coverage Matrix](research-prismatic-mcp-exposure-coverage-matrix) | Honest coverage of internal domains using the mission's status vocabulary. What is not adapted is catalogued as designed-but-not-yet-adapted, not pretended-covered. |
 | [MCP Spec Compliance Matrix (stable 2025-11-25)](research-prismatic-mcp-spec-compliance-matrix) | Pinned version: 2025-11-25 (PrismaticMCP::PROTOCOL_VERSION). Draft/RC behavior is not implemented. Status: DONE / PARTIAL / STAGED. |
 | [A/B: the planner's air pair vs no planner (seed 22311, 12 months)](research-results-ab-20261116T014214-seed22311) | Generated by tools/research/mcp-ab (first planner-driven bot, air pair + buses). Both games use the same seed and map and start the same bot (PrismaticAI). A starts it with the planner's best air pair (mcp-plan... |
 | [A/B: the planner's air pair vs no planner (seed 27377, 12 months)](research-results-ab-20261116T021622-seed27377) | Generated by tools/research/mcp-ab (planner v3: rail + air pairs, live vehicle costs, loan to the limit for the line). Both games use the same seed and map and start the same bot (PrismaticAI). A starts it with the... |
@@ -125,3 +125,7 @@ Generated from each document's title and first paragraph (`tools/surfaces/surfac
 | [Research-mode tooling](research-tooling) | This document is the detailed reference for tools/research/research, the canonical entry point that turns the policy in AGENTS.md §"Research-mode access to internals" and this directory's README.md into runnable,... |
 | [Playing on official public servers: the vanilla client](research-vanilla-client) | RESEARCH-ONLY tooling, not a change to the game. Issue I0071; ADR 0030; complements net-compat.md (ADR 0029), which is about games you run. |
 <!-- surfaces:end docs-index -->
+
+---
+
+**Linked from 3 document(s):** [AGENTS.md](AGENTS) · [OpenTTD · NoirGFX & agent lab](Home) · [Research-mode tooling](research-tooling)

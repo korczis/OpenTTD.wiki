@@ -47,3 +47,7 @@ failure like this one can be explained.
 | 10 | 1950-11-10 | 35579 | 50441 | 100000 | 10 | 0 |
 | 11 | 1950-12-11 | 35463 | 51305 | 100000 | 10 | 0 |
 | 12 | 1951-01-11 | 35657 | 52435 | 100000 | 10 | 0 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

@@ -1,32 +1,3 @@
----
-schema: adr/v1
-id: adr-0016
-kind: adr
-title: Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - network
-  - commands
-  - determinism
-related:
-  - file:.ai/repo/workflows/substrate/network/README.md
-  - file:.ai/repo/workflows/substrate/commands/README.md
-  - file:.ai/repo/workflows/substrate/core-loop/README.md
-  - file:.ai/repo/workflows/substrate/core-utilities/README.md
-  - rule:project.game-state-mutates-only-through-commands
-  - file:src/network/network_command.cpp
-  - file:docs/desync.md
-provenance:
-  origin: extracted
-  derived_from:
-    - file:docs/desync.md
-    - file:src/network/network.cpp
-    - file:src/network/network_command.cpp
-    - file:src/core/random_func.hpp
-    - issue:I0066
----
 
 # 16. Multiplayer is deterministic lockstep: every peer runs the same command stream and only commands cross the wire
 
@@ -84,3 +55,43 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
   [commands](ai-repo-workflows-substrate-commands-README),
   [core loop](ai-repo-workflows-substrate-core-loop-README),
   [core utilities](ai-repo-workflows-substrate-core-utilities-README).
+
+---
+
+**Linked from 7 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Commands: the path every player, script and network change to game state takes, its traits, phases and costs](ai-repo-workflows-substrate-commands-README) · [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite](ai-repo-workflows-substrate-scripting-README) · [The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0016
+kind: adr
+title: 'Multiplayer is deterministic lockstep: every peer runs the same command stream
+  and only commands cross the wire'
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- network
+- commands
+- determinism
+related:
+- file:.ai/repo/workflows/substrate/network/README.md
+- file:.ai/repo/workflows/substrate/commands/README.md
+- file:.ai/repo/workflows/substrate/core-loop/README.md
+- file:.ai/repo/workflows/substrate/core-utilities/README.md
+- rule:project.game-state-mutates-only-through-commands
+- file:src/network/network_command.cpp
+- file:docs/desync.md
+provenance:
+  origin: extracted
+  derived_from:
+  - file:docs/desync.md
+  - file:src/network/network.cpp
+  - file:src/network/network_command.cpp
+  - file:src/core/random_func.hpp
+  - issue:I0066
+```
+
+</details>

@@ -73,3 +73,7 @@ infrastructure pays back over the planner's payback horizon, not inside one year
 | 22 | 1951-11-08 | 86482 | 17682 | 60000 | 17 | 0 |
 | 23 | 1951-12-09 | 89751 | 15167 | 60000 | 18 | 0 |
 | 24 | 1952-01-09 | 91112 | 18183 | 60000 | 18 | 0 |
+
+---
+
+**Linked from 1 document(s):** [Research / validation layer](research-README)

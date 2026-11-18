@@ -1,28 +1,3 @@
----
-schema: knowledge/v1
-id: a-language-pack-must-match-the-binarys-english-txt
-kind: knowledge
-class: fact
-title: "A .lng file built from a different english.txt is skipped without an error; with none valid the game refuses to start"
-description: "When running a binary away from its build directory, mixing lang/ directories, or diagnosing \"No available language packs\"."
-status: candidate
-epistemics: observed
-date: 2026-11-16
-tags: [strings-and-languages, platform-and-files]
-about: src/strings.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/strgen/strgen_base.cpp
-    - file:src/strgen/strgen.cpp
-    - file:src/strings.cpp
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/strings-and-languages/README.md
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/platform-and-files/README.md
----
 
 # Statement
 
@@ -38,3 +13,38 @@ Ship or point a binary at the `lang/` directory built with it.
 
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-language-pack-must-match-the-binarys-english-txt` with evidence, or `majordomus knowledge reject a-language-pack-must-match-the-binarys-english-txt --reason ...`.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-language-pack-must-match-the-binarys-english-txt
+kind: knowledge
+class: fact
+title: A .lng file built from a different english.txt is skipped without an error;
+  with none valid the game refuses to start
+description: When running a binary away from its build directory, mixing lang/ directories,
+  or diagnosing "No available language packs".
+status: candidate
+epistemics: observed
+date: 2026-11-16
+tags:
+- strings-and-languages
+- platform-and-files
+about: src/strings.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/strgen/strgen_base.cpp
+  - file:src/strgen/strgen.cpp
+  - file:src/strings.cpp
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/strings-and-languages/README.md
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/platform-and-files/README.md
+```
+
+</details>

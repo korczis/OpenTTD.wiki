@@ -1,28 +1,3 @@
----
-schema: knowledge/v1
-id: a-pool-create-needs-can-allocate-item-first
-kind: knowledge
-class: constraint
-title: "Every PoolItem::Create must follow a CanAllocateItem for that pool; an assert build checks it, a release build dies with a FatalError when the pool is full"
-description: "When creating a pooled object (vehicle, town, sign, station, company, ...) in a command handler, the game loop or research code."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [core-utilities, commands]
-about: src/core/pool_func.hpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/core/pool_type.hpp
-    - file:src/core/pool_func.hpp
-    - file:src/signs_cmd.cpp
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/core-utilities/README.md
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/commands/README.md
----
 
 # Statement
 
@@ -47,3 +22,38 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/core/pool_type.hpp:193-199 CanAllocate(n) sets checked = ret ? n : 0 under WITH_ASSERT.
 - src/core/pool_func.hpp:118-124 GetNew asserts checked != 0, decrements it, and calls FatalError("{}: no more free items") when no slot is free.
 - src/signs_cmd.cpp:38 CmdPlaceSign returns STR_ERROR_TOO_MANY_SIGNS when Sign::CanAllocateItem() fails.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-pool-create-needs-can-allocate-item-first
+kind: knowledge
+class: constraint
+title: Every PoolItem::Create must follow a CanAllocateItem for that pool; an assert
+  build checks it, a release build dies with a FatalError when the pool is full
+description: When creating a pooled object (vehicle, town, sign, station, company,
+  ...) in a command handler, the game loop or research code.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- core-utilities
+- commands
+about: src/core/pool_func.hpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/core/pool_type.hpp
+  - file:src/core/pool_func.hpp
+  - file:src/signs_cmd.cpp
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/core-utilities/README.md
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/commands/README.md
+```
+
+</details>

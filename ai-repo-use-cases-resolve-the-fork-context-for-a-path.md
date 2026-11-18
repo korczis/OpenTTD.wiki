@@ -1,17 +1,3 @@
----
-id: resolve-the-fork-context-for-a-path
-kind: use-case
-title: 'Resolve what governs a path of the fork before touching it'
-summary: 'Ask which context documents apply to an engine source file or a research file, and get the fork layer that names its rules, ADRs and knowledge.'
-category: policy
-status: active
-target: advisory
-weight: 10
-actors: [agent, maintainer]
-difficulty: basic
-commands: [context]
-applications: [govern-a-research-fork-of-a-large-codebase]
----
 
 # Situation
 
@@ -56,3 +42,28 @@ then:
 
 The worker reads the rules that govern the path before editing it, and nobody has to remember
 which half of the fork a file belongs to.
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+id: resolve-the-fork-context-for-a-path
+kind: use-case
+title: Resolve what governs a path of the fork before touching it
+summary: Ask which context documents apply to an engine source file or a research
+  file, and get the fork layer that names its rules, ADRs and knowledge.
+category: policy
+status: active
+target: advisory
+weight: 10
+actors:
+- agent
+- maintainer
+difficulty: basic
+commands:
+- context
+applications:
+- govern-a-research-fork-of-a-large-codebase
+```
+
+</details>

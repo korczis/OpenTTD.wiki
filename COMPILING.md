@@ -151,3 +151,7 @@ Always use a clean buildfolder if you changing `CXXFLAGS`, as this
 value is otherwise cached. Example use:
 
 `CXXFLAGS="-fno-inline" cmake ..`
+
+---
+
+**Linked from 2 document(s):** [Contributing to OpenTTD](CONTRIBUTING) · [OpenTTD · NoirGFX & agent lab](Home)

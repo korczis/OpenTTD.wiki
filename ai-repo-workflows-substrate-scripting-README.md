@@ -1,28 +1,4 @@
----
-schema: context/v1
-id: fork.substrate.scripting
-kind: context
-title: "Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite"
-description: "When a change touches a Script API class, the script VM or scheduler, AI/GS loading and versioning, or the regression scripts."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/script/**'
-  - 'src/ai/**'
-  - 'src/game/**'
-  - 'src/3rdparty/squirrel/**'
-  - 'bin/ai/**'
-  - 'bin/game/**'
-  - 'regression/**'
-  - 'cmake/CreateRegression.cmake'
-  - 'cmake/scripts/Regression.cmake'
-  - 'cmake/scripts/SquirrelExport.cmake'
-  - 'cmake/scripts/SquirrelIncludes.cmake'
----
+# Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite
 
 ## Purpose and ownership
 
@@ -103,3 +79,43 @@ a regular command. `regression/` drives that API end to end under ctest. All ups
 - To debug a script that stalls: start at `src/script/script_instance.cpp:ScriptInstance::GameLoop` (suspend counter), then `CcAI`/`CcGame`; run with `-d script=4`.
 - To change API behaviour compatibly: edit the API `.cpp`, add the old behaviour to compat_<prev>.nut in `bin/ai/` (and `bin/game/`), note it in the changelog headers, validate with `regression_gs_compat` and `regression_regression`.
 - To add a script event: subclass in `src/script/api/script_event_types.hpp`, insert via `AI::NewEvent`/`Game::NewEvent`, validate with `tools/gate.sh change`.
+
+---
+
+**Linked from 8 document(s):** [AI and Game Scripts run in embedded Squirrel against a generated API, and old API versions are kept through compatibility scripts](ai-repo-adrs-0021-ai-and-game-scripts-run-in-embedded-squirrel-against-a-gener) · [Build and packaging: CMake options, add_files source lists, generated sources, version stamping, compilers, packaging and the fork's build profiles](ai-repo-workflows-substrate-build-and-packaging-README) · [Consists, groups and timetables: front-vehicle state, vehicle groups and their statistics, timetables, the build-vehicle window, disasters, effect vehicles and the original engine tables](ai-repo-workflows-substrate-consists-groups-and-timetables-README) · [Goals, story, news and history: GS goals, story pages and league tables, the news queue, signs, cheats, the gamelog and highscores](ai-repo-workflows-substrate-goals-story-news-and-history-README) · [Strings and languages: english.txt, strgen, StringID and parameters, plurals, genders and cases, translations, text input and currencies](ai-repo-workflows-substrate-strings-and-languages-README) · [Third-party code: vendored fmt, nlohmann json, monocypher, Catch2, md5, ICU scriptrun, OpenGL headers and the social integration API, their licences and build](ai-repo-workflows-substrate-third-party-README) · [Unit tests: the Catch2 openttd_test binary, its ctest registration, mocks, coverage and gate tiers](ai-repo-workflows-substrate-unit-tests-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.scripting
+kind: context
+title: 'Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles,
+  and the regression suite'
+description: When a change touches a Script API class, the script VM or scheduler,
+  AI/GS loading and versioning, or the regression scripts.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/script/**
+- src/ai/**
+- src/game/**
+- src/3rdparty/squirrel/**
+- bin/ai/**
+- bin/game/**
+- regression/**
+- cmake/CreateRegression.cmake
+- cmake/scripts/Regression.cmake
+- cmake/scripts/SquirrelExport.cmake
+- cmake/scripts/SquirrelIncludes.cmake
+```
+
+</details>

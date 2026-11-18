@@ -1,27 +1,3 @@
----
-schema: adr/v1
-id: adr-0007
-kind: adr
-title: Prismatic steers a company through a standalone bridge that drives a Company AI over rcon, not through a Game Script relay
-status: proposed
-date: 2026-07-24
-tags:
-  - bridge
-  - prismatic
-  - integration
-related:
-  - file:research/prismatic-bridge/ARCHITECTURE.md
-  - file:docs/admin_network.md
-  - file:.ai/repo/adrs/0008-an-agent-reaches-the-game-through-an-embedded-loopback-mcp-s.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:505fb87d7a441500b785e3b8a84f88b1152928df
-    - commit:1e5ad23af931f4e5934e78eceb08f45d3c943e71
-    - commit:868b5d9269b70f8570ecc7e2f18a12bf52568d7d
-    - commit:68d15d4ee31b582821b4ab9abc927ea1c1da0fbb
-    - file:research/prismatic-bridge/ARCHITECTURE.md
----
 
 # 7. Prismatic steers a company through a standalone bridge that drives a Company AI over rcon, not through a Game Script relay
 
@@ -60,3 +36,38 @@ hypothesis, and the Game Script relay stays documented as the upgrade path for f
 - A directive mid-run needs an AI restart; the MCP channel (ADR 0008) is the fine-grained
   alternative.
 - The world-seeding flag is `-g <heightmap>`; `-G` is the random seed.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0007
+kind: adr
+title: Prismatic steers a company through a standalone bridge that drives a Company
+  AI over rcon, not through a Game Script relay
+status: proposed
+date: 2026-07-24
+tags:
+- bridge
+- prismatic
+- integration
+related:
+- file:research/prismatic-bridge/ARCHITECTURE.md
+- file:docs/admin_network.md
+- file:.ai/repo/adrs/0008-an-agent-reaches-the-game-through-an-embedded-loopback-mcp-s.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:505fb87d7a441500b785e3b8a84f88b1152928df
+  - commit:1e5ad23af931f4e5934e78eceb08f45d3c943e71
+  - commit:868b5d9269b70f8570ecc7e2f18a12bf52568d7d
+  - commit:68d15d4ee31b582821b4ab9abc927ea1c1da0fbb
+  - file:research/prismatic-bridge/ARCHITECTURE.md
+```
+
+</details>

@@ -1,17 +1,3 @@
----
-id: project.research-net-compat-is-local-and-non-spoofing
-version: 1
-kind: rule
-title: The research network-compatibility override is local-only and never spoofs the build's revision
-description: The override that accepts a mismatched peer revision for a loopback R&D game may only widen acceptance on a game the owner runs. It must never change the revision this build reports to a peer, so it cannot impersonate another build or defeat a non-consenting server's own check.
-statement: The research override of the network revision check may only make IsNetworkCompatibleVersion accept more peers; it must never alter GetNetworkRevisionString or the revision this build sends, must stay compile-gated and default-off, and must never be used to connect to a server the owner does not run.
-status: active
-class: blocking
-depends_on:
-  - project.research-code-is-gated-and-labelled@1
-  - project.no-upstream-interaction@1
-tags: [research, network, honesty, containment]
----
 
 # Rationale
 
@@ -45,3 +31,38 @@ rebuild both ends from one clean commit
 # Related
 
 ADR 0029, ADR 0016, `project.research-code-is-gated-and-labelled`, `project.no-upstream-interaction`.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · NoirGFX & agent lab](Home)
+
+
+<details><summary>Record metadata (10 fields)</summary>
+
+```yaml
+id: project.research-net-compat-is-local-and-non-spoofing
+version: 1
+kind: rule
+title: The research network-compatibility override is local-only and never spoofs
+  the build's revision
+description: The override that accepts a mismatched peer revision for a loopback R&D
+  game may only widen acceptance on a game the owner runs. It must never change the
+  revision this build reports to a peer, so it cannot impersonate another build or
+  defeat a non-consenting server's own check.
+statement: The research override of the network revision check may only make IsNetworkCompatibleVersion
+  accept more peers; it must never alter GetNetworkRevisionString or the revision
+  this build sends, must stay compile-gated and default-off, and must never be used
+  to connect to a server the owner does not run.
+status: active
+class: blocking
+depends_on:
+- project.research-code-is-gated-and-labelled@1
+- project.no-upstream-interaction@1
+tags:
+- research
+- network
+- honesty
+- containment
+```
+
+</details>

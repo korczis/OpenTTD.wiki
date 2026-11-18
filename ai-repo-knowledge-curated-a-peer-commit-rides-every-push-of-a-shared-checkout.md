@@ -1,24 +1,3 @@
----
-schema: knowledge/v1
-id: a-peer-commit-rides-every-push-of-a-shared-checkout
-kind: knowledge
-class: convention
-title: "In the shared checkout a peer's commit rides every push; whether it goes out is the owner's call"
-description: "When local master holds a commit by another session whose own session refused to push it, and you are about to push your own work."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [git, push, peers, shared-checkout, permissions]
-route: project
-provenance:
-  origin: authored
-  derived_from:
-    - file:tools/research/mcp-carryout-check
-    - file:research/mcp-control.md
-relations:
-  - type: relates_to
-    target: file:.ai/repo/knowledge/curated/a-task-scope-must-cover-every-path-its-commit-touches.md
----
 
 # Convention
 
@@ -62,3 +41,37 @@ unstaged: a push carries commits only.
   here or in the record the decision belongs to.
 - Commit your own paths with `git commit -- <paths>` so a peer's staged files stay theirs, and expect a
   peer commit inside your task's window to fail `finish` on scope: close by handover naming it.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: a-peer-commit-rides-every-push-of-a-shared-checkout
+kind: knowledge
+class: convention
+title: In the shared checkout a peer's commit rides every push; whether it goes out
+  is the owner's call
+description: When local master holds a commit by another session whose own session
+  refused to push it, and you are about to push your own work.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- git
+- push
+- peers
+- shared-checkout
+- permissions
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - file:tools/research/mcp-carryout-check
+  - file:research/mcp-control.md
+relations:
+- type: relates_to
+  target: file:.ai/repo/knowledge/curated/a-task-scope-must-cover-every-path-its-commit-touches.md
+```
+
+</details>

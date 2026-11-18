@@ -1,30 +1,3 @@
----
-schema: adr/v1
-id: adr-0022
-kind: adr
-title: Platform backends are drivers registered in factories and chosen at runtime, so one binary can run with a window, headless or silent
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - platform
-  - video
-  - sound
-  - music
-related:
-  - file:.ai/repo/workflows/substrate/platform-and-files/README.md
-  - file:.ai/repo/workflows/substrate/graphics-and-sprites/README.md
-  - file:.ai/repo/workflows/substrate/sound-and-music/README.md
-  - file:.ai/repo/workflows/substrate/core-loop/README.md
-  - file:src/driver.h
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/driver.h
-    - file:src/driver.cpp
-    - file:src/video/CMakeLists.txt
-    - issue:I0066
----
 
 # 22. Platform backends are drivers registered in factories and chosen at runtime, so one binary can run with a window, headless or silent
 
@@ -64,3 +37,41 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 - Maps: [platform and files](ai-repo-workflows-substrate-platform-and-files-README),
   [graphics](ai-repo-workflows-substrate-graphics-and-sprites-README),
   [sound and music](ai-repo-workflows-substrate-sound-and-music-README).
+
+---
+
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console](ai-repo-workflows-substrate-gui-and-console-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0022
+kind: adr
+title: Platform backends are drivers registered in factories and chosen at runtime,
+  so one binary can run with a window, headless or silent
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- platform
+- video
+- sound
+- music
+related:
+- file:.ai/repo/workflows/substrate/platform-and-files/README.md
+- file:.ai/repo/workflows/substrate/graphics-and-sprites/README.md
+- file:.ai/repo/workflows/substrate/sound-and-music/README.md
+- file:.ai/repo/workflows/substrate/core-loop/README.md
+- file:src/driver.h
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/driver.h
+  - file:src/driver.cpp
+  - file:src/video/CMakeLists.txt
+  - issue:I0066
+```
+
+</details>

@@ -72,3 +72,7 @@ by month 19 and led at every month after that.
 | 24 | 69231 | 5 | 19941 |
 | 30 | 137161 | 6 | 23445 |
 | 36 | **250716** | 6 | 27768 |
+
+---
+
+**Linked from 2 document(s):** [OpenTTD · NoirGFX & agent lab](Home) · [Research / validation layer](research-README)

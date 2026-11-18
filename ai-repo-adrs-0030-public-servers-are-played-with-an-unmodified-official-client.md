@@ -1,19 +1,3 @@
----
-schema: adr/v1
-id: adr-0030
-kind: adr
-title: Public servers are played with an unmodified official client; fork features run only on the owner's own servers, on a client built on the same release
-status: proposed
-date: 2026-11-16
-tags:
-  - network
-  - security
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/network/core/network_game_info.cpp
-    - file:cmake/scripts/FindVersion.cmake
----
 
 # 30. Public servers are played with an unmodified official client; fork features run only on the owner's own servers, on a client built on the same release
 
@@ -69,3 +53,30 @@ servers on the same version."
   fork's own version, on the owner's local servers only.
 - Any fork feature that can act on a game (MCP mutations, armed input) must stay off when connected to
   a server that is not the owner's own.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (8 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0030
+kind: adr
+title: Public servers are played with an unmodified official client; fork features
+  run only on the owner's own servers, on a client built on the same release
+status: proposed
+date: 2026-11-16
+tags:
+- network
+- security
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/network/core/network_game_info.cpp
+  - file:cmake/scripts/FindVersion.cmake
+```
+
+</details>

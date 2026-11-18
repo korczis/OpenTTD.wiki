@@ -1,28 +1,3 @@
----
-schema: context/v1
-id: fork.substrate.third-party
-kind: context
-title: "Third-party code: vendored fmt, nlohmann json, monocypher, Catch2, md5, ICU scriptrun, OpenGL headers and the social integration API, their licences and build"
-description: "Read before editing, upgrading or newly including anything under src/3rdparty/ (except Squirrel), or before adding a vendored library."
-status: active
-scope: directory
-providers: ["*"]
-audience: [human, agent]
-composition: extend
-order: 210
-tracks:
-  - 'src/3rdparty/CMakeLists.txt'
-  - 'src/3rdparty/README.licensing'
-  - 'src/3rdparty/fmt/**'
-  - 'src/3rdparty/nlohmann/**'
-  - 'src/3rdparty/monocypher/**'
-  - 'src/3rdparty/catch2/**'
-  - 'src/3rdparty/md5/**'
-  - 'src/3rdparty/icu/**'
-  - 'src/3rdparty/opengl/**'
-  - 'src/3rdparty/openttd_social_integration_api/**'
-  - 'cmake/3rdparty/**'
----
 
 # Third-party code
 
@@ -145,3 +120,43 @@ src/3rdparty/fmt/base.h`, `git log --format='%h %ad %s' --date=short -3 -- src/3
   `tools/gate.sh research`.
 - To hash or sign: call `src/signature.cpp` or `src/network/network_crypto.cpp` helpers, not raw
   `crypto_*` functions.
+
+---
+
+**Linked from 5 document(s):** [Build and packaging: CMake options, add_files source lists, generated sources, version stamping, compilers, packaging and the fork's build profiles](ai-repo-workflows-substrate-build-and-packaging-README) · [Core utilities: pools, strong IDs, enum bitsets, bit and integer math, random, strings, containers, debug output, safeguards and threads](ai-repo-workflows-substrate-core-utilities-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [Unit tests: the Catch2 openttd_test binary, its ctest registration, mocks, coverage and gate tiers](ai-repo-workflows-substrate-unit-tests-README) · [Working in OpenTTD's own code](ai-repo-workflows-substrate-README)
+
+
+<details><summary>Record metadata (12 fields)</summary>
+
+```yaml
+schema: context/v1
+id: fork.substrate.third-party
+kind: context
+title: 'Third-party code: vendored fmt, nlohmann json, monocypher, Catch2, md5, ICU
+  scriptrun, OpenGL headers and the social integration API, their licences and build'
+description: Read before editing, upgrading or newly including anything under src/3rdparty/
+  (except Squirrel), or before adding a vendored library.
+status: active
+scope: directory
+providers:
+- '*'
+audience:
+- human
+- agent
+composition: extend
+order: 210
+tracks:
+- src/3rdparty/CMakeLists.txt
+- src/3rdparty/README.licensing
+- src/3rdparty/fmt/**
+- src/3rdparty/nlohmann/**
+- src/3rdparty/monocypher/**
+- src/3rdparty/catch2/**
+- src/3rdparty/md5/**
+- src/3rdparty/icu/**
+- src/3rdparty/opengl/**
+- src/3rdparty/openttd_social_integration_api/**
+- cmake/3rdparty/**
+```
+
+</details>

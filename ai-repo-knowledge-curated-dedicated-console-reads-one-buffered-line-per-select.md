@@ -1,24 +1,3 @@
----
-schema: knowledge/v1
-id: dedicated-console-reads-one-buffered-line-per-select
-kind: knowledge
-class: lesson
-title: "A dedicated server's console runs one line per select(): lines written together wait in the stream buffer"
-description: "When a tool writes several console commands to a dedicated server's stdin in quick succession (the panel, a script, a ~ plan answer)."
-status: verified
-epistemics: observed
-date: 2026-11-16
-tags: [console, dedicated-server, stdin, panel]
-about: src/video/dedicated_v.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - issue:I0069
-    - file:src/video/dedicated_v.cpp
-    - file:tools/research/mcp-rhai/src/panel.rs
-    - commit:60aef3caa5529bbe769e8c5c423615aefb7d196a
----
 
 # Lesson
 
@@ -38,3 +17,36 @@ the rest minutes later, each one released only by the next unrelated console wri
 - A test of a console round trip reads the answer from the panel's event feed (`console.line`
   events). The 150-line log tail is not enough, because a building bot scrolls lines out of it
   within seconds.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: dedicated-console-reads-one-buffered-line-per-select
+kind: knowledge
+class: lesson
+title: 'A dedicated server''s console runs one line per select(): lines written together
+  wait in the stream buffer'
+description: When a tool writes several console commands to a dedicated server's stdin
+  in quick succession (the panel, a script, a ~ plan answer).
+status: verified
+epistemics: observed
+date: 2026-11-16
+tags:
+- console
+- dedicated-server
+- stdin
+- panel
+about: src/video/dedicated_v.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - issue:I0069
+  - file:src/video/dedicated_v.cpp
+  - file:tools/research/mcp-rhai/src/panel.rs
+  - commit:60aef3caa5529bbe769e8c5c423615aefb7d196a
+```
+
+</details>

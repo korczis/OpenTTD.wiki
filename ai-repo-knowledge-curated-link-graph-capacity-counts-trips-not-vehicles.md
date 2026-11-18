@@ -1,29 +1,3 @@
----
-schema: knowledge/v1
-id: link-graph-capacity-counts-trips-not-vehicles
-kind: knowledge
-class: fact
-title: "A link's capacity in the game's link graph is the capacity of the trips run over it, not of the vehicles assigned to it"
-description: "Before judging a route's fleet from cargo_link capacity and usage (openttd://world/graph), or sizing a fleet from it."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [linkgraph, economy, prismatic-mcp, planning]
-about: src/linkgraph/linkgraph.cpp
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/linkgraph/linkgraph.cpp
-    - file:src/station_cmd.cpp
-    - file:src/prismatic_mcp/prismatic_mcp_graph.cpp
-    - commit:4a24cf81a8f056ad5a304e034401322405fe1266
-relations:
-  - type: relates_to
-    target: file:.ai/repo/workflows/substrate/economy-and-companies/README.md
-  - type: relates_to
-    target: file:research/mcp-hub.md
----
 
 # Statement
 
@@ -48,3 +22,41 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/linkgraph/linkgraph.cpp:220-225 LinkGraph::BaseEdge::Update adds capacity in EdgeUpdateMode::Increase.
 - src/prismatic_mcp/prismatic_mcp_graph.cpp:258 publishes that edge capacity as "capacity" on a cargo_link.
 - commit 4a24cf81a8 (cited) replaced the per-vehicle division the record warns against.
+
+
+<details><summary>Record metadata (14 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: link-graph-capacity-counts-trips-not-vehicles
+kind: knowledge
+class: fact
+title: A link's capacity in the game's link graph is the capacity of the trips run
+  over it, not of the vehicles assigned to it
+description: Before judging a route's fleet from cargo_link capacity and usage (openttd://world/graph),
+  or sizing a fleet from it.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- linkgraph
+- economy
+- prismatic-mcp
+- planning
+about: src/linkgraph/linkgraph.cpp
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/linkgraph/linkgraph.cpp
+  - file:src/station_cmd.cpp
+  - file:src/prismatic_mcp/prismatic_mcp_graph.cpp
+  - commit:4a24cf81a8f056ad5a304e034401322405fe1266
+relations:
+- type: relates_to
+  target: file:.ai/repo/workflows/substrate/economy-and-companies/README.md
+- type: relates_to
+  target: file:research/mcp-hub.md
+```
+
+</details>

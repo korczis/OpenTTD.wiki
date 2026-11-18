@@ -1,27 +1,3 @@
----
-schema: adr/v1
-id: adr-0001
-kind: adr
-title: This fork is a private research target and never interacts with upstream
-status: proposed
-date: 2026-07-23
-tags:
-  - governance
-  - upstream
-  - fork
-related:
-  - rule:project.no-upstream-interaction
-  - rule:project.no-commit-without-current-instruction
-  - file:AGENTS.md
-  - file:CONTRIBUTING.md
-provenance:
-  origin: extracted
-  derived_from:
-    - commit:8d5f34027d6a59296b8b1bf33aa06a13fe05799c
-    - commit:ad96e57c4ad014a28667773bfbcecd55a6669a8a
-    - file:AGENTS.md
-    - file:README.md
----
 
 # 1. This fork is a private research target and never interacts with upstream
 
@@ -62,3 +38,37 @@ The fork is a private research target and is never staged for upstream contribut
 - A commit or push needs an explicit, current instruction; an approval does not carry forward.
 - The rule is enforced by review, not by a tool: `project.no-upstream-interaction` states it.
   The `upstream` remote's push URL is disabled (ADR 0011) as the one mechanical guard.
+
+---
+
+**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0001
+kind: adr
+title: This fork is a private research target and never interacts with upstream
+status: proposed
+date: 2026-07-23
+tags:
+- governance
+- upstream
+- fork
+related:
+- rule:project.no-upstream-interaction
+- rule:project.no-commit-without-current-instruction
+- file:AGENTS.md
+- file:CONTRIBUTING.md
+provenance:
+  origin: extracted
+  derived_from:
+  - commit:8d5f34027d6a59296b8b1bf33aa06a13fe05799c
+  - commit:ad96e57c4ad014a28667773bfbcecd55a6669a8a
+  - file:AGENTS.md
+  - file:README.md
+```
+
+</details>

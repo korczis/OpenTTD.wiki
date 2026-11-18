@@ -1,23 +1,3 @@
----
-id: majordomus.prompt-capture
-version: 1
-kind: rule
-title: Prompt capture is proven, or reported unavailable
-description: A repository that declares prompt capture has it wired below the model and proven by running it; the archive stays ignored and untracked, every prompt is present as both a record and a rendering, and neither carries anything the model said.
-statement: Prompt capture is either wired below the model and proven by execution, or reported as unavailable; the archive is never committed, every prompt is present as both a JSON record and its Markdown rendering, and the schema every record names resolves to the file that describes it.
-status: active
-class: blocking
-depends_on: [majordomus.sessions-are-workers@1]
-tags: [prompts, provider, evidence]
-
-x-majordomus:
-  validator: prompt_capture
-  category: capture
-  enforced_by: [doctor, watch]
-  exit_code: 10
-  claims: [prompt-capture]
-  tests: [test/cases/29_prompt_capture.sh]
----
 
 # Rationale
 
@@ -151,3 +131,42 @@ the provider state, both dispatched from `doctor, watch`. The wiring verifier dr
 synthetic payload through the shim and reads back both halves, so `verified` means the pair
 was produced and not merely that the hook ran. The behavioural case
 `test/cases/29_prompt_capture.sh` proves them, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.prompt-capture
+version: 1
+kind: rule
+title: Prompt capture is proven, or reported unavailable
+description: A repository that declares prompt capture has it wired below the model
+  and proven by running it; the archive stays ignored and untracked, every prompt
+  is present as both a record and a rendering, and neither carries anything the model
+  said.
+statement: Prompt capture is either wired below the model and proven by execution,
+  or reported as unavailable; the archive is never committed, every prompt is present
+  as both a JSON record and its Markdown rendering, and the schema every record names
+  resolves to the file that describes it.
+status: active
+class: blocking
+depends_on:
+- majordomus.sessions-are-workers@1
+tags:
+- prompts
+- provider
+- evidence
+x-majordomus:
+  validator: prompt_capture
+  category: capture
+  enforced_by:
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - prompt-capture
+  tests:
+  - test/cases/29_prompt_capture.sh
+```
+
+</details>

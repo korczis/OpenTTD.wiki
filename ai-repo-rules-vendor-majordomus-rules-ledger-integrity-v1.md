@@ -1,23 +1,3 @@
----
-id: majordomus.ledger-integrity
-version: 1
-kind: rule
-title: Ledger integrity
-description: Every line of the append-only ledger is a well-formed event; the one durable record nothing else can reconstruct stays readable.
-statement: Every line of the append-only ledger is a well-formed event.
-status: active
-class: blocking
-depends_on: [majordomus.sessions-are-workers@1]
-tags: [records, ledger]
-
-x-majordomus:
-  validator: ledger
-  category: records
-  enforced_by: [check, doctor, watch]
-  exit_code: 10
-  claims: [ledger-integrity]
-  tests: [test/cases/22_history.sh]
----
 
 # Rationale
 
@@ -34,3 +14,37 @@ A violation is a `FAIL` finding under the category `records`, and the command th
 # Verification
 
 `mj_validate_ledger` decides it, dispatched from `check, doctor, watch`. The behavioural case `test/cases/22_history.sh` proves it, and CI runs that case.
+
+
+<details><summary>Record metadata (11 fields)</summary>
+
+```yaml
+id: majordomus.ledger-integrity
+version: 1
+kind: rule
+title: Ledger integrity
+description: Every line of the append-only ledger is a well-formed event; the one
+  durable record nothing else can reconstruct stays readable.
+statement: Every line of the append-only ledger is a well-formed event.
+status: active
+class: blocking
+depends_on:
+- majordomus.sessions-are-workers@1
+tags:
+- records
+- ledger
+x-majordomus:
+  validator: ledger
+  category: records
+  enforced_by:
+  - check
+  - doctor
+  - watch
+  exit_code: 10
+  claims:
+  - ledger-integrity
+  tests:
+  - test/cases/22_history.sh
+```
+
+</details>

@@ -1,25 +1,3 @@
----
-schema: knowledge/v1
-id: newgame-only-settings-are-refused-by-the-console-in-a-running-game
-kind: knowledge
-class: lesson
-title: "A NewgameOnly setting is refused by the console in a running game: put it in openttd.cfg before the world is made, and read it back"
-description: "When a tool (panel, duel, test stack) changes a game setting with the console's `setting` after the server started, or when a measurement depends on a server setting."
-status: verified
-epistemics: observed
-date: 2026-11-17
-tags: [settings, console, panel, duel, scripts, measurement]
-about: tools/research/mcp-rhai/src/panel.rs
-route: platform
-provenance:
-  origin: authored
-  derived_from:
-    - file:src/settings_internal.h
-    - file:src/settings.cpp
-    - file:src/table/settings/script_settings.ini
-    - file:tools/research/mcp-rhai/src/panel.rs
-    - file:research/results/duel-20261117T112500-seed31337.md
----
 
 # Lesson
 
@@ -43,3 +21,40 @@ the same bot and plan on seed 31337 went from 597075 to 995647 company value in 
   log the value, so a run records the conditions it actually had.
 - Before trusting a measurement that depends on a setting, check what the game reports, not what the
   tool intended.
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: newgame-only-settings-are-refused-by-the-console-in-a-running-game
+kind: knowledge
+class: lesson
+title: 'A NewgameOnly setting is refused by the console in a running game: put it
+  in openttd.cfg before the world is made, and read it back'
+description: When a tool (panel, duel, test stack) changes a game setting with the
+  console's `setting` after the server started, or when a measurement depends on a
+  server setting.
+status: verified
+epistemics: observed
+date: 2026-11-17
+tags:
+- settings
+- console
+- panel
+- duel
+- scripts
+- measurement
+about: tools/research/mcp-rhai/src/panel.rs
+route: platform
+provenance:
+  origin: authored
+  derived_from:
+  - file:src/settings_internal.h
+  - file:src/settings.cpp
+  - file:src/table/settings/script_settings.ini
+  - file:tools/research/mcp-rhai/src/panel.rs
+  - file:research/results/duel-20261117T112500-seed31337.md
+```
+
+</details>

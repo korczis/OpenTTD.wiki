@@ -1,29 +1,3 @@
----
-schema: adr/v1
-id: adr-0021
-kind: adr
-title: AI and Game Scripts run in embedded Squirrel against a generated API, and old API versions are kept through compatibility scripts
-status: proposed
-date: 2026-11-16
-tags:
-  - upstream-architecture
-  - scripting
-  - compatibility
-related:
-  - file:.ai/repo/workflows/substrate/scripting/README.md
-  - file:.ai/repo/workflows/substrate/commands/README.md
-  - file:src/ai/ai_info.cpp
-  - file:bin/ai/compat_0.7.nut
-  - file:cmake/scripts/SquirrelExport.cmake
-provenance:
-  origin: extracted
-  derived_from:
-    - file:src/ai/ai_info.cpp
-    - file:bin/ai/compat_0.7.nut
-    - file:cmake/scripts/SquirrelExport.cmake
-    - file:src/script/squirrel.cpp
-    - issue:I0066
----
 
 # 21. AI and Game Scripts run in embedded Squirrel against a generated API, and old API versions are kept through compatibility scripts
 
@@ -64,3 +38,40 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 - The Prismatic bridge drives a Company AI over rcon (ADR 0007), inheriting these constraints.
 - Map: [scripting](ai-repo-workflows-substrate-scripting-README).
+
+---
+
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite](ai-repo-workflows-substrate-scripting-README)
+
+
+<details><summary>Record metadata (9 fields)</summary>
+
+```yaml
+schema: adr/v1
+id: adr-0021
+kind: adr
+title: AI and Game Scripts run in embedded Squirrel against a generated API, and old
+  API versions are kept through compatibility scripts
+status: proposed
+date: 2026-11-16
+tags:
+- upstream-architecture
+- scripting
+- compatibility
+related:
+- file:.ai/repo/workflows/substrate/scripting/README.md
+- file:.ai/repo/workflows/substrate/commands/README.md
+- file:src/ai/ai_info.cpp
+- file:bin/ai/compat_0.7.nut
+- file:cmake/scripts/SquirrelExport.cmake
+provenance:
+  origin: extracted
+  derived_from:
+  - file:src/ai/ai_info.cpp
+  - file:bin/ai/compat_0.7.nut
+  - file:cmake/scripts/SquirrelExport.cmake
+  - file:src/script/squirrel.cpp
+  - issue:I0066
+```
+
+</details>
