@@ -1,6 +1,6 @@
 <p align="center">
   <a href="research-noirgfx-README">
-    <img src="https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/noirgfx/ingame-title-4x.png" alt="OpenTTD running NoirGFX, this fork's red-black linocut base graphics, at 4x zoom" width="100%">
+    <img src="https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/research/noirgfx/ingame-title-4x.png" alt="OpenTTD running NoirGFX, this fork's red-black linocut base graphics, at 4x zoom" width="100%">
   </a>
 </p>
 
@@ -40,11 +40,11 @@
 
 | | NoirGFX | A bot duel | Your own agent |
 |---|---|---|---|
-| | [![NoirGFX ground, rail, road and water at 4x](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/noirgfx/preview-ground-4x.png)](research/noirgfx/README.md) | [![A research game: finances of the planned bot](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/docs/screenshots/game-finances.png)](#the-planner-against-itself) | [![The bot's yes/no question, shown in the game itself](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/docs/screenshots/your-bot-asks.png)](#plug-in-an-agent-it-asks-before-it-acts) |
+| | [![NoirGFX ground, rail, road and water at 4x](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/research/noirgfx/preview-ground-4x.png)](research/noirgfx/README.md) | [![A research game: finances of the planned bot](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/docs/screenshots/game-finances.png)](#the-planner-against-itself) | [![The bot's yes/no question, shown in the game itself](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/docs/screenshots/your-bot-asks.png)](#plug-in-an-agent-it-asks-before-it-acts) |
 | **What** | every OpenGFX sprite recut as a three-ink linocut, 1x/2x/4x | two companies, same AI, one with a planner: watch who wins | an MCP client reads the live game and proposes moves you approve |
 | **Needs** | any OpenTTD: [download `noirgfx-1.tar`](https://github.com/korczis/OpenTTD/releases/tag/noirgfx-1) (or build it: this repository, `uv`, Blender) | a research build (`tools/gate.sh research`) | a research build plus any MCP client |
 | **Start** | drop the tar in `baseset/`, pick *NoirGFX* in Game Options | `tools/research/mcp-duel --months 36` | `tools/research/mcp-e2e`, then [connect](research-mcp-control) |
-| **Stock OpenTTD?** | yes: `PASS` in the official 15.3 macOS build ([screenshot](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/noirgfx/stock-15.3.png)); Windows and Linux `NOT RUN` | no: the duel needs this fork's MCP server | no: the MCP server is compiled into this fork |
+| **Stock OpenTTD?** | yes: `PASS` in the official 15.3 macOS build ([screenshot](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/research/noirgfx/stock-15.3.png)); Windows and Linux `NOT RUN` | no: the duel needs this fork's MCP server | no: the MCP server is compiled into this fork |
 
 ## NoirGFX: the game as a linocut
 
@@ -55,17 +55,17 @@ pick it in *Game Options → Base graphics set* or start with `openttd -I NoirGF
 
 **[Download NoirGFX 1](https://github.com/korczis/OpenTTD/releases/tag/noirgfx-1)**: one `.tar`, about 150 MB, into your `baseset/` folder, unpacked
 or not. Tested in stock OpenTTD 15.3 (official macOS build): the game logs `Using the NoirGFX base
-graphics set` and renders it ([screenshot](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/noirgfx/stock-15.3.png)).
+graphics set` and renders it ([screenshot](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/research/noirgfx/stock-15.3.png)).
 
 | Ground, rail, road and water (4x) | Trees from Kenney's CC0 models (4x) |
 |---|---|
-| [![NoirGFX terrain at 4x](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/noirgfx/preview-ground-4x.png)](research/noirgfx/preview-ground-4x.png) | [![NoirGFX trees rendered from Kenney models](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/noirgfx/preview-kenney-trees-4x.png)](research/noirgfx/preview-kenney-trees-4x.png) |
+| [![NoirGFX terrain at 4x](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/research/noirgfx/preview-ground-4x.png)](research/noirgfx/preview-ground-4x.png) | [![NoirGFX trees rendered from Kenney models](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/research/noirgfx/preview-kenney-trees-4x.png)](research/noirgfx/preview-kenney-trees-4x.png) |
 
 **How it is made** (deterministic, no image model touched the shipped set): grfcodec decodes
 OpenGFX 8.0, a script restyles each sprite by palette material (upscale, ink and hatch, re-quantise
 to three inks), headless Blender renders the mapped sprites from CC0 [Kenney](https://kenney.nl/)
 models, and grfcodec encodes the result. Every colour and threshold lives in one file,
-[`style.toml`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/noirgfx/style.toml). The pipeline, its invariants and its checks:
+[`style.toml`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/noirgfx/style.toml). The pipeline, its invariants and its checks:
 [`tools/research/noirgfx/README.md`](tools-research-noirgfx-README) and
 [`research/noirgfx/README.md`](research-noirgfx-README).
 
@@ -74,8 +74,8 @@ models, and grfcodec encodes the result. Every colour and threshold lives in one
 One game, one map, two companies running the **same** Company AI. Company A starts from the
 AlgoGlyph planner's portfolio (track priced tile by tile on the live map, lines picked by a
 knapsack over the company's money); company B starts without a plan. Every number below is
-generated from the recorded runs in [`research/results/`](https://github.com/korczis/OpenTTD/tree/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/results) by
-[`tools/research/readme-scoreboard`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/readme-scoreboard) — nothing is typed by hand.
+generated from the recorded runs in [`research/results/`](https://github.com/korczis/OpenTTD/tree/257cf428781d0643130129e081dc4a53eed57552/research/results) by
+[`tools/research/readme-scoreboard`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/readme-scoreboard) — nothing is typed by hand.
 
 <!-- scoreboard:begin -->
 <!-- generated by tools/research/readme-scoreboard; edit the results, not this block -->
@@ -135,7 +135,7 @@ and company value ignores the track a company owns. Two runs of one unchanged bo
 1% one duel at a time and by 10% or more when several run side by side
 ([knowledge record](ai-repo-knowledge-curated-duels-run-side-by-side-are-noisy)), so a gain
 smaller than that is not told apart from noise. Each row links to the run's own write-up with
-both bots' logs; [`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-duel) reproduces one.
+both bots' logs; [`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-duel) reproduces one.
 
 ## Plug in an agent: it asks before it acts
 
@@ -154,14 +154,14 @@ MCP client ──stdio──▶ openttd-mcp-stdio ──HTTP──▶ panel (hol
 ```
 
 Start a stack with `tools/research/mcp-e2e`, point your client at
-[`tools/research/mcp-auto/openttd-mcp-stdio`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-auto/openttd-mcp-stdio), and read
+[`tools/research/mcp-auto/openttd-mcp-stdio`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-auto/openttd-mcp-stdio), and read
 [`research/mcp-control.md`](research-mcp-control) for the panel, the `~` console (`mcp <tool>`),
 Rhai scripting and the hub. The whole catalogue, every route, is browsable in the panel's Swagger UI.
 
 ## Counted from the source
 
 Each number is counted from the tracked files whenever the documents are regenerated
-(`tools/surfaces/surfaces sync`, declared in [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/surfaces.toml)), so it cannot drift
+(`tools/surfaces/surfaces sync`, declared in [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/surfaces.toml)), so it cannot drift
 from the code. The right-hand column says what was counted.
 
 <!-- surfaces:begin facts -->
@@ -170,7 +170,7 @@ from the code. The right-hand column says what was counted.
 | **146** | [game commands, each an MCP tool an agent can call (`openttd.cmd.*`)](research-mcp-api) | `DEF_CMD_TRAIT\(Commands::` in `src/*_cmd.h` |
 | **22** | [live MCP resources (`openttd://…`): map, towns, stations, vehicles, companies, …](research-prismatic-mcp-07-resource-catalog) | `^\s*\{"openttd://` in `src/prismatic_mcp/prismatic_mcp_server.cpp` |
 | **27** | [unit test cases for the MCP server (Catch2, `[prismatic_mcp]`)](research/prismatic-mcp/09-testing.md) | `^TEST_CASE\(` in `src/tests/test_prismatic_mcp.cpp` |
-| **48** | [recorded bot-vs-bot duels, each with its JSON and its write-up](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-duel) | tracked files `research/results/duel-*.json` |
+| **48** | [recorded bot-vs-bot duels, each with its JSON and its write-up](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-duel) | tracked files `research/results/duel-*.json` |
 | **29** | [research tools and checks (`tools/research/*`, shell and Python)](research-tooling) | tracked files `tools/research/*` |
 | **9** | [Rust programs: panel, hub, planner, Rhai runner, coverage, …](research-mcp-control) | tracked files `tools/research/mcp-rhai/src/bin/*.rs` |
 | **9** | [Rhai scripts that drive a live game (director, narrator, steward, …)](research-mcp-control) | tracked files `tools/research/mcp-panel/rhai/*.rhai` |
@@ -205,7 +205,7 @@ written down and checked, not hoped for:
 - **The command system is the only door.** An agent changes the world exactly as a player does,
   so every client stays bit-identical in lockstep.
 - **Never claim what did not run.** A report says `PASS`, `FAIL`, `PARTIAL`, `NOT RUN` or
-  `NOT APPLICABLE`, and the gates ([`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/gate.sh)) record which ran.
+  `NOT APPLICABLE`, and the gates ([`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/gate.sh)) record which ran.
 - **Derive, never restate.** The scoreboard, the numbers, the [site](https://korczis.github.io/OpenTTD/)
   and the [wiki](https://github.com/korczis/OpenTTD/wiki) are generated from the repository, and a
   stale table, a dead link or a flag a tool would refuse fails the commit.
@@ -221,7 +221,7 @@ The full rules are in [`AGENTS.md`](AGENTS); the decisions behind them are the
 <tr>
 <td width="50%" valign="top">
 
-**Embedded MCP server** &mdash; [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/98632381a5f17cb059b7fbae6ce1b107c2c7489a/src/prismatic_mcp)<br>
+**Embedded MCP server** &mdash; [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/257cf428781d0643130129e081dc4a53eed57552/src/prismatic_mcp)<br>
 Live game state as MCP tools and resources, inside the engine. Loopback only, compile-gated
 (`OPTION_PRISMATIC_MCP_SERVER=ON`, default OFF, which requires `OPTION_RESEARCH_INSTRUMENTATION=ON`). Mutations go through the game's own command
 system after an operator approves the exact arguments; every Script API function is also a tool.
@@ -248,7 +248,7 @@ page and chart.
 </td>
 <td valign="top">
 
-**Validation you cannot round up** &mdash; [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/gate.sh)<br>
+**Validation you cannot round up** &mdash; [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/gate.sh)<br>
 `smoke` &middot; `change` &middot; `full` &middot; `research`, each at the cost the change needs.
 Status is `PASS` &middot; `FAIL` &middot; `PARTIAL` &middot; `NOT RUN` &middot; `NOT APPLICABLE`,
 and a report may only claim what actually ran ([`research/README.md`](research-README)).
@@ -258,7 +258,7 @@ and a report may only claim what actually ran ([`research/README.md`](research-R
 <tr>
 <td valign="top">
 
-**Reproducible experiments** &mdash; [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/research)<br>
+**Reproducible experiments** &mdash; [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/research)<br>
 Build profiles, toolchain, commands and results recorded into `manifest.json`; the summary is
 generated from the record, never written after the fact ([`research/tooling.md`](research-tooling)).
 
@@ -342,9 +342,9 @@ flowchart LR
 
 | The research loop, live | The bot asks; the owner can auto-answer |
 |---|---|
-| [![A loopback MCP research game: finances, spectator owner-view and the owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/docs/screenshots/game-finances.png)](docs/screenshots/game-finances.png) | [![The bot's yes/no question as the game's own dialog — turned off with `mcp view.ask.auto answer=yes`](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/docs/screenshots/your-bot-asks.png)](docs/screenshots/your-bot-asks.png) |
+| [![A loopback MCP research game: finances, spectator owner-view and the owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/docs/screenshots/game-finances.png)](docs/screenshots/game-finances.png) | [![The bot's yes/no question as the game's own dialog — turned off with `mcp view.ask.auto answer=yes`](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/docs/screenshots/your-bot-asks.png)](docs/screenshots/your-bot-asks.png) |
 | **Online players — owner-view (spectator) and owner-bot on one loopback server** | **The world the planner reasons over** |
-| [![Two clients on the OpenTTD MCP research server: owner-view and owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/docs/screenshots/online-players.png)](docs/screenshots/online-players.png) | [![The map the planner reads per tile — terrain, foundations, bridges and tunnels](https://raw.githubusercontent.com/korczis/OpenTTD/98632381a5f17cb059b7fbae6ce1b107c2c7489a/docs/screenshots/world-view.png)](docs/screenshots/world-view.png) |
+| [![Two clients on the OpenTTD MCP research server: owner-view and owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/docs/screenshots/online-players.png)](docs/screenshots/online-players.png) | [![The map the planner reads per tile — terrain, foundations, bridges and tunnels](https://raw.githubusercontent.com/korczis/OpenTTD/257cf428781d0643130129e081dc4a53eed57552/docs/screenshots/world-view.png)](docs/screenshots/world-view.png) |
 
 > Screenshots are from a single-machine R&D game on `127.0.0.1`; the fork joins public servers only
 > with the unmodified release client ([ADR 0029](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee)).
@@ -356,10 +356,10 @@ manifests linked per row, not here.
 
 | Layer | Libraries | Where |
 |---|---|---|
-| **Engine** | C++20 &middot; CMake &middot; [nlohmann/json](https://github.com/nlohmann/json) (MCP wire format) &middot; [Squirrel](http://squirrel-lang.org/) (AI / Game Scripts) &middot; [{fmt}](https://fmt.dev/) &middot; [Catch2](https://github.com/catchorg/Catch2) &middot; [Monocypher](https://monocypher.org/) &middot; [ICU](https://icu.unicode.org/) | [`src/3rdparty/`](https://github.com/korczis/OpenTTD/tree/98632381a5f17cb059b7fbae6ce1b107c2c7489a/src/3rdparty) |
-| **Agent tooling (Rust)** | [Rhai](https://rhai.rs/) (scripting a live game) &middot; [ureq](https://github.com/algesten/ureq) &middot; [tungstenite](https://github.com/snapview/tungstenite-rs) (hub WebSocket) &middot; [serde](https://serde.rs/) / serde_json &middot; libc | [`mcp-rhai`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-rhai/Cargo.toml) &middot; [`mcp-human`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-human/Cargo.toml) |
-| **Control panel** | [Apache ECharts](https://echarts.apache.org/) (duel and economy charts) &middot; [D3](https://d3js.org/) (graphs) &middot; [three.js](https://threejs.org/) (3D map) &middot; [Flowbite](https://flowbite.com/) &middot; [Swagger UI](https://swagger.io/tools/swagger-ui/) (OpenAPI of the tool catalogue) &middot; [Playwright](https://playwright.dev/) (page checks) | [`mcp-panel`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-panel/package.json) |
-| **Published surfaces** | [Tailwind CSS 4](https://tailwindcss.com/) + [Flowbite](https://flowbite.com/) / flowbite-typography &middot; [Mermaid](https://mermaid.js.org/) &middot; [Apache ECharts](https://echarts.apache.org/) &middot; [markdown-it-py](https://github.com/executablebooks/markdown-it-py) &middot; [PyYAML](https://pyyaml.org/) | [`package.json`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/surfaces/package.json) &middot; [`requirements.txt`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/surfaces/requirements.txt) |
+| **Engine** | C++20 &middot; CMake &middot; [nlohmann/json](https://github.com/nlohmann/json) (MCP wire format) &middot; [Squirrel](http://squirrel-lang.org/) (AI / Game Scripts) &middot; [{fmt}](https://fmt.dev/) &middot; [Catch2](https://github.com/catchorg/Catch2) &middot; [Monocypher](https://monocypher.org/) &middot; [ICU](https://icu.unicode.org/) | [`src/3rdparty/`](https://github.com/korczis/OpenTTD/tree/257cf428781d0643130129e081dc4a53eed57552/src/3rdparty) |
+| **Agent tooling (Rust)** | [Rhai](https://rhai.rs/) (scripting a live game) &middot; [ureq](https://github.com/algesten/ureq) &middot; [tungstenite](https://github.com/snapview/tungstenite-rs) (hub WebSocket) &middot; [serde](https://serde.rs/) / serde_json &middot; libc | [`mcp-rhai`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-rhai/Cargo.toml) &middot; [`mcp-human`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-human/Cargo.toml) |
+| **Control panel** | [Apache ECharts](https://echarts.apache.org/) (duel and economy charts) &middot; [D3](https://d3js.org/) (graphs) &middot; [three.js](https://threejs.org/) (3D map) &middot; [Flowbite](https://flowbite.com/) &middot; [Swagger UI](https://swagger.io/tools/swagger-ui/) (OpenAPI of the tool catalogue) &middot; [Playwright](https://playwright.dev/) (page checks) | [`mcp-panel`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-panel/package.json) |
+| **Published surfaces** | [Tailwind CSS 4](https://tailwindcss.com/) + [Flowbite](https://flowbite.com/) / flowbite-typography &middot; [Mermaid](https://mermaid.js.org/) &middot; [Apache ECharts](https://echarts.apache.org/) &middot; [markdown-it-py](https://github.com/executablebooks/markdown-it-py) &middot; [PyYAML](https://pyyaml.org/) | [`package.json`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/surfaces/package.json) &middot; [`requirements.txt`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/surfaces/requirements.txt) |
 | **Supervision** | [Majordomus](https://majordomus.dev) (task lifecycle, rules, decisions, peer board, MCP projection of `.ai/`) | [`.ai/`](ai-README) |
 | **Content** | [OpenGFX](https://github.com/OpenTTD/OpenGFX) &middot; [Kenney](https://kenney.nl/) CC0 models (NoirGFX) | [`tools/research/noirgfx/`](tools-research-noirgfx-README) |
 
@@ -633,15 +633,15 @@ This is where the connection to the real world — connecting automated inferenc
 |---|---|
 | [`AGENTS.md`](AGENTS) | Vendor-neutral ground rules for any coding agent working here: the four kinds of change, no-upstream / no-auto-commit / protect-dirty-tree rules, fail-closed reporting, the validation-layer model, and the research-mode policy for internals/debug/instrumentation access. |
 | [`CLAUDE.md`](CLAUDE) | Claude Code-specific workflow notes (points to `AGENTS.md` first), plus OpenTTD's own build/run/test commands, architecture, and code style as technical reference. |
-| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/gate.sh) | Single entry point for layered local validation — see 0.5 below. |
-| [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/research) | Canonical research-mode CLI: build profiles, headless instrumentation capture, a machine-readable experiment manifest, and a generated evidence bundle — see [`research/tooling.md`](research-tooling). |
+| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/gate.sh) | Single entry point for layered local validation — see 0.5 below. |
+| [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/research) | Canonical research-mode CLI: build profiles, headless instrumentation capture, a machine-readable experiment manifest, and a generated evidence bundle — see [`research/tooling.md`](research-tooling). |
 | [`research/`](research-README) | The validation-layer writeup, the experiment-report template, and the detailed tooling reference. |
 | [`research/prismatic-mcp/`](research-prismatic-mcp-README) | Research trail for the embedded, research-only, compile-gated MCP server (see 0.4.1 below and `research/prismatic-mcp/README.md`). |
-| [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/98632381a5f17cb059b7fbae6ce1b107c2c7489a/src/prismatic_mcp) | The MCP server implementation itself, gated behind `OPTION_PRISMATIC_MCP_SERVER` (default OFF). |
-| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-e2e), [`mcp-panel/`](https://github.com/korczis/OpenTTD/tree/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-panel), [`mcp-rhai/`](https://github.com/korczis/OpenTTD/tree/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-rhai) | Drive a running game from outside: one-command end-to-end run, the loopback control window with its `~` developer console and HTTP API, and Rhai scripting against it — see [`research/mcp-control.md`](research-mcp-control). |
-| [`tools/research/mcp-live-check`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/research/mcp-live-check) | Scripted live check of the MCP server against a running build. |
-| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/tools/check-prismatic-docs.sh) | Freshness gate for the generated contributor docs (section 0.4.1). |
-| [`tools/surfaces/`](tools-surfaces-README), [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/surfaces.toml), [`.github/workflows/surfaces.yml`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/.github/workflows/surfaces.yml) | The published surfaces: site, wiki and Markdown regions derived from the repository, and the check that keeps them current (section 0.4.2). |
+| [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/257cf428781d0643130129e081dc4a53eed57552/src/prismatic_mcp) | The MCP server implementation itself, gated behind `OPTION_PRISMATIC_MCP_SERVER` (default OFF). |
+| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-e2e), [`mcp-panel/`](https://github.com/korczis/OpenTTD/tree/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-panel), [`mcp-rhai/`](https://github.com/korczis/OpenTTD/tree/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-rhai) | Drive a running game from outside: one-command end-to-end run, the loopback control window with its `~` developer console and HTTP API, and Rhai scripting against it — see [`research/mcp-control.md`](research-mcp-control). |
+| [`tools/research/mcp-live-check`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/research/mcp-live-check) | Scripted live check of the MCP server against a running build. |
+| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/tools/check-prismatic-docs.sh) | Freshness gate for the generated contributor docs (section 0.4.1). |
+| [`tools/surfaces/`](tools-surfaces-README), [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/surfaces.toml), [`.github/workflows/surfaces.yml`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/.github/workflows/surfaces.yml) | The published surfaces: site, wiki and Markdown regions derived from the repository, and the check that keeps them current (section 0.4.2). |
 | `.claude/`, `.aiad/` *(not committed)* | Personal Claude Code tooling imported from a sibling private project, kept strictly local via `.git/info/exclude`. |
 
 Laid out as a tree, to make the upstream/fork boundary explicit:
@@ -730,8 +730,8 @@ A real, compiling, connectable read-only vertical, plus approval-gated mutations
 | [`research/prismatic-mcp/determinism-ab.md`](research-prismatic-mcp-determinism-ab) — Determinism A/B (I0026): the read-only MCP path does not perturb the simulation | reference |
 | [`research/prismatic-mcp/exposure-coverage-matrix.md`](research-prismatic-mcp-exposure-coverage-matrix) — Exposure coverage matrix (honest per-domain status) | matrix |
 | [`research/prismatic-mcp/spec-compliance-matrix.md`](research-prismatic-mcp-spec-compliance-matrix) — MCP spec compliance matrix (stable 2025-11-25) | matrix |
-| [`research/prismatic-mcp/internal-surface-inventory.json`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/prismatic-mcp/internal-surface-inventory.json) — Machine-readable internal surface inventory | data |
-| [`research/prismatic-mcp/continuation-gap-matrix.json`](https://github.com/korczis/OpenTTD/blob/98632381a5f17cb059b7fbae6ce1b107c2c7489a/research/prismatic-mcp/continuation-gap-matrix.json) — Machine-readable continuation gap matrix | data |
+| [`research/prismatic-mcp/internal-surface-inventory.json`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/research/prismatic-mcp/internal-surface-inventory.json) — Machine-readable internal surface inventory | data |
+| [`research/prismatic-mcp/continuation-gap-matrix.json`](https://github.com/korczis/OpenTTD/blob/257cf428781d0643130129e081dc4a53eed57552/research/prismatic-mcp/continuation-gap-matrix.json) — Machine-readable continuation gap matrix | data |
 
 Known limitations (also generated from the same source):
 - The native Control Center window is not implemented; the toolbar button and its menu are (I0072).
