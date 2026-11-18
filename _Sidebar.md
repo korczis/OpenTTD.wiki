@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (83)</summary>
+<details><summary><b>research</b> (87)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
@@ -97,7 +97,7 @@
 - [Duel in one game: planned vs unplanned bot (seed 31337, 36 months) (duel-20261116T120701-seed31337)](research-results-duel-20261116T120701-seed31337)
 - [Duel in one game: planned vs unplanned bot (seed 31337, 36 months) (duel-20261116T130634-seed31337)](research-results-duel-20261116T130634-seed31337)
 - [Duel in one game: planned vs unplanned bot (seed 4242, 36 months)](research-results-duel-20261116T134442-seed4242)
-- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months)](research-results-duel-20261116T230748-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261116T230748-seed4242)](research-results-duel-20261116T230748-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261116T235622-seed31337)](research-results-duel-20261116T235622-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T003624-seed31337)](research-results-duel-20261117T003624-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261117T012840-seed31337)](research-results-duel-20261117T012840-seed31337)
@@ -132,6 +132,10 @@
 - [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261117T231417-seed20208)](research-results-duel-20261117T231417-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261117T231419-seed20208)](research-results-duel-20261117T231419-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261117T234725-seed31337)](research-results-duel-20261117T234725-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T011802-seed4242)](research-results-duel-20261118T011802-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T011804-seed4242)](research-results-duel-20261118T011804-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012204-seed20208)](research-results-duel-20261118T012204-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012206-seed20208)](research-results-duel-20261118T012206-seed20208)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
@@ -145,7 +149,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (271)</summary>
+<details><summary><b>.ai</b> (276)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -181,12 +185,14 @@
 - [Public servers are played with an unmodified official client; fork features run only on the owner's own servers, on a client built on the same release](ai-repo-adrs-0030-public-servers-are-played-with-an-unmodified-official-client)
 - [The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service)
 - [Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus](ai-repo-adrs-0033-every-panel-event-goes-out-on-zeromq-and-into-a-duckdb-store)
+- [Planning decisions read recorded history from the store and publish each choice as a structured event](ai-repo-adrs-0034-planning-decisions-read-recorded-history-and-emit-structured)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)
 - [Deployments](ai-repo-deployments-README)
 - [Product features](ai-repo-features-README)
 - [Embedded loopback MCP server with approved, digest-bound mutation](ai-repo-features-embedded-mcp-server)
+- [Every panel event on a ZeroMQ socket and in a DuckDB store per instance](ai-repo-features-event-bus-and-store)
 - [Layered validation gate with a fail-closed report taxonomy](ai-repo-features-layered-validation-gate)
 - [Prismatic bridge steering a Company AI](ai-repo-features-prismatic-bridge)
 - [Published surfaces derived from the repository](ai-repo-features-published-surfaces)
@@ -269,6 +275,7 @@
 - [Under the null sound driver no mixer channel is ever freed, so after eight effects every StartSound returns early](ai-repo-knowledge-curated-the-null-sound-driver-never-frees-a-mixer-channel)
 - [Under -v null, work queued with VideoDriver::QueueOnMainThread never runs, so an MCP screenshot writes no file](ai-repo-knowledge-curated-the-null-video-driver-never-drains-the-main-thread-queue)
 - [The owner auto-answers the bot's questions with openttd.view.ask.auto, so no 'Your bot asks' dialog interrupts play](ai-repo-knowledge-curated-the-owner-can-auto-answer-the-bots-questions)
+- [The panel's bus carries game, company, decision, console, news and panel events; samples join it with I0080, and the hub's audit events never reach it](ai-repo-knowledge-curated-the-panel-bus-carries-these-event-kinds)
 - [The planner predicts more profit per vehicle than the running lines earn](ai-repo-knowledge-curated-the-planner-overpredicts-what-a-line-earns)
 - [The main toolbar's click and menu tables and its tooltips are indexed by widget id, so a new WID_TN value must be added at the same position everywhere](ai-repo-knowledge-curated-toolbar-dispatch-tables-are-indexed-by-widget-id)
 - [On 2026-11-15 the fork moved from 317 commits behind upstream to a linear series on top of it](ai-repo-knowledge-curated-upstream-rebase-2026-11-15)
@@ -282,6 +289,7 @@
 - [Review the working diff against the claimed scope and the finish contract](ai-repo-prompts-review)
 - [Repository rules](ai-repo-rules-README)
 - [Project rules](ai-repo-rules-project-README)
+- [A bot or planner default changes on measurement only after held-start duel pairs on three seeds](ai-repo-rules-project-a-tuning-claim-needs-held-start-pairs-v1)
 - [Game state changes only through the command system, research hooks included](ai-repo-rules-project-game-state-mutates-only-through-commands-v1)
 - [Every MCP surface is derived from one declaration, never listed by hand](ai-repo-rules-project-mcp-surfaces-are-derived-v1)
 - [A validation step that did not run is reported as NOT RUN, and an ambiguous result is not a pass](ai-repo-rules-project-never-report-unrun-validation-as-pass-v1)
@@ -382,6 +390,7 @@
 - [A research fork falls hundreds of commits behind and its results describe an OpenTTD that no longer exists](ai-repo-why-moments-the-fork-drifts-from-upstream)
 - [A test suite times out instead of failing, and the cause is outside the repository](ai-repo-why-moments-the-test-hangs-instead-of-failing)
 - [Workflows](ai-repo-workflows-README)
+- [Adding a decision that reads recorded history](ai-repo-workflows-a-decision-reads-the-store)
 - [Continuity](ai-repo-workflows-continuity)
 - [Working on the fork's own process, site and history](ai-repo-workflows-fork-process-README)
 - [Taking work from the plan](ai-repo-workflows-plan)

@@ -10,6 +10,7 @@ and the workflows show when to apply them.
 | [`task-lifecycle.md`](ai-repo-workflows-task-lifecycle) | every session: start, orient, checkpoint, check, hand over or finish |
 | [`plan.md`](ai-repo-workflows-plan) | the repository has a plan under `../project/` and work is taken from it |
 | [`continuity.md`](ai-repo-workflows-continuity) | resuming after a session ended, or leaving work for one that has not begun |
+| [`a-decision-reads-the-store.md`](ai-repo-workflows-a-decision-reads-the-store) | a planning decision should come from recorded history (the panel's store) instead of a constant or one snapshot |
 
 
 <details><summary>Record metadata (11 fields)</summary>
