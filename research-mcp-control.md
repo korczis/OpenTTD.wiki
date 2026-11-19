@@ -447,7 +447,11 @@ A directive that waits stays open in the panel: each `decision.recorded` or `dec
 step's `approval_id` gives that step its decision and, once final, its verdict's state, and when no
 step waits any more the panel publishes `plan.directive_outcome` (`inputs.live.directive_seq` names
 the `plan.directive`). A denied approval leaves no decision record, so a directive with no verdict
-after an hour is closed as `expired`, never as applied.
+after an hour is closed as `expired`, never as applied. Each settled step says how its approval was
+given (`approved_by`): `{channel: "api", declared}` for `POST /api/approve` (`by` names the approver
+the caller declares; nothing checks it, the loopback API authenticates no one), `{channel:
+"auto-approve"}` for the panel's switch, where no person approved, or `{channel: "outside the
+panel"}` for one approved elsewhere, as in the game's console.
 
 `POST /api/decision/pull {url, key}` with an idempotency `key` (1-128 letters, digits and `_ . : -`)
 runs once per key (research/agent-loop.md step 3): its first completed answer is kept for a day,
@@ -1323,7 +1327,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/89067f8204e35a3e1a0a752d89b8f01954fdf629/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/8bdabc92310de20feccbf007942e7ddc891106b5/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
