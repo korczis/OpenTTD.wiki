@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (153)</summary>
+<details><summary><b>research</b> (155)</summary>
 
 - [Research / validation layer](research-README)
 - [LAN AI battle](research-ai-battle-README)
@@ -137,6 +137,8 @@
 - [battle-20261119T070715-fd41eaa1](research-results-battle-20261119T070715-fd41eaa1)
 - [battle-20261119T071745-1be583a5](research-results-battle-20261119T071745-1be583a5)
 - [battle-20261119T072805-76e7404c](research-results-battle-20261119T072805-76e7404c)
+- [battle-20261119T074324-1e514c9e](research-results-battle-20261119T074324-1e514c9e)
+- [battle-20261119T075554-e50badb2](research-results-battle-20261119T075554-e50badb2)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
