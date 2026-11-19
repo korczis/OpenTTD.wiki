@@ -6,6 +6,12 @@ weaker name applies. A check that did not run is reported as not run, never as p
 
 ## In the game
 
+The same discipline applies to data, not only to validation. The
+[real-world scenario](research-mechanisms-real-world-scenario) labels every game entity it makes from a
+real place OBSERVED, DERIVED, INFERRED or HYPOTHETICAL, with its evidence, rule and confidence, and
+refuses an ambiguous place rather than guess. The validation statuses below say what ran; those
+classes say what is known.
+
 **The taxonomy** is defined in [`research/README.md`](research-README), "Recording an experiment":
 
 | Status | Meaning |
@@ -22,7 +28,7 @@ is blocking: name the tier and its exit status, never present a debug or instrum
 release behaviour, and withdraw a claim that has no command behind it.
 
 **The gate** ([mechanism: validation gate](research-mechanisms-validation-gate)) follows the same
-taxonomy in its exit codes. [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/499a81d43a2fd63559f7a5963fc188695ef3fc22/tools/gate.sh) has the tiers `smoke`,
+taxonomy in its exit codes. [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/gate.sh) has the tiers `smoke`,
 `change`, `research` and `full`. When the regression cases cannot run because no base graphics set
 is found, the tier reports them as NOT RUN and exits 3 (PARTIAL), not 0
 ([`research/baseset-prerequisite-macos.md`](research-baseset-prerequisite-macos)).
@@ -104,4 +110,4 @@ flowchart TD
 
 ---
 
-**Linked from 16 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Calibration against reality](research-concepts-calibration-against-reality) · [Concepts: what the fork demonstrates](research-concepts-README) · [Derived, not restated](research-concepts-derived-not-restated) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [Event bus and store](research-mechanisms-event-bus-and-store) · [Human in the loop](research-concepts-human-in-the-loop) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [Published surfaces](research-mechanisms-published-surfaces) · [Research / validation layer](research-README) · [Validation gate](research-mechanisms-validation-gate)
+**Linked from 17 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Calibration against reality](research-concepts-calibration-against-reality) · [Concepts: what the fork demonstrates](research-concepts-README) · [Derived, not restated](research-concepts-derived-not-restated) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [Event bus and store](research-mechanisms-event-bus-and-store) · [Human in the loop](research-concepts-human-in-the-loop) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [Published surfaces](research-mechanisms-published-surfaces) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README) · [Validation gate](research-mechanisms-validation-gate)

@@ -33,6 +33,8 @@ flowchart TB
   MAJ["Majordomus supervision"] --> VAL
   BUS -->|"digest"| MAJ
   STEW -->|"rail problems"| MAJ
+  RW["Real-world scenario"] -->|"a real place as the map"| PLAN
+  RW -->|"/realworld, its routes"| PANEL
 ```
 
 ## The pages
@@ -52,6 +54,7 @@ flowchart TB
 | [Validation gate](research-mechanisms-validation-gate) | Four cost tiers behind `tools/gate.sh`, a fail-closed status vocabulary, every web page driven in a browser |
 | [Published surfaces](research-mechanisms-published-surfaces) | Site, wiki and in-document tables generated from the repository, checked on every commit |
 | [Majordomus supervision](research-mechanisms-majordomus-supervision) | The `.ai/` layer, scoped tasks, handovers, hooks and the board, as this fork uses them |
+| [Real-world scenario](research-mechanisms-real-world-scenario) | A place name becomes a map from OpenStreetMap and Copernicus GLO-30, every entity labelled OBSERVED, DERIVED, INFERRED or HYPOTHETICAL |
 
 ---
 

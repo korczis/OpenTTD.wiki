@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (132)</summary>
+<details><summary><b>research</b> (133)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
@@ -83,6 +83,7 @@
 - [PrismaticAI](research-mechanisms-prismatic-ai)
 - [Published surfaces (published-surfaces)](research-mechanisms-published-surfaces)
 - [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)
+- [Real-world scenario](research-mechanisms-real-world-scenario)
 - [Rhai scripting](research-mechanisms-rhai-scripting)
 - [Validation gate](research-mechanisms-validation-gate)
 - [A loopback R&D game across a revision mismatch](research-net-compat)
