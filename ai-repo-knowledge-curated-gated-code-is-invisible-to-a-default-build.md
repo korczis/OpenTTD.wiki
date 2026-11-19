@@ -15,6 +15,10 @@ with `OPTION_PRISMATIC_MCP_SERVER=ON`: upstream had replaced `Debug(net, 1, ...)
 `Debug(Facility::Net, Severity::..., ...)`. `tools/gate.sh change` built and passed 98/98 on it all
 along; `tools/gate.sh research` failed with 20 errors until the calls were ported.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

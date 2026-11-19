@@ -22,6 +22,10 @@ Before reading a regression timeout as a code defect, check
 `ls ~/Documents/OpenTTD/baseset/`. The prerequisite lives outside the repository and no gate
 checks it.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

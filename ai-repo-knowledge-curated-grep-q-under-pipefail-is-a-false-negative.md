@@ -12,6 +12,10 @@ In a pipefail script, count instead (`[[ "$(producer | grep -c pat)" -gt 0 ]]`),
 producer's output first. Outside pipefail (an interactive shell, or a criterion's `ref` command)
 `grep -q` is fine.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

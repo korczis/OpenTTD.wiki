@@ -67,4 +67,4 @@ world graph drew the graph and its labels.
 
 ---
 
-**Linked from 2 document(s):** [Hub](research-mechanisms-hub) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Hub](research-mechanisms-hub) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)

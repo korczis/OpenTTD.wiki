@@ -19,6 +19,10 @@ three checks passed on code from seven hours before.
 - After a restart, read the "control window:" line of the new stack's log and run the checks
   against that address, or confirm it is the address the checks use.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

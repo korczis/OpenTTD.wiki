@@ -11,6 +11,10 @@ turns a working build into a broken one. The compile-only probe
 2026-11-15: `configure` printed "system compiler (c++) supports <source_location> -- using it,
 no toolchain override needed", and the rebased tree built with it.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

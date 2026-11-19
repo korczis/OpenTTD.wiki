@@ -60,6 +60,10 @@ scaled by its engine's cost factor. The construction cost setting and inflation 
   `supply_factor` parameter, terraforming and bridges. The planner says so in every answer
   (`not_modelled`).
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

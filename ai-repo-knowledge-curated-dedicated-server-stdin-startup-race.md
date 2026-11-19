@@ -10,6 +10,10 @@ reading its console yet when the bytes arrive, the command can be silently lost 
 Do not schedule the headless run next to another heavy build. A missing line is first a
 start-up race (or a missing base set), and only then an instrumentation defect.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

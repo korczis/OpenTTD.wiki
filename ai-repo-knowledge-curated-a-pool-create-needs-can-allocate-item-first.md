@@ -23,6 +23,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/core/pool_func.hpp:118-124 GetNew asserts checked != 0, decrements it, and calls FatalError("{}: no more free items") when no slot is free.
 - src/signs_cmd.cpp:38 CmdPlaceSign returns STR_ERROR_TOO_MANY_SIGNS when Sign::CanAllocateItem() fails.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

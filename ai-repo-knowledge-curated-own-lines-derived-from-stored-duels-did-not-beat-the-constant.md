@@ -48,6 +48,10 @@ the pairs of this table published into their own stores (each later derived half
 - Start the two halves of a pair at least a few seconds apart. They ended in the same second once and got
   one record name; `mcp-duel` now claims the name with an exclusive create.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

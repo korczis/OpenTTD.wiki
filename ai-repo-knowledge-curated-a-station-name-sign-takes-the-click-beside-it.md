@@ -16,6 +16,10 @@ arguments), and if it would succeed, hide station names (Options menu, "station 
 re-arm the tool, click, and show the names again. `mcp-human` does this on its third try for
 stations (`rail.rs` `build_rail_station`) and on its second for depots (`play.rs` `open_depot`).
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

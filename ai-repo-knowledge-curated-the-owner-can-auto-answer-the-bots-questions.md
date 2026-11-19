@@ -43,6 +43,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - :234 and :281 return no tools on _network_dedicated, so the switch is a GUI-client tool.
 The owner's request is quoted verbatim in the record with its session id.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

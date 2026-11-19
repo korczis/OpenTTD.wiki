@@ -6,6 +6,10 @@ savegame, scenario or heightmap and starts a new game without a GUI (`SwitchMode
 leads to `MakeNewGame`). An earlier revision of the bridge design used `-G` for the heightmap
 path, and the bridge repository's own tooling prompted the correction.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

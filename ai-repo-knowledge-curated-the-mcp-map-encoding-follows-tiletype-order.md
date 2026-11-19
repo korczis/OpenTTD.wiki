@@ -17,6 +17,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/prismatic_mcp/prismatic_mcp_world.cpp:60 TYPE_CODES = "CRrHTSWVIBO"; :62-65 TypeCode indexes it by static_cast<size_t>(TileType), '?' past the end.
 - src/tile_type.h enum class TileType is Clear, Railway, Road, House, Trees, Station, Water, Void, Industry, TunnelBridge, Object, End: today the codes match position by position, with no static_assert tying them.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

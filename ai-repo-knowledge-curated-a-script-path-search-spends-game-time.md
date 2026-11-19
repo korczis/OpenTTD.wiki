@@ -17,6 +17,10 @@ run measured the slowness of the search, not the planner, so it was stopped.
 - When a result shows the bot idle while it plans, read the `bot_log` that `mcp-ab` stores before
   judging the strategy.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

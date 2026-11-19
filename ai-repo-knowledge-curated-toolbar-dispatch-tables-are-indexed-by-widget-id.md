@@ -20,6 +20,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/toolbar_gui.cpp:2114 `_toolbar_button_procs[widget](this)` on click; :2119 `_menu_clicked_procs[widget](index)` on a dropdown; :2331 tooltip `STR_TOOLBAR_TOOLTIP_PAUSE_GAME + widget`; :2511 `_scen_toolbar_button_procs[widget]`.
 - The tables are plain arrays (:1375, :2009, :2385) and grep finds no static_assert in src/toolbar_gui.cpp.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

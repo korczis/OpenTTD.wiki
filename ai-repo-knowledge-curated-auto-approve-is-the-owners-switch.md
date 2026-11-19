@@ -19,7 +19,7 @@ off unless the owner passes the flag.
 
 ---
 
-**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Approval gate](research-mechanisms-approval-gate) · [Human in the loop](research-concepts-human-in-the-loop)
+**Linked from 4 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Approval gate](research-mechanisms-approval-gate) · [Human in the loop](research-concepts-human-in-the-loop) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

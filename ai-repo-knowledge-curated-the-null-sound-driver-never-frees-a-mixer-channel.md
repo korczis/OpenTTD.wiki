@@ -22,6 +22,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/sound/null_s.h:18 SoundDriver_Null::Start returns nullopt and does nothing else.
 - src/mixer.cpp:175 MxAllocateChannel returns nullptr when no channel is free; src/sound.cpp:111-112 StartSound returns on nullptr.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

@@ -23,6 +23,10 @@ the same since its main 1580b4b (`research/prismatic-bridge/ARCHITECTURE.md`, se
 therefore no longer needs a restart on this fork's research build. History can reach the bot only this
 way: as integer settings, because the Squirrel sandbox still has no I/O (ADR 0034).
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

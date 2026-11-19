@@ -22,6 +22,10 @@ the same bot and plan on seed 31337 went from 597075 to 995647 company value in 
 - Before trusting a measurement that depends on a setting, check what the game reports, not what the
   tool intended.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

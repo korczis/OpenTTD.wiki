@@ -16,6 +16,10 @@ safe: the run picks the new lines up). A change inside the body waits for the ru
 README scoreboard step was appended to `mcp-duel` after its heredoc for this reason on 2026-11-17,
 with a 120-month duel running.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

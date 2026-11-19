@@ -14,6 +14,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - tools/research/mcp-rhai/src/panel.rs:1316 registry_write, called at :1669 as the panel starts.
 - tools/research/mcp-rhai/src/hub.rs:375 CATALOGUE_TTL_CYCLES = 15 and :418 re-reads a catalogue once it is that many cycles old: the fix the record names (36c66c3ac7) is in place, and the lesson (a catalogue read once at discovery can be empty) stands.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

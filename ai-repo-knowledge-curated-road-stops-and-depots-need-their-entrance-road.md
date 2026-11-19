@@ -29,6 +29,10 @@ up with the track that reaches it.
   built as drive-through, depots connected with buses leaving them, and a 26-tile intercity road
   served by 4 buses.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

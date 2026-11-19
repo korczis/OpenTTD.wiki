@@ -11,6 +11,10 @@ calls reached Majordomus, which answered `session_required` (HTTP 400).
 endpoint. `mcp-e2e` asks the OS for a free loopback port for the client. Any new local service
 picks a free port, or fails loudly, never half-binds.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

@@ -12,7 +12,7 @@ trailers for the issues they served; its old heads are under `archive/`.
 
 ---
 
-**Linked from 1 document(s):** [Majordomus supervision](research-mechanisms-majordomus-supervision)
+**Linked from 2 document(s):** [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

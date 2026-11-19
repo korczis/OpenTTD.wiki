@@ -32,6 +32,10 @@ is its one target directory.
   run those here, or say they were not run.
 - Report the host with every result, as `lundra: cargo test ... at <sha>`.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

@@ -17,6 +17,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/timer/timer_manager.h:105-111 base_timer_sorter: equal period returns a < b, a pointer comparison.
 - src/timer/timer_game_common.h:137-150 TPeriod compares trigger then priority, so equal trigger and priority tie on the pointer; :21-23 documents "make sure you only set one callback per priority" and no Random() under Priority NONE.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

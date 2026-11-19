@@ -16,6 +16,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/openttd.h:71-83 enum class PauseMode : uint8_t has values 0..7 (Normal .. CommandDuringPause), and PauseModes = EnumBitSet<PauseMode, uint8_t>: all eight bits used.
 - src/saveload/misc_sl.cpp:105 saves _pause_mode as VarFileType::U8.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

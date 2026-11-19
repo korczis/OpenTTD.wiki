@@ -49,7 +49,7 @@ is for its own fleet size, divided per vehicle.
 
 ---
 
-**Linked from 4 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
+**Linked from 5 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
 
 
 <details><summary>Record metadata (13 fields)</summary>

@@ -19,6 +19,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/screenshot.cpp:188-190 QueueQuietScreenshot posts through VideoDriver::QueueOnMainThread; its MCP caller is src/prismatic_mcp/prismatic_mcp_view.cpp:497.
 Command: grep -n DrainCommandQueue src/video/null_v.cpp src/video/video_driver.cpp src/video/dedicated_v.cpp
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

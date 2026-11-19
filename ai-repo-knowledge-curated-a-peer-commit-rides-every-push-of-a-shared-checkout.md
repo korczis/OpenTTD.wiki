@@ -57,7 +57,7 @@ could; both peer commits and the three named here are on origin.
 
 ---
 
-**Linked from 1 document(s):** [Agents and supervision](research-concepts-agents-and-supervision)
+**Linked from 2 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

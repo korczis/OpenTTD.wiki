@@ -18,6 +18,10 @@ the rest minutes later, each one released only by the next unrelated console wri
   events). The 150-line log tail is not enough, because a building bot scrolls lines out of it
   within seconds.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

@@ -18,6 +18,10 @@
 - Verified: `tools/gate.sh change` 98/98 and the research-debug experiment
   `rebase-verify-2026-11-15b` PASS.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (12 fields)</summary>
 

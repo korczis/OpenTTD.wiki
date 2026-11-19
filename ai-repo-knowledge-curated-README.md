@@ -11,6 +11,10 @@ a copy here would be the second source of truth that goes stale first. Anything 
 from the sources — an index, a graph — is a rebuildable product and belongs under the
 checkout-local cache.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

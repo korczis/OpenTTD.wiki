@@ -23,6 +23,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/prismatic_mcp/prismatic_mcp_graph.cpp:258 publishes that edge capacity as "capacity" on a cargo_link.
 - commit 4a24cf81a8 (cited) replaced the per-vehicle division the record warns against.
 
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

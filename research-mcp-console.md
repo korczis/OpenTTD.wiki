@@ -136,4 +136,4 @@ for the calls themselves.
 
 ---
 
-**Linked from 1 document(s):** [Research / validation layer](research-README)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
