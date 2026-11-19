@@ -22,26 +22,26 @@ The table below is derived from the newest record under `research/results/battle
 is stale.
 
 <!-- battle:begin -->
-<!-- derived from research/results/battle-20261119T075554-e50badb2.json by `battle.py report`; `battle.py check` fails when it is stale -->
-Latest record: [`battle-20261119T075554-e50badb2`](research-results-battle-20261119T075554-e50badb2) (0/0 replays identical).
+<!-- derived from research/results/battle-20261119T083528-fb2ff9b1.json by `battle.py report`; `battle.py check` fails when it is stale -->
+Latest record: [`battle-20261119T083528-fb2ff9b1`](research-results-battle-20261119T083528-fb2ff9b1) (0/0 replays identical).
 
-- Edition `e50badb221ef06d2`: PrismaticAI and referee at `f26a6f7f02cc784419e6c7b01b9c560c9517113e`, base set `opengfx-8.0.tar`
+- Edition `fb2ff9b1ad1d6dce`: PrismaticAI and referee at `f26a6f7f02cc784419e6c7b01b9c560c9517113e`, base set `opengfx-8.0.tar`
 - 20-year free-for-all from 1960, map 256x256 temperate, breakdowns 1
-- 46 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261119-master-m6bc33a2f17), `mbp2` (20261119-master-gdf1e05e7d8)
+- 45 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261119-master-mf26a6f7f02), `mbp2` (20261119-master-gdf1e05e7d8), `ubuntu` (20261119-master-gdf1e05e7d8)
 - Replays: 0 of 0 identical to their original on another arena
 
 | # | Contestant | Played | Wins | Points | Points/match | Avg rank | Avg final value | Squirrel errors | Matches with anomalies |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | AAAHogEx | 46 | 46 | 184 | 4.0 | 1.0 | 97.9 M | 0 | 0 |
-| 2 | PrismaticAI GA g5.0 | 8 | 0 | 24 | 3.0 | 2.0 | 11.4 M | 0 | 0 |
-| 3 | PrismaticAI GA g5.3 | 7 | 0 | 21 | 3.0 | 2.0 | 10.7 M | 0 | 0 |
-| 4 | PrismaticAI | 7 | 0 | 20 | 2.857 | 2.14 | 9.3 M | 0 | 1 |
-| 5 | PrismaticAI GA g5.brain0 | 8 | 0 | 22 | 2.75 | 2.25 | 11.0 M | 0 | 6 |
-| 6 | PrismaticAI GA g5.brain1 | 8 | 0 | 22 | 2.75 | 2.25 | 9.9 M | 0 | 0 |
+| 1 | AAAHogEx | 45 | 45 | 180 | 4.0 | 1.0 | 100.1 M | 0 | 0 |
+| 2 | PrismaticAI GA g8.3 | 8 | 0 | 24 | 3.0 | 2.0 | 14.0 M | 0 | 0 |
+| 3 | PrismaticAI GA g8.brain0 | 8 | 0 | 23 | 2.875 | 2.12 | 10.7 M | 0 | 0 |
+| 4 | PrismaticAI GA g8.brain1 | 8 | 0 | 23 | 2.875 | 2.12 | 9.9 M | 0 | 0 |
+| 5 | PrismaticAI GA g8.0 | 7 | 0 | 20 | 2.857 | 2.14 | 11.8 M | 0 | 3 |
+| 6 | PrismaticAI | 6 | 0 | 17 | 2.833 | 2.17 | 9.4 M | 0 | 1 |
 | 7 | PrismaticAI solo-max | 8 | 0 | 20 | 2.5 | 2.5 | 5.9 M | 0 | 8 |
-| 8 | AdmiralAI | 46 | 0 | 97 | 2.109 | 2.89 | 5.7 M | 0 | 6 |
-| 9 | LuDiAI AfterFix | 46 | 0 | 41 | 0.891 | 4.11 | 1.5 M | 0 | 5 |
-| 10 | CivilAI | 46 | 0 | 9 | 0.196 | 4.8 | 638.8 k | 0 | 7 |
+| 8 | AdmiralAI | 45 | 0 | 92 | 2.044 | 2.96 | 6.1 M | 0 | 2 |
+| 9 | LuDiAI AfterFix | 45 | 0 | 37 | 0.822 | 4.18 | 1.4 M | 0 | 3 |
+| 10 | CivilAI | 45 | 0 | 14 | 0.311 | 4.69 | 670.2 k | 33 | 6 |
 <!-- battle:end -->
 
 ## How it fits together
