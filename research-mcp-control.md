@@ -433,11 +433,21 @@ planner binary than the sibling `mcp-plan` (research-only: a planner under test,
 on purpose to prove the failure is reported).
 
 `plan.directive` says whether the contract accepted the directive (`accepted`) and gives each step
-the panel took with its own `state`: `applied`, `pending` (an approval-gated `set_setting` waits for
-the operator, who can still refuse it), `refused` (the game answered an error) or `error` (the call
-failed, so whether the game changed is not known). `outcome` sums them up (`applied`, `pending`,
-`partial`, `failed`, or `refused` for a directive outside the contract). Every step is tried and the
-event is published also when one fails; a failed call answers 502 with the lines so far.
+the panel took with its own `state`, read from the game's answer (research/agent-loop.md step 2):
+`applied` only when the game verified it (`VERIFIED_SUCCESS`), `pending` (an approval-gated
+`set_setting` waits for the operator, who can still refuse it), `executed` (it ran, its verdict not
+yet taken), `unverified` (`EXECUTED_UNVERIFIED`), `refused` (the game answered an error, rejected it
+or `VERIFIED_FAILURE`), `sent` (done without any verdict to read, as starting an AI through the
+console) or `error` (the call failed, so whether the game changed is not known). `outcome` sums them
+up (`applied`, `pending`, `unverified`, `sent`, `partial`, `failed`; `refused` for a directive outside
+the contract, `stale` for one not bound to a current observation). Every step is tried and the event
+is published also when one fails; a failed call answers 502 with the lines so far.
+
+A directive that waits stays open in the panel: each `decision.recorded` or `decision.updated` with a
+step's `approval_id` gives that step its decision and, once final, its verdict's state, and when no
+step waits any more the panel publishes `plan.directive_outcome` (`inputs.live.directive_seq` names
+the `plan.directive`). A denied approval leaves no decision record, so a directive with no verdict
+after an hour is closed as `expired`, never as applied.
 
 `GET /api/bus` answers its `kinds` also while the bus tap is down: 200, `endpoint` null and `error`
 saying why.
@@ -1305,7 +1315,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/356d6e49c01ef3d09a6bfa5bd79310952deddbc4/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/bfcded6bea5a6bc5a3f19d5fefe942dee762d9c3/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
