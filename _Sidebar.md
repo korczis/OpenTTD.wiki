@@ -49,9 +49,10 @@
 
 </details>
 
-<details><summary><b>research</b> (155)</summary>
+<details><summary><b>research</b> (156)</summary>
 
 - [Research / validation layer](research-README)
+- [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
 - [LAN AI battle](research-ai-battle-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
 - [Battle brain and live tuner](research-battle-brain)
