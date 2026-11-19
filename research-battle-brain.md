@@ -119,4 +119,4 @@ genetic algorithm), [Rhai scripting](research-mechanisms-rhai-scripting), [Live 
 
 ---
 
-**Linked from 3 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting)
+**Linked from 4 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)

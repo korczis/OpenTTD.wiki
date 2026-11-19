@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (176)</summary>
+<details><summary><b>research</b> (177)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -225,6 +225,7 @@
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143645-seed20208)](research-results-duel-20261118T143645-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143728-seed20208)](research-results-duel-20261118T143728-seed20208)
 - [Battle post-mortem: edition 155d18ea50071e72](research-results-postmortem-155d18ea50071e72)
+- [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 

@@ -3,7 +3,7 @@
 **RESEARCH-ONLY.** The live arena is the visible counterpart of the [LAN AI battle](research-ai-battle-README).
 It has the same contestants as the battle: PrismaticAI from this repository, its `solo-max`
 variant, and four AIs from BaNaNaS. They play one game that you watch in an OpenTTD window and in
-the control panel. A Rhai service, [`arena.rhai`](https://github.com/korczis/OpenTTD/blob/997ae9c6faa73f829a674cf51a8ab63ec9c943c9/tools/research/mcp-panel/rhai/arena.rhai),
+the control panel. A Rhai service, [`arena.rhai`](https://github.com/korczis/OpenTTD/blob/6768c6ef3a854efd6e088c114342b3651271d064/tools/research/mcp-panel/rhai/arena.rhai),
 holds the lineup as desired state. Editing the file changes the running game within seconds,
 without a restart. Nothing under `src/` changes.
 
@@ -123,8 +123,8 @@ run the code from before that commit, and only company 6 runs it.
 
 | Path | What it holds |
 |---|---|
-| [`tools/research/mcp-panel/rhai/arena.rhai`](https://github.com/korczis/OpenTTD/blob/997ae9c6faa73f829a674cf51a8ab63ec9c943c9/tools/research/mcp-panel/rhai/arena.rhai) | the lineup and the reconciling service |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/997ae9c6faa73f829a674cf51a8ab63ec9c943c9/tools/research/mcp-panel/rhai/ttd.rhai) | `start_ai`, `companies`, `state`, `news`, used by the arena |
+| [`tools/research/mcp-panel/rhai/arena.rhai`](https://github.com/korczis/OpenTTD/blob/6768c6ef3a854efd6e088c114342b3651271d064/tools/research/mcp-panel/rhai/arena.rhai) | the lineup and the reconciling service |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/6768c6ef3a854efd6e088c114342b3651271d064/tools/research/mcp-panel/rhai/ttd.rhai) | `start_ai`, `companies`, `state`, `news`, used by the arena |
 | [`research/mechanisms/rhai-scripting.md`](research-mechanisms-rhai-scripting) | the engine, derived functions, services and hot reload |
 | [`research/ai-battle/README.md`](research-ai-battle-README) | the headless battle with the same contestants |
 
