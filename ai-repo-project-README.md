@@ -29,14 +29,14 @@ issues, the same derivation `majordomus plan` makes.
 <!-- surfaces:begin ai-plan -->
 | Milestone | Issues done | Open issues |
 |---|---|---|
-| [The fork states what it is, and one set of ground rules binds every agent](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/the-fork-is-a-governed-research-target.yaml) | 2/2 | — |
-| [A change is validated at the tier its size needs, and the report cannot round up](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/a-change-is-validated-in-cost-tiers.yaml) | 4/4 | — |
-| [Internal state is observable through gated instrumentation, and every experiment records how it ran](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/internals-are-observable-with-recorded-provenance.yaml) | 8/8 | — |
-| [Prismatic steers a company in a live game through the standalone bridge](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/prismatic-steers-a-company-through-the-bridge.yaml) | 5/5 | — |
-| [An agent reads and, with approval, changes the game over an embedded MCP server](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/an-agent-reaches-the-game-over-mcp.yaml) | 52/52 | — |
-| [The fork is published, supervised by Majordomus, and current with upstream](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/the-fork-is-published-supervised-and-current.yaml) | 7/7 | — |
-| [NoirGFX: the game in the owner's SIG NIHL noir, from OpenGFX and Kenney models](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/the-game-wears-the-owners-noir-style.yaml) | 1/1 | — |
-| [Planning decisions read recorded history from the store and publish what they chose as data](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/.ai/repo/project/milestones/planning-is-generated-from-recorded-history.yaml) | 5/7 | I0085, I0086 |
+| [The fork states what it is, and one set of ground rules binds every agent](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/the-fork-is-a-governed-research-target.yaml) | 2/2 | — |
+| [A change is validated at the tier its size needs, and the report cannot round up](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/a-change-is-validated-in-cost-tiers.yaml) | 4/4 | — |
+| [Internal state is observable through gated instrumentation, and every experiment records how it ran](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/internals-are-observable-with-recorded-provenance.yaml) | 8/8 | — |
+| [Prismatic steers a company in a live game through the standalone bridge](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/prismatic-steers-a-company-through-the-bridge.yaml) | 5/5 | — |
+| [An agent reads and, with approval, changes the game over an embedded MCP server](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/an-agent-reaches-the-game-over-mcp.yaml) | 52/52 | — |
+| [The fork is published, supervised by Majordomus, and current with upstream](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/the-fork-is-published-supervised-and-current.yaml) | 7/7 | — |
+| [NoirGFX: the game in the owner's SIG NIHL noir, from OpenGFX and Kenney models](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/the-game-wears-the-owners-noir-style.yaml) | 1/1 | — |
+| [Planning decisions read recorded history from the store and publish what they chose as data](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/.ai/repo/project/milestones/planning-is-generated-from-recorded-history.yaml) | 6/7 | I0085 |
 <!-- surfaces:end ai-plan -->
 
 ---

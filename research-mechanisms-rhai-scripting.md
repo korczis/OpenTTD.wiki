@@ -55,13 +55,13 @@ The scripts in the library today:
 
 | Script | What it does |
 |---|---|
-| [`ttd.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/ttd.rhai) | high-level commands: state, new game, start an AI, gated pause, report, watch |
-| [`demo.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/demo.rhai), [`full_game.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/full_game.rhai) | a game driven from a new world to a final report |
-| [`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/rail_lib.rhai), [`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/rail_steward.rhai), [`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/rail_monitor.rhai) | rail lines as data, the steward, the monitor ([Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)) |
-| [`director_lib.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/director_lib.rhai), [`director.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/director.rhai) | moves the owner's camera to where the bot works |
-| [`narrator.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/narrator.rhai) | reports the bot's actions as in-game chat |
-| [`steward.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/steward.rhai) | the bot asks the owner yes/no questions in the game |
-| [`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/ask_relay.rhai), [`build_plan.rhai`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai/build_plan.rhai) | answers "Ask the planner..." requests; carries out a planned sentence |
+| [`ttd.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/ttd.rhai) | high-level commands: state, new game, start an AI, gated pause, report, watch |
+| [`demo.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/demo.rhai), [`full_game.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/full_game.rhai) | a game driven from a new world to a final report |
+| [`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/rail_lib.rhai), [`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/rail_steward.rhai), [`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/rail_monitor.rhai) | rail lines as data, the steward, the monitor ([Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)) |
+| [`director_lib.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/director_lib.rhai), [`director.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/director.rhai) | moves the owner's camera to where the bot works |
+| [`narrator.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/narrator.rhai) | reports the bot's actions as in-game chat |
+| [`steward.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/steward.rhai) | the bot asks the owner yes/no questions in the game |
+| [`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/ask_relay.rhai), [`build_plan.rhai`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai/build_plan.rhai) | answers "Ask the planner..." requests; carries out a planned sentence |
 
 Usage and the built-in list in full: [`../mcp-control.md`](research-mcp-control) ("Rhai"), and the
 Scripts page in [`../rail-steward.md`](research-rail-steward) ("The Scripts page").
@@ -70,11 +70,11 @@ Scripts page in [`../rail-steward.md`](research-rail-steward) ("The Scripts page
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/main.rs`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-rhai/src/main.rs) | the `mcp-rhai` binary and the engine `host`: built-ins, `derive`, `derive_hub` |
-| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-rhai/src/panel_scripts.rs) | the library, parse check, save, services, hot reload |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-rhai/src/panel.rs) | `/api/rhai`, `spawn_script`, the script routes in `routes()` |
-| [`tools/research/mcp-panel/rhai/`](https://github.com/korczis/OpenTTD/tree/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/rhai) | the script library |
-| [`tools/research/mcp-panel/static/scripts.html`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/static/scripts.html), [`scripts.js`](https://github.com/korczis/OpenTTD/blob/e93942533baa36475e607ac50aa950342e2c5227/tools/research/mcp-panel/static/scripts.js) | the Scripts page: editor, highlighting, outline, services |
+| [`tools/research/mcp-rhai/src/main.rs`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-rhai/src/main.rs) | the `mcp-rhai` binary and the engine `host`: built-ins, `derive`, `derive_hub` |
+| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-rhai/src/panel_scripts.rs) | the library, parse check, save, services, hot reload |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-rhai/src/panel.rs) | `/api/rhai`, `spawn_script`, the script routes in `routes()` |
+| [`tools/research/mcp-panel/rhai/`](https://github.com/korczis/OpenTTD/tree/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/rhai) | the script library |
+| [`tools/research/mcp-panel/static/scripts.html`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/static/scripts.html), [`scripts.js`](https://github.com/korczis/OpenTTD/blob/d1e82823310c6cd937923fe86b04157579f3fd38/tools/research/mcp-panel/static/scripts.js) | the Scripts page: editor, highlighting, outline, services |
 
 ## How it is tested
 
