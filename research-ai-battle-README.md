@@ -2,7 +2,7 @@
 
 **RESEARCH-ONLY.** A tournament between company AIs that never stops. Every machine on the local
 network that answers SSH and has an OpenTTD build becomes an arena. The contestants are PrismaticAI
-from this repository and four AIs from BaNaNaS. The orchestrator replays an occasional match on a
+from this repository, in three configurations, and four AIs from BaNaNaS. The orchestrator replays an occasional match on a
 second arena to keep checking that a result does not depend on the machine. A live dashboard shows
 the run.
 Nothing under `src/` changes. The tournament uses existing interfaces only: the null video driver,
@@ -11,6 +11,10 @@ the per-game console script, the Game Script API and the BaNaNaS content client.
 Decision: ADR 0035. Feature: `lan-ai-battle`. Rule: `project.battle-records-are-reproducible`.
 Skill: `run-the-lan-ai-battle`. All are under `.ai/repo/`.
 
+The visible counterpart is [`research/live-arena.md`](research-live-arena): the same contestants in
+one live game that the MCP panel and Rhai scripts drive, in the browser. It makes no ranking
+claim.
+
 ## Leaderboard
 
 The table below is derived from the newest record under `research/results/battle-*.json`, by
@@ -18,7 +22,31 @@ The table below is derived from the newest record under `research/results/battle
 is stale.
 
 <!-- battle:begin -->
-No battle record yet: run `battle.py report`.
+<!-- derived from research/results/battle-20261119T072805-76e7404c.json by `battle.py report`; `battle.py check` fails when it is stale -->
+Latest record: [`battle-20261119T072805-76e7404c`](research-results-battle-20261119T072805-76e7404c) (1/1 replays identical).
+
+- Edition `76e7404cc8781ed5`: PrismaticAI and referee at `f3b937c7ede4e8217e291abc19a8523e05933eea`, base set `opengfx-8.0.tar`
+- 20-year free-for-all from 1960, map 256x256 temperate, breakdowns 1
+- 43 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261119-master-m55328bdb56), `mbp2` (20261119-master-gdf1e05e7d8)
+- Replays: 1 of 1 identical to their original on another arena
+
+| # | Contestant | Played | Wins | Points | Points/match | Avg rank | Avg final value | Squirrel errors | Matches with anomalies |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | AAAHogEx | 43 | 43 | 172 | 4.0 | 1.0 | 94.6 M | 0 | 1 |
+| 2 | PrismaticAI air10+catch | 7 | 0 | 20 | 2.857 | 2.14 | 11.2 M | 0 | 0 |
+| 3 | PrismaticAI GA g3.0 | 6 | 0 | 17 | 2.833 | 2.17 | 12.1 M | 0 | 0 |
+| 4 | PrismaticAI GA g3.brain1 | 6 | 0 | 17 | 2.833 | 2.17 | 8.6 M | 0 | 0 |
+| 5 | PrismaticAI | 5 | 0 | 14 | 2.8 | 2.2 | 9.7 M | 0 | 2 |
+| 6 | PrismaticAI GA g3.brain0 | 6 | 0 | 15 | 2.5 | 2.5 | 7.0 M | 0 | 0 |
+| 7 | PrismaticAI solo-max | 6 | 0 | 15 | 2.5 | 2.5 | 5.7 M | 0 | 6 |
+| 8 | AdmiralAI | 43 | 0 | 98 | 2.279 | 2.72 | 6.9 M | 0 | 2 |
+| 9 | PrismaticAI GA g3.3 | 7 | 0 | 12 | 1.714 | 3.29 | 3.0 M | 0 | 0 |
+| 10 | LuDiAI AfterFix | 43 | 0 | 37 | 0.86 | 4.14 | 1.5 M | 0 | 4 |
+| 11 | CivilAI | 43 | 0 | 13 | 0.302 | 4.7 | 647.8 k | 0 | 9 |
+
+| Seed | Original | Replay | Arenas | Identical |
+|---|---|---|---|---|
+| 1251879686 | m-0013 | m-0064 | mbp2 / mbp | yes |
 <!-- battle:end -->
 
 ## How it fits together
@@ -66,6 +94,10 @@ python3 $B run        # tournament + dashboard on http://127.0.0.1:8765/ (SIGTER
 python3 $B status     # leaderboard and replays of the current edition
 python3 $B report     # research/results/battle-<utc>-<edition>.{json,md} + README leaderboard
 python3 $B check      # every record valid, every derived file current (exit 10 / 11 otherwise)
+python3 $B fitness    # the working tree's PrismaticAI in one short local match (gate, on change)
+python3 $B ablate --variant "base=..." --variant "x=setting=v" --years 10 --seed S --write
+                      # one deterministic local match per settings variant, recorded in research/results
+python3 $B reap       # stop running matches of older editions on every arena (run does it on start)
 ```
 
 `run` never stops on its own. It re-probes online hosts every `schedule_every_s` and offline ones
@@ -80,10 +112,12 @@ build is enough, so a Linux box without GUI libraries can be an arena. Arenas ne
 
 ## Editions
 
-The **edition** is the content hash of the arena bundle: the base set, every AI tar, PrismaticAI
-and the referee. Matches, the leaderboard, replays and records all belong to exactly one edition,
-and nothing is compared across editions. A new PrismaticAI commit, AI version or referee is a
-new edition.
+The **edition** is a content hash of two things. The first is the arena bundle: the base set,
+every AI tar, PrismaticAI and the referee. The second is everything else that decides a match:
+the contestants with their settings, and the match parameters (`edition_of`). Matches, the
+leaderboard, replays and records all belong to exactly one edition, and nothing is compared
+across editions. A new PrismaticAI commit, AI version, referee, contestant, setting or match
+parameter is a new edition.
 
 `prepare` exports PrismaticAI (`tools/research/prismatic-ai/PrismaticAI`) and the referee with
 `git archive` at one commit. It strips the parent directories, so each tar has its script folder
@@ -121,16 +155,158 @@ i.e. a script crashing).
 
 ## PrismaticAI as a contestant
 
-PrismaticAI enters twice, under two labels, so each set of settings is its own contestant:
+PrismaticAI enters three times, under three labels, so each set of settings is its own contestant.
+They share `"group": "PrismaticAI"`, and a group plays **one member per match**, in turn
+(`lineup_for`). Two copies of the same bot on one map take each other's best airport towns and
+industries, and in the fitness match the second autopilot starved. Everyone else plays every match:
 
-- `PrismaticAI`: the settings' defaults, the way a bot started without the panel runs.
-- `PrismaticAI solo-max`: `aggressiveness=100,max_routes=30,intercity=1,own_lines=8,cash_reserve=5000`.
+- `PrismaticAI`: no settings, the way a bot started without the panel runs. Since 2026-11-19 its
+  `autopilot` (default 1) engages: in-bot steward, own lines, intercity roads, 30 routes, and its
+  own **air routes first** (up to 6, between big towns 60-260 tiles apart, up to 8 planes each;
+  `autopilot.nut`). The winner's lead opens in the first quarters, carried by aircraft.
+- `PrismaticAI solo-max`: `aggressiveness=100,max_routes=30,intercity=1,own_lines=8,cash_reserve=5000,autopilot=0`,
+  the control without any steward.
   It plans its own freight rail lines and intercity roads without the panel's planner.
+- `PrismaticAI self-steward`: solo-max plus `self_steward=1`, the in-bot steward (see below).
 
 Both go through the same control path the bridge uses: settings handed to `start_ai`
 (feature `prismatic-bridge`). Neither gets the planner's lines. The battle therefore measures the
 bot on its own, not the panel's plan, and its results are not duels in the sense of rule
 `project.a-tuning-claim-needs-held-start-pairs`. A default changes on duels, not on this.
+
+## Why PrismaticAI lost, and what changed
+
+The first editions showed two failures. The battle now catches both by itself.
+
+- **PrismaticAI with default settings stays small.** That is by design. Without the panel, the
+  bot plans no rail lines (`own_lines` is 0) and runs a few bus routes (`max_routes`). It is
+  built to be steered by the panel's planner and the Rhai steward.
+- **`PrismaticAI solo-max` drops.** It plans its own rail lines and grows faster than everyone but
+  AAAHogEx for two or three years. Then its fleet shrinks by a third to a half while its bank
+  balance climbs. The cause is in the bot's design. A rail line runs what the Rhai steward sets
+  (`line<N>_trains`, `line<N>_wagons`; `lines.nut`), and without the panel there is no steward, so
+  every line keeps the one train it was built with. Once `own_lines` lines are planned, the
+  earnings have nowhere to go. Meanwhile `fleet.nut` sells road vehicles that lose money and buys
+  no replacements.
+- **The fix is opt-in, so no default changes** (rule
+  `project.a-tuning-claim-needs-held-start-pairs`). With `self_steward=1`, the bot applies the Rhai
+  steward's policy (`rail_lib.rhai::target`) itself to every line without an external target:
+  lengthen, add a train, shrink, or close. It also funds own lines beyond `own_lines` from money in
+  the bank (`tools/research/prismatic-ai/PrismaticAI/steward.nut`). The contestant
+  `PrismaticAI self-steward` is solo-max plus `self_steward=1`, in the same matches on the same
+  seeds, so each record compares the two directly.
+
+**Why no test caught it, and what catches it now:**
+
+- `battle.py fitness` runs the working tree's PrismaticAI for six years on a fixed seed, against
+  solo-max and AAAHogEx. It fails on a Squirrel error from any PrismaticAI, on an unfinished
+  match, or on a collapsing fleet of a contestant named in `fitness.must_be_healthy`. The null
+  driver is deterministic, so the verdict is stable. `tools/gate.sh change` runs it whenever
+  `tools/research/prismatic-ai` or `tools/research/ai-battle` changes. Without an arena cache it
+  says NOT RUN.
+- **Self-monitoring while the battle runs.** The orchestrator attaches `anomalies` to every
+  contestant of every match, live:
+  - `fleet_drop:<peak>-><now>`: the fleet fell below `anomaly_rules.fleet_keep` of a peak of at
+    least `fleet_min_peak` vehicles,
+  - `squirrel_errors:<n>`,
+  - `no_vehicles`.
+
+  A new anomaly goes to the event log as an `ALERT` and onto the dashboard's alert panel. Records
+  keep each standing's anomalies, and the leaderboard counts each contestant's anomalous matches.
+  The same check flagged CivilAI crashing (thousands of Squirrel errors in one match).
+
+## Self-tuning (genetic algorithm)
+
+`tuning` in `battle.json` (ADR 0036) evolves PrismaticAI's settings inside the running battle:
+
+- **Population and anchors.** `population` variants named `PrismaticAI GA g<gen>.<i>` (settings
+  = `fixed` + genes from `space`, each gene `[min, max, step]`) play in the PrismaticAI group,
+  beside the anchors `PrismaticAI` and `PrismaticAI solo-max`. The group's members take turns on
+  the same seed, so each variant meets the same maps.
+- **Fitness** = points per match (1 for a win, 0 for last) + 0.1 x log10(value / winner's value).
+- **Generations.** Once every variant has `matches_per_variant` matches, the orchestrator:
+  1. writes the round's record,
+  2. keeps the best variant,
+  3. breeds the rest (tournament selection, uniform crossover, step mutation; the RNG is seeded
+     by the generation number),
+  4. stops the generation's unfinished matches through their pid files,
+  5. restarts itself into the next edition.
+- **State and display.** `~/ttd-battle/tuning/state.json` holds the current variants and every
+  past generation's genes, parents and fitness. `/api/tuning` serves it, and the dashboard's
+  *Self-tuning* panel shows it.
+- **Model-guided offspring.** Each new generation also takes the top `brain_offspring` proposals
+  of `tools/research/battle-brain` (`~/ttd-battle/results/brain.json`, schema `battle-brain/v1`):
+  an Axon/EXLA ensemble trained on every PrismaticAI result, scoring the gene space by UCB.
+  Proposals join as `g<gen>.brain<k>`, clamped into the space. A missing, stale (older than
+  `brain_max_age_s`) or invalid file adds nothing.
+- **Candidates under test.** `PrismaticAI air10+catch` (`air_add_waiting=10,catchment_stops=8`,
+  mechanisms learned from AAAHogEx) played in the group as an anchor. Paired on 36 common seeds
+  over 20 years, it beat the default by +14.8% mean value and won 27 of 36. Its settings became
+  the default, and the anchor was retired.
+- **Last places cost.** The score subtracts `last_penalty` x the share of matches a variant
+  ended last, so explorers that end last are culled fast.
+- **Defaults.** A tuned variant is a candidate. It becomes a default only through held-start duel
+  pairs (rule `project.a-tuning-claim-needs-held-start-pairs`).
+
+## Never last
+
+By the owner's order, `PrismaticAI` and `PrismaticAI self-steward` are never last
+(`never_last` in `battle.json`, rule `project.prismatic-ai-is-never-last`). `battle.py check`
+fails when one of them is last on the newest record's leaderboard. `battle.py fitness` fails
+when one is last by final value on its seed. It runs one match per PrismaticAI
+configuration, in parallel, each against AAAHogEx, LuDiAI AfterFix and AdmiralAI.
+
+## Where we lose: post-mortems, store, throughput
+
+- **Telemetry.** The referee (v3) adds these fields to each company's quarterly line:
+  - vehicle counts by transport mode (`rail`, `road`, `air`, `water`),
+  - each mode's profit last year (`prail` ... `pwater`),
+  - cargo delivered and expenses.
+- **Post-mortem after every match.** Every contestant that did not win gets:
+  - `gap`: the winner's value divided by its own,
+  - `behind_since`: the first quarter in which the winner was worth twice as much,
+  - `findings`: fleet size, income per vehicle, cargo delivered, the profit deficit per transport
+    mode, and anomalies.
+
+  A post-mortem of a PrismaticAI contestant is also a `POSTMORTEM` line in the event log and on
+  the dashboard. A cross-match layer (causes, last-place counts, settings proposals) is
+  `tools/research/mcp-rhai`'s `battle-postmortem` (documented in `research/battle-postmortem.md`).
+- **Store.** Everything is written to `~/ttd-battle/results/battle.sqlite`:
+  - tables `matches` (with the lineup as `{key, ai, settings}`), `samples`, `standings`,
+    `postmortems`, `host_perf` and `events`,
+  - column names are only ever added, never renamed,
+  - DuckDB reads it with `ATTACH '<file>' (TYPE sqlite)`,
+  - `GET /api/query?sql=` runs one read-only `SELECT`/`WITH` on it.
+- **Throughput.** `host_perf` and `/api/perf` give game years per wall-clock minute per arena.
+  Every match is one single-threaded OpenTTD process, so the parallelism that pays is slots per
+  core. Each arena runs about one match per core and keeps a few cores free on the machine the
+  owner works at. A match takes about 90 MB, so memory is not the limit.
+
+## API and dashboard
+
+`battle.py run` serves a read-only HTTP API on loopback. The dashboard uses it, and so can any
+other client (`curl`, the panel, a notebook):
+
+| Path | What |
+|---|---|
+| `/` | the dashboard |
+| `/docs` | Swagger UI over `/api/openapi.json` |
+| `/api/stream` | server-sent events (`event: state`), the whole state every `stream_every_s` |
+| `/api/state` | the same state, once |
+| `/api/leaderboard`, `/api/hosts`, `/api/matches`, `/api/matches/{id}` | parts of it; a match with its full quarterly series |
+| `/api/postmortems`, `/api/perf` | where each contestant lost, per finished match; throughput per arena |
+| `/api/query?sql=` | one read-only SQL statement over the store |
+
+The dashboard has these features:
+
+- It follows `/api/stream` and falls back to polling. The connection indicator turns red after
+  ten seconds without an update.
+- Each live match draws every contestant's quarterly series. The metric is value, vehicles,
+  income or rating, on a log or linear scale; the choice is kept per browser. Hovering or
+  touching a chart shows every contestant's figures at that quarter.
+- Contestants with an anomaly are drawn dashed and carry a badge.
+- There are panels for the leaderboard (with points bars), alerts, recent results, replays and
+  the event log.
 
 ## What the battle can and cannot claim
 
@@ -161,4 +337,4 @@ repository.
 
 ---
 
-**Linked from 2 document(s):** [AGENTS.md](AGENTS) · [Research / validation layer](research-README)
+**Linked from 7 document(s):** [AGENTS.md](AGENTS) · [Battle brain and live tuner](research-battle-brain) · [Battle post-mortem](research-battle-postmortem) · [Live arena](research-live-arena) · [OpenTTD · LLM & agent lab](Home) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [Research / validation layer](research-README)

@@ -40,7 +40,7 @@ it can also be started by hand (`gh workflow run surfaces.yml -R korczis/OpenTTD
 
 ---
 
-**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (8 fields)</summary>

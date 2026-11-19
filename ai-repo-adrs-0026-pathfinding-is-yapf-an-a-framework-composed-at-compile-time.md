@@ -34,7 +34,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF](ai-repo-workflows-substrate-vehicles-and-pathfinding-README)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home) · [Vehicles and pathfinding: the vehicle pool, per-type controllers, orders, depots, autoreplace, engines and YAPF](ai-repo-workflows-substrate-vehicles-and-pathfinding-README)
 
 
 <details><summary>Record metadata (9 fields)</summary>

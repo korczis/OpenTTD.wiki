@@ -49,11 +49,13 @@
 
 </details>
 
-<details><summary><b>research</b> (134)</summary>
+<details><summary><b>research</b> (153)</summary>
 
 - [Research / validation layer](research-README)
 - [LAN AI battle](research-ai-battle-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
+- [Battle brain and live tuner](research-battle-brain)
+- [Battle post-mortem](research-battle-postmortem)
 - [Concepts: what the fork demonstrates](research-concepts-README)
 - [Agents and supervision](research-concepts-agents-and-supervision)
 - [Calibration against reality](research-concepts-calibration-against-reality)
@@ -66,6 +68,7 @@
 - [Human in the loop](research-concepts-human-in-the-loop)
 - [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
 - [Experiment report:](research-experiment-template)
+- [Live arena](research-live-arena)
 - [The public C++ API through MCP and OpenAPI](research-mcp-api)
 - [The MCP catalogue in the in-game console](research-mcp-console)
 - [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control)
@@ -90,6 +93,7 @@
 - [A loopback R&D game across a revision mismatch](research-net-compat)
 - [NoirGFX: the SIG NIHL noir base graphics set](research-noirgfx-README)
 - [NoirGFX: the owner's answers](research-noirgfx-owner-answers)
+- [Play in the browser](research-play-in-browser)
 - [Prismatic ↔ OpenTTD bridge — architecture design](research-prismatic-bridge-ARCHITECTURE)
 - [00 — Baseline (Phase 0)](research-prismatic-mcp-00-baseline)
 - [01 — OpenTTD System Map (Phase 1)](research-prismatic-mcp-01-openttd-system-map)
@@ -119,6 +123,20 @@
 - [A/B: the planner's air pair vs no planner (seed 12189, 12 months)](research-results-ab-20261116T032858-seed12189)
 - [A/B: the planner's air pair vs no planner (seed 24455, 12 months)](research-results-ab-20261116T034443-seed24455)
 - [A/B: the planner's air pair vs no planner (seed 17387, 24 months)](research-results-ab-20261116T041432-seed17387)
+- [ablation-20261119T062938-seed930967890](research-results-ablation-20261119T062938-seed930967890)
+- [ablation-20261119T064217-seed930967890](research-results-ablation-20261119T064217-seed930967890)
+- [ablation-20261119T064222-seed1814625749](research-results-ablation-20261119T064222-seed1814625749)
+- [ablation-20261119T064226-seed1251879686](research-results-ablation-20261119T064226-seed1251879686)
+- [ablation-20261119T065438-seed930967890](research-results-ablation-20261119T065438-seed930967890)
+- [ablation-20261119T065448-seed1814625749](research-results-ablation-20261119T065448-seed1814625749)
+- [ablation-20261119T065451-seed1251879686](research-results-ablation-20261119T065451-seed1251879686)
+- [battle-20261119T053541-155d18ea](research-results-battle-20261119T053541-155d18ea)
+- [battle-20261119T054742-91a72662](research-results-battle-20261119T054742-91a72662)
+- [battle-20261119T060827-361b802f](research-results-battle-20261119T060827-361b802f)
+- [battle-20261119T064443-39bd2399](research-results-battle-20261119T064443-39bd2399)
+- [battle-20261119T070715-fd41eaa1](research-results-battle-20261119T070715-fd41eaa1)
+- [battle-20261119T071745-1be583a5](research-results-battle-20261119T071745-1be583a5)
+- [battle-20261119T072805-76e7404c](research-results-battle-20261119T072805-76e7404c)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
@@ -183,6 +201,7 @@
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T123138-seed4242)](research-results-duel-20261118T123138-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143645-seed20208)](research-results-duel-20261118T143645-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143728-seed20208)](research-results-duel-20261118T143728-seed20208)
+- [Battle post-mortem: edition 155d18ea50071e72](research-results-postmortem-155d18ea50071e72)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
@@ -197,7 +216,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (287)</summary>
+<details><summary><b>.ai</b> (292)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -235,11 +254,13 @@
 - [Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus](ai-repo-adrs-0033-every-panel-event-goes-out-on-zeromq-and-into-a-duckdb-store)
 - [Planning decisions read recorded history from the store and publish each choice as a structured event](ai-repo-adrs-0034-planning-decisions-read-recorded-history-and-emit-structured)
 - [Company AIs are ranked in headless null-driver matches on every reachable LAN machine, and the ranking is a derived record](ai-repo-adrs-0035-company-ais-are-ranked-in-headless-null-driver-matches-on-ever)
+- [PrismaticAI's settings are tuned by a deterministic genetic algorithm over the LAN battle, and a tuned setting reaches a default only through held-start duels](ai-repo-adrs-0036-prismatic-ai-settings-are-tuned-by-a-deterministic-genetic-algorith)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)
 - [Deployments](ai-repo-deployments-README)
 - [Product features](ai-repo-features-README)
+- [Cross-match post-mortem of the LAN AI battle](ai-repo-features-battle-postmortem)
 - [Embedded loopback MCP server with approved, digest-bound mutation](ai-repo-features-embedded-mcp-server)
 - [Every panel event on a ZeroMQ socket and in a DuckDB store per instance](ai-repo-features-event-bus-and-store)
 - [LAN AI battle between company AIs on every reachable machine](ai-repo-features-lan-ai-battle)
@@ -321,6 +342,7 @@
 - [Every MCP tool is exposed, but about 2% are ever called, and a call counts as covered before its arguments are checked](ai-repo-knowledge-curated-mcp-exercise-coverage-is-two-percent)
 - [A NewgameOnly setting is refused by the console in a running game: put it in openttd.cfg before the world is made, and read it back](ai-repo-knowledge-curated-newgame-only-settings-are-refused-by-the-console-in-a-running-game)
 - [own_lines derived from stored duel outcomes did not beat the constant 8 on three held-start ten-year pairs](ai-repo-knowledge-curated-own-lines-derived-from-stored-duels-did-not-beat-the-constant)
+- [PrismaticAI run without the panel keeps one train per rail line and hoards its earnings, so its fleet shrinks](ai-repo-knowledge-curated-prismatic-ai-without-a-steward-keeps-one-train-per-line)
 - [A rail line holds no 90-degree turn, anywhere: pf.forbid_90_deg is on by default and a train meeting one is lost](ai-repo-knowledge-curated-rail-lines-a-train-can-turn-on)
 - [Forcing Homebrew LLVM on a current Xcode breaks the build; probe the system compiler first](ai-repo-knowledge-curated-research-cli-keeps-the-system-compiler)
 - [A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis](ai-repo-knowledge-curated-road-stops-and-depots-need-their-entrance-road)
@@ -355,6 +377,8 @@
 - [Every chart of the panel goes through one layer, is registered, maximizable and linked](ai-repo-rules-project-panel-charts-go-through-one-layer-v1)
 - [Every tool, resource, duel and proof of the panel is a page of its own, reached by a click](ai-repo-rules-project-panel-items-are-routable-pages-v1)
 - [The imported personal agent tooling stays local and uncommitted](ai-repo-rules-project-personal-tooling-stays-uncommitted-v1)
+- [PrismaticAI with default settings is never last, in the battle's newest record or on the fitness seed](ai-repo-rules-project-prismatic-ai-is-never-last-v1)
+- [A change to PrismaticAI or the battle tooling passes the headless fitness check before it is committed](ai-repo-rules-project-prismatic-ai-passes-the-headless-fitness-check-v1)
 - [OpenTTD's public C++ API is exposed through MCP and OpenAPI, derived and measured](ai-repo-rules-project-public-api-is-exposed-v1)
 - [Every published surface is derived, and a stale region or a dangling link blocks the change](ai-repo-rules-project-published-surfaces-are-derived-v1)
 - [Research-only code is compile-gated, default-off, labelled at the point of change and removable](ai-repo-rules-project-research-code-is-gated-and-labelled-v1)

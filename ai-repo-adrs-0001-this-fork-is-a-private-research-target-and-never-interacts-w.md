@@ -41,7 +41,7 @@ The fork is a private research target and is never staged for upstream contribut
 
 ---
 
-**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

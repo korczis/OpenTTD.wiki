@@ -37,7 +37,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Economy and companies: money, prices, inflation, loans, bankruptcy, mergers and cargodist](ai-repo-workflows-substrate-economy-and-companies-README)
+**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Core loop: process lifecycle, the real-time pump, the game tick, timers and pause](ai-repo-workflows-substrate-core-loop-README) · [Economy and companies: money, prices, inflation, loans, bankruptcy, mergers and cargodist](ai-repo-workflows-substrate-economy-and-companies-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

@@ -1,0 +1,140 @@
+
+# Fact
+
+A rail line of PrismaticAI runs what the Rhai steward sets: `line<N>_trains` and `line<N>_wagons`,
+default -1, which means no target (`lines.nut:ReconcileLines`). The steward lives in the MCP panel
+(`rail_steward.rhai` with `rail_lib.rhai`). Started without the panel, by `start_ai` in the LAN AI
+battle, the bot keeps the one train each line was built with. Once it has planned `own_lines`
+lines, nothing else spends its money. `fleet.nut` sells road vehicles that lose money or sit idle
+and does not replace them.
+
+Observed on 2026-11-19 in the battle's edition b2ff6a45, in every match the orchestrator's
+self-monitoring watched: solo-max (`own_lines=8`) reaches 20-29 vehicles by its second or third
+year, then falls to 11-17 (`fleet_drop` alerts) while its bank balance rises into the millions.
+With default settings (`own_lines=0`, `max_routes=4`) PrismaticAI stays at 2-4 vehicles.
+
+On the same seed and binary, with the working tree of 2026-11-19, the opt-in in-bot steward
+(`self_steward=1`, `steward.nut`) roughly doubled to quintupled solo-max's value at year 10. On two
+seeds it ran 30 vehicles where solo-max ran 9-12, with 10 and 8 trains added and one line closed.
+That is two seeds, unpaired with a held start, and in a headless battle rather than a duel, so it
+is no reason to change a default (rule `project.a-tuning-claim-needs-held-start-pairs`). The
+battle's records compare the two contestants on every seed of an edition.
+
+Since 2026-11-19 the unplanned bot defaults to `autopilot=1`, which turns on this steward, own
+lines and intercity roads when no plan was handed over, by the owner's order that PrismaticAI is
+never last (rule `project.prismatic-ai-is-never-last`). `autopilot=0` gives the old unplanned
+bot. The battle's control contestant `PrismaticAI solo-max` runs that way.
+
+The winner's lead opens in the first two quarters, and it is carried by aircraft. In edition
+91a72662 (rev df1e05e7d8) AAAHogEx ran 10 planes and about 340k of air profit a year by January
+1961, while no PrismaticAI configuration owned an aircraft in any match and its first vehicle often
+came after the first quarter. Its rail earned more per train (29k against 4k in 1962), but it
+never scaled. A single-track line holds two trains (`rail_platforms` is at most 2), so rail grows
+only by more lines. Since this was found, the autopilot builds its own air routes first
+(`autopilot.nut`). Three PrismaticAI configurations on one map took each other's airport towns, so
+the battle plays one of them per match (`lineup_for`).
+
+In the first air edition (361b802f) three further failures showed up, all fixed in the bot:
+- Airports were refused by `ERR_STATION_TOO_MANY_STATIONS_IN_TOWN` (365 sites in one game) and
+  `ERR_LOCAL_AUTHORITY_REFUSES`. The bot now joins an adjacent station of its own and stops
+  surveying a town whose authority refuses (`AIR_BAD_TOWNS`).
+- `fleet.nut`'s "almost nothing waits" rule sold planes on routes earning about 67k a plane a
+  year, because aircraft pick up every passenger. A route whose judged vehicles earned money last
+  year is no longer thinned (`RouteEarns`).
+- Idle money still did not buy vehicles. With the steward on, `InvestSurplus` adds a vehicle to
+  the route earning most per vehicle while that is above a third of its price. On one seed the
+  12-year value rose by about a fifth, with 14-16 planes instead of 2-4.
+
+Next, with airports placeable, the limit was where they may go. `ERR_STATION_TOO_MANY_STATIONS_IN_TOWN`
+is the authority refusing another airport. The winner flies from month one and takes the biggest
+towns' slots first, and the bot then surveyed 25 sites in each refusing town. It now stops at the
+first refusal, skips towns that already hold another company's airport, and picks from the 25
+biggest towns (up to 10 routes). On seed 930967890 in 1965 that gave 19 planes against AAAHogEx's 20
+and 2.15M against 2.64M. The remaining gap is rail (14 trains against 28) and income per quarter.
+
+What AAAHogEx does that PrismaticAI does not, from its source, ranked by growth effect:
+1. Debt-financed reinvestment with cash near zero.
+2. One ROI-ranked candidate pool across all modes and distances.
+3. Early air with a full load at both ends.
+4. Double-track rail with uncapped train cloning.
+5. Road-stop rings joined to each passenger station.
+6. Line extension.
+7. Pruning.
+8. Statues.
+
+Four of these became bot settings (catchment rings, statues, full load, borrowing) and stay off by
+default. The recorded single-seed ablation (`research/results/ablation-20261119T062938-seed930967890.md`)
+gave catchment rings +4%, full load -2%, borrowing 0 and statues -45%. Transplanted alone into a bot
+built otherwise, they do not carry AAAHogEx's edge. The battle's genetic algorithm explores them on
+many seeds. Double-track rail (item 4) and the unified pool (item 2) are not ported yet.
+
+Two further mechanisms were measured with recorded 3-seed, 10-year ablations
+(`research/results/ablation-20261119T06*`):
+- `air_add_waiting=10` with `catchment_stops=8` (a plane more while both airports have passengers
+  waiting, and road-stop rings): +59.5%, +46.9% and -1.9%. On the 6-year fitness lineup it lost.
+  The default stays off, and the battle plays it as the group anchor `PrismaticAI air10+catch`.
+- `rail_twin_max` (a second line between the same industries when a line is saturated):
+  +13.3%, -6.7% and +4.7% alone. Combined with air10+catch it was worse on all three seeds
+  (+19.9%, +29.7%, -18.0%), so it is off by default and a GA gene.
+
+In the battle (20 years, editions from fd41eaa1 on), the anchor `PrismaticAI air10+catch` played
+the default on 36 common seeds. It had a +14.8% higher mean value and was better on 27 of 36. So
+since 2026-11-19 the bot's defaults are `air_add_waiting=10` and `catchment_stops=8`. This is
+a default change on battle evidence (paired, deterministic, 36 seeds), not on the held-start duel
+pairs that rule `project.a-tuning-claim-needs-held-start-pairs` asks for; those have not been run.
+
+# How to apply it
+
+- Do not read PrismaticAI's battle results as what the bot does when the panel steers it. The
+  default and solo-max contestants measure the bot without its steward. `PrismaticAI self-steward`
+  measures the steward's policy run inside the bot.
+- A change to `lines.nut`, `fleet.nut`, `steward.nut` or the own-lines loop in `main.nut` must
+  pass `tools/research/ai-battle/battle.py fitness`. `tools/gate.sh change` runs it on such a
+  change, and it fails on a collapsing fleet of the contestant it holds healthy.
+- During a run, read the dashboard's alerts or a record's `anomalies`. A `fleet_drop` on a
+  contestant is the signature of this fact.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+
+
+<details><summary>Record metadata (13 fields)</summary>
+
+```yaml
+schema: knowledge/v1
+id: prismatic-ai-without-a-steward-keeps-one-train-per-line
+kind: knowledge
+class: fact
+title: PrismaticAI run without the panel keeps one train per rail line and hoards
+  its earnings, so its fleet shrinks
+description: 'Before reading any result of PrismaticAI started without the MCP panel
+  (the LAN AI battle, a plain start_ai): its rail lines never grow and fleet.nut sells
+  loss-making road vehicles without replacing them.'
+status: verified
+epistemics: observed
+date: 2026-11-19
+tags:
+- prismatic-ai
+- steward
+- ai-battle
+- fleet
+- diagnosis
+route: project
+provenance:
+  origin: authored
+  derived_from:
+  - file:tools/research/prismatic-ai/PrismaticAI/lines.nut
+  - file:tools/research/prismatic-ai/PrismaticAI/fleet.nut
+  - file:tools/research/prismatic-ai/PrismaticAI/main.nut
+  - file:tools/research/prismatic-ai/PrismaticAI/steward.nut
+  - file:tools/research/mcp-panel/rhai/rail_lib.rhai
+  - file:tools/research/ai-battle/battle.py
+relations:
+- type: relates_to
+  target: file:.ai/repo/knowledge/curated/duels-run-side-by-side-are-noisy.md
+- type: relates_to
+  target: file:.ai/repo/adrs/0035-company-ais-are-ranked-in-headless-null-driver-matches-on-ever.md
+```
+
+</details>

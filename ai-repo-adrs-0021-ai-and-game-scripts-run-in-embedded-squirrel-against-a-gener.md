@@ -41,7 +41,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite](ai-repo-workflows-substrate-scripting-README)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home) · [Scripting: the Squirrel VM, the generated AI/GS API, AI and Game Script lifecycles, and the regression suite](ai-repo-workflows-substrate-scripting-README)
 
 
 <details><summary>Record metadata (9 fields)</summary>

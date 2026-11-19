@@ -42,7 +42,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 5 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Settings: declaration tables, settingsgen, config files, savegame and network sync](ai-repo-workflows-substrate-settings-README)
+**Linked from 6 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [OpenTTD · LLM & agent lab](Home) · [Saveload: savegame chunks, field tables, versions, compat and after-load conversion](ai-repo-workflows-substrate-saveload-README) · [Settings: declaration tables, settingsgen, config files, savegame and network sync](ai-repo-workflows-substrate-settings-README)
 
 
 <details><summary>Record metadata (9 fields)</summary>

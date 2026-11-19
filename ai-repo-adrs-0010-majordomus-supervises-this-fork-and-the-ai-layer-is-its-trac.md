@@ -37,7 +37,7 @@ The pre-commit hook runs `majordomus doctor`, and the pre-push hook runs
 
 ---
 
-**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Architecture decisions](ai-repo-adrs-README) · [Majordomus supervision](research-mechanisms-majordomus-supervision)
+**Linked from 4 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Architecture decisions](ai-repo-adrs-README) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

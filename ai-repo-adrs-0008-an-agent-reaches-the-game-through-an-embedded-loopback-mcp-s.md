@@ -50,7 +50,7 @@ branch `research/prismatic-mcp-server`:
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
 
 
 <details><summary>Record metadata (9 fields)</summary>
