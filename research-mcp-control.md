@@ -1305,7 +1305,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/152f57fc30385fd187583b4a3b205f017090d95a/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/87f6a842513febc711e01a3574adf36af6d82667/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
