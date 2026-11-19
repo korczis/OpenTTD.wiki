@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (193)</summary>
+<details><summary><b>research</b> (202)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -176,6 +176,7 @@
 - [battle-20261119T150503-d69b881c](research-results-battle-20261119T150503-d69b881c)
 - [battle-20261119T152039-c31bfd37](research-results-battle-20261119T152039-c31bfd37)
 - [battle-20261119T153708-f87ff647](research-results-battle-20261119T153708-f87ff647)
+- [battle-20261119T160236-e44cffa7](research-results-battle-20261119T160236-e44cffa7)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
@@ -240,6 +241,14 @@
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T123138-seed4242)](research-results-duel-20261118T123138-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143645-seed20208)](research-results-duel-20261118T143645-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143728-seed20208)](research-results-duel-20261118T143728-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261119T103653-seed4242)](research-results-duel-20261119T103653-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261119T103654-seed4242)](research-results-duel-20261119T103654-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261119T124718-seed4242)](research-results-duel-20261119T124718-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261119T124719-seed4242)](research-results-duel-20261119T124719-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261119T145044-seed31337)](research-results-duel-20261119T145044-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261119T145045-seed31337)](research-results-duel-20261119T145045-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261119T165450-seed20208)](research-results-duel-20261119T165450-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261119T165451-seed20208)](research-results-duel-20261119T165451-seed20208)
 - [Battle post-mortem: edition 155d18ea50071e72](research-results-postmortem-155d18ea50071e72)
 - [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
 - [Research-mode tooling](research-tooling)
@@ -256,7 +265,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (292)</summary>
+<details><summary><b>.ai</b> (293)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -337,6 +346,7 @@
 - [In a condition chain, the Random() draw comes before any settings_client test, or a local option changes the shared random stream](ai-repo-knowledge-candidates-evaluate-random-before-client-settings)
 - [On threaded GUI drivers the game loop runs on the ottd:game thread under game_state_mutex; 'main thread' in fork records means that thread](ai-repo-knowledge-candidates-game-state-is-owned-by-the-game-thread-not-the-main-thread)
 - [GfxLoadSprites is the NewGRF load path, not only graphics: it runs LoadNewGRF on every peer, dedicated servers included](ai-repo-knowledge-candidates-gfxloadsprites-loads-every-newgrf)
+- [Held-start duel pairs on three seeds did not confirm air_add_waiting=10 with catchment_stops=8, which won the paired battle](ai-repo-knowledge-candidates-held-start-duel-pairs-did-not-confirm-the-air-and-catchment-defaults)
 - [Link graph component handlers run on worker threads and may read only their LinkGraphJob, never pools, settings or Random()](ai-repo-knowledge-candidates-link-graph-handlers-read-only-their-job)
 - [MCP approvals outlive a server stop, a token rotation and a new world; only their tick TTL and use retire them](ai-repo-knowledge-candidates-mcp-approvals-survive-stop-rotation-and-a-new-world)
 - [In a network game Command<>::Post returns once the command is sent; it executes frames later, on every peer](ai-repo-knowledge-candidates-post-in-a-network-game-only-sends)

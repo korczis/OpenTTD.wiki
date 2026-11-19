@@ -172,4 +172,4 @@ names `duel-20261118T102030-seed31337.json`, the file it was meant to write.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 1 document(s):** [Research / validation layer](research-README)
