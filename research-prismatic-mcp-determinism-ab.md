@@ -61,7 +61,7 @@ line comparison avoids both problems. The loopback-lockstep variant (server + cl
 stronger tick-exact follow-up if ever needed.
 
 Experiment bundle: `build-research-runs/determinism-ab-20261116/` (manifest.json, summary.md,
-determinism-ab-summary.txt). Harness: [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/210f5c60c1a1fa03fd96df7858a50a6dec36a9af/tools/research/determinism-ab).
+determinism-ab-summary.txt). Harness: [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/e8fcf6aa96055663ab169bb9fbbb16c2be3b7621/tools/research/determinism-ab).
 
 ---
 
