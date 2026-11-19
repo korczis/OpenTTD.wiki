@@ -22,26 +22,26 @@ The table below is derived from the newest record under `research/results/battle
 is stale.
 
 <!-- battle:begin -->
-<!-- derived from research/results/battle-20261119T090423-508356ae.json by `battle.py report`; `battle.py check` fails when it is stale -->
-Latest record: [`battle-20261119T090423-508356ae`](research-results-battle-20261119T090423-508356ae) (0/0 replays identical).
+<!-- derived from research/results/battle-20261119T104404-126e4e25.json by `battle.py report`; `battle.py check` fails when it is stale -->
+Latest record: [`battle-20261119T104404-126e4e25`](research-results-battle-20261119T104404-126e4e25) (0/0 replays identical).
 
-- Edition `508356ae5768d0af`: PrismaticAI and referee at `6ddb95d60a488573a495daa98810141fd277c68f`, base set `opengfx-8.0.tar`
+- Edition `126e4e259ee34db8`: PrismaticAI and referee at `0d9c59bb9099897fd7cc68c6e3bd016b79292874`, base set `opengfx-8.0.tar`
 - 20-year free-for-all from 1960, map 256x256 temperate, breakdowns 1
-- 40 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261119-master-m1626720d25), `mbp2` (20261119-master-gdf1e05e7d8)
+- 39 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261119-master-ma23cbe0df4), `mbp2` (20261119-master-gdf1e05e7d8)
 - Replays: 0 of 0 identical to their original on another arena
 
 | # | Contestant | Played | Wins | Points | Points/match | Avg rank | Avg final value | Squirrel errors | Matches with anomalies |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | AAAHogEx | 40 | 40 | 160 | 4.0 | 1.0 | 92.6 M | 0 | 0 |
-| 2 | PrismaticAI GA g10.3 | 6 | 0 | 18 | 3.0 | 2.0 | 12.5 M | 0 | 0 |
-| 3 | PrismaticAI GA g10.0 | 8 | 0 | 24 | 3.0 | 2.0 | 12.3 M | 0 | 1 |
-| 4 | PrismaticAI GA g10.brain1 | 6 | 0 | 17 | 2.833 | 2.17 | 11.1 M | 0 | 1 |
-| 5 | PrismaticAI | 5 | 0 | 13 | 2.6 | 2.4 | 8.3 M | 0 | 0 |
-| 6 | PrismaticAI solo-max | 8 | 0 | 19 | 2.375 | 2.62 | 5.9 M | 0 | 8 |
-| 7 | AdmiralAI | 40 | 0 | 90 | 2.25 | 2.75 | 6.2 M | 0 | 1 |
-| 8 | PrismaticAI GA g10.brain0 | 7 | 0 | 13 | 1.857 | 3.14 | 6.2 M | 0 | 1 |
-| 9 | LuDiAI AfterFix | 40 | 0 | 41 | 1.025 | 3.98 | 1.7 M | 0 | 1 |
-| 10 | CivilAI | 40 | 0 | 5 | 0.125 | 4.88 | 601.3 k | 0 | 12 |
+| 1 | AAAHogEx | 39 | 39 | 156 | 4.0 | 1.0 | 97.6 M | 0 | 0 |
+| 2 | PrismaticAI GA g15.3 | 6 | 0 | 18 | 3.0 | 2.0 | 12.3 M | 0 | 0 |
+| 3 | PrismaticAI GA g15.0 | 7 | 0 | 20 | 2.857 | 2.14 | 14.4 M | 0 | 0 |
+| 4 | PrismaticAI | 6 | 0 | 17 | 2.833 | 2.17 | 11.2 M | 0 | 0 |
+| 5 | PrismaticAI GA g15.brainSafe | 7 | 0 | 18 | 2.571 | 2.43 | 10.9 M | 0 | 5 |
+| 6 | PrismaticAI GA g15.brainExplore | 6 | 0 | 15 | 2.5 | 2.5 | 8.5 M | 0 | 1 |
+| 7 | PrismaticAI solo-max | 7 | 0 | 16 | 2.286 | 2.71 | 6.0 M | 0 | 7 |
+| 8 | AdmiralAI | 39 | 0 | 86 | 2.205 | 2.79 | 6.7 M | 47 | 1 |
+| 9 | LuDiAI AfterFix | 39 | 0 | 37 | 0.949 | 4.05 | 1.9 M | 0 | 0 |
+| 10 | CivilAI | 39 | 0 | 7 | 0.179 | 4.82 | 668.2 k | 0 | 5 |
 <!-- battle:end -->
 
 ## How it fits together
@@ -239,10 +239,18 @@ The first editions showed two failures. The battle now catches both by itself.
   mechanisms learned from AAAHogEx) played in the group as an anchor. Paired on 36 common seeds
   over 20 years, it beat the default by +14.8% mean value and won 27 of 36. Its settings became
   the default, and the anchor was retired.
-- **`PrismaticAI double-track`** (`rail_double=1`) plays as an anchor. Its add rule now fills a
+- **`PrismaticAI double-track`** (`rail_double=1`) played as an anchor, paired on 74 common seeds over
+  20 years: +14.8% mean value, better in 56 of 74. Double track became the default and the anchor
+  was retired; `solo-max` keeps single track. Its add rule now fills a
   free source platform (it used to wait until no train was loading, which almost never held under
   a full load). On 3 seeds at 10 years it gave -28.8%, +47.5% and +11.6%: too chaotic for a single
   seed to decide, so the battle pairs it over 20 years.
+- **Champion to default.** The GA's elite g14.0/g15.0 (a brain proposal) beat the default on
+  20 of 20 common seeds (+30.9%), and its genes became the bot's defaults. A paired comparison
+  against the default decides this; a variant's GA score over 6-7 matches can rank wrongly.
+- **`PrismaticAI pre-champion`** (the defaults before the champion, as settings; only the
+  autopilot's own-lines floor of 10 cannot be set back to 8) plays as an anchor, so the pairing
+  keeps confirming the switch and the battle brain keeps a fixed baseline across it.
 - **Last places cost.** The score subtracts `last_penalty` x the share of matches a variant
   ended last, so explorers that end last are culled fast.
 - **Defaults.** A tuned variant is a candidate. It becomes a default only through held-start duel
