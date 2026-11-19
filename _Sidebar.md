@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (159)</summary>
+<details><summary><b>research</b> (162)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -131,6 +131,9 @@
 - [ablation-20261119T065438-seed930967890](research-results-ablation-20261119T065438-seed930967890)
 - [ablation-20261119T065448-seed1814625749](research-results-ablation-20261119T065448-seed1814625749)
 - [ablation-20261119T065451-seed1251879686](research-results-ablation-20261119T065451-seed1251879686)
+- [ablation-20261119T083455-seed930967890](research-results-ablation-20261119T083455-seed930967890)
+- [ablation-20261119T083459-seed1814625749](research-results-ablation-20261119T083459-seed1814625749)
+- [ablation-20261119T083502-seed1251879686](research-results-ablation-20261119T083502-seed1251879686)
 - [battle-20261119T053541-155d18ea](research-results-battle-20261119T053541-155d18ea)
 - [battle-20261119T054742-91a72662](research-results-battle-20261119T054742-91a72662)
 - [battle-20261119T060827-361b802f](research-results-battle-20261119T060827-361b802f)
