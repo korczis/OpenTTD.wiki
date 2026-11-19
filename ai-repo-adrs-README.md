@@ -48,6 +48,7 @@ themselves stay hand-written.
 | [adr-0032](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service) | proposed | The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge |
 | [adr-0033](ai-repo-adrs-0033-every-panel-event-goes-out-on-zeromq-and-into-a-duckdb-store) | accepted | Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus |
 | [adr-0034](ai-repo-adrs-0034-planning-decisions-read-recorded-history-and-emit-structured) | proposed | Planning decisions read recorded history from the store and publish each choice as a structured event |
+| [adr-0035](ai-repo-adrs-0035-company-ais-are-ranked-in-headless-null-driver-matches-on-ever) | accepted | Company AIs are ranked in headless null-driver matches on every reachable LAN machine, and the ranking is a derived record |
 <!-- surfaces:end ai-adrs -->
 
 ---

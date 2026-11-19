@@ -49,9 +49,10 @@
 
 </details>
 
-<details><summary><b>research</b> (133)</summary>
+<details><summary><b>research</b> (134)</summary>
 
 - [Research / validation layer](research-README)
+- [LAN AI battle](research-ai-battle-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
 - [Concepts: what the fork demonstrates](research-concepts-README)
 - [Agents and supervision](research-concepts-agents-and-supervision)
@@ -196,7 +197,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (283)</summary>
+<details><summary><b>.ai</b> (287)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -233,6 +234,7 @@
 - [The bridge's admin-protocol client is a native Rust service (axum + tokio), not the Python/FastAPI bridge](ai-repo-adrs-0032-the-bridge-s-admin-protocol-client-is-a-native-rust-service)
 - [Every panel event goes out on a ZeroMQ PUB socket and into a DuckDB store, per instance, from one tap on the bus](ai-repo-adrs-0033-every-panel-event-goes-out-on-zeromq-and-into-a-duckdb-store)
 - [Planning decisions read recorded history from the store and publish each choice as a structured event](ai-repo-adrs-0034-planning-decisions-read-recorded-history-and-emit-structured)
+- [Company AIs are ranked in headless null-driver matches on every reachable LAN machine, and the ranking is a derived record](ai-repo-adrs-0035-company-ais-are-ranked-in-headless-null-driver-matches-on-ever)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)
@@ -240,6 +242,7 @@
 - [Product features](ai-repo-features-README)
 - [Embedded loopback MCP server with approved, digest-bound mutation](ai-repo-features-embedded-mcp-server)
 - [Every panel event on a ZeroMQ socket and in a DuckDB store per instance](ai-repo-features-event-bus-and-store)
+- [LAN AI battle between company AIs on every reachable machine](ai-repo-features-lan-ai-battle)
 - [Layered validation gate with a fail-closed report taxonomy](ai-repo-features-layered-validation-gate)
 - [Prismatic bridge steering a Company AI](ai-repo-features-prismatic-bridge)
 - [Published surfaces derived from the repository](ai-repo-features-published-surfaces)
@@ -342,6 +345,7 @@
 - [Repository rules](ai-repo-rules-README)
 - [Project rules](ai-repo-rules-project-README)
 - [A bot or planner default changes on measurement only after held-start duel pairs on three seeds](ai-repo-rules-project-a-tuning-claim-needs-held-start-pairs-v1)
+- [A battle record names everything that reproduces each match, comes from a committed edition, and the leaderboard is derived from it](ai-repo-rules-project-battle-records-are-reproducible-v1)
 - [Everything published is derived, inferred, dynamic and generic, kept current by the gates, and every diagram is Mermaid that renders](ai-repo-rules-project-docs-are-derived-and-current-v1)
 - [Game state changes only through the command system, research hooks included](ai-repo-rules-project-game-state-mutates-only-through-commands-v1)
 - [Every MCP surface is derived from one declaration, never listed by hand](ai-repo-rules-project-mcp-surfaces-are-derived-v1)
@@ -425,6 +429,7 @@
 - [Consult an external model with derived context, and verify what it says](ai-repo-skills-consult-an-external-model-SKILL)
 - [Derive the .ai/ layer from the fork's history](ai-repo-skills-derive-the-ai-layer-from-history-SKILL)
 - [Load focused context for a change in the substrate or the fork](ai-repo-skills-load-focused-context-for-a-change-SKILL)
+- [Run the LAN AI battle and publish its record](ai-repo-skills-run-the-lan-ai-battle-SKILL)
 - [Use cases (README)](ai-repo-use-cases-README)
 - [Load the map of exactly the subsystem a change touches](ai-repo-use-cases-load-the-subsystem-map-for-a-change)
 - [Resolve what governs a path of the fork before touching it](ai-repo-use-cases-resolve-the-fork-context-for-a-path)
