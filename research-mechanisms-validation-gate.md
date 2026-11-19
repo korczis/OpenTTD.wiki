@@ -57,13 +57,13 @@ records an experiment's build and runtime configuration is in [`../tooling.md`](
 
 | File | What it holds |
 |---|---|
-| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/gate.sh) | the four tiers, the base-set check, the PARTIAL exit |
+| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/gate.sh) | the four tiers, the base-set check, the PARTIAL exit |
 | [`research/README.md`](research-README) | the gating model and the PASS, FAIL, PARTIAL, NOT RUN, NOT APPLICABLE taxonomy |
-| [`tools/research/e2e-coverage`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/research/e2e-coverage) | pages from the shell against checks' declarations |
-| [`tools/research/mcp-overview-check`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/research/mcp-overview-check), [`mcp-pages-check`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/research/mcp-pages-check), [`mcp-scripts-check`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/research/mcp-scripts-check), [`mcp-hub-page-check`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/research/mcp-hub-page-check), [`mcp-viz-check`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/research/mcp-viz-check) | the browser checks that declare `e2e-covers` |
-| [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/research/research) | the research CLI: init, configure, build, validate, report ([`../tooling.md`](research-tooling)) |
-| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/check-prismatic-docs.sh) | the generated contributor docs are current |
-| [`tools/knowledge/refs`](https://github.com/korczis/OpenTTD/blob/8f0de77c3512982691be800cf5e5ecbd4d4c3181/tools/knowledge/refs) | every file and symbol the `.ai/` records cite still exists |
+| [`tools/research/e2e-coverage`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/research/e2e-coverage) | pages from the shell against checks' declarations |
+| [`tools/research/mcp-overview-check`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/research/mcp-overview-check), [`mcp-pages-check`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/research/mcp-pages-check), [`mcp-scripts-check`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/research/mcp-scripts-check), [`mcp-hub-page-check`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/research/mcp-hub-page-check), [`mcp-viz-check`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/research/mcp-viz-check) | the browser checks that declare `e2e-covers` |
+| [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/research/research) | the research CLI: init, configure, build, validate, report ([`../tooling.md`](research-tooling)) |
+| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/check-prismatic-docs.sh) | the generated contributor docs are current |
+| [`tools/knowledge/refs`](https://github.com/korczis/OpenTTD/blob/04f7807f85b51917d1d84bd54ecedeb20b4bf721/tools/knowledge/refs) | every file and symbol the `.ai/` records cite still exists |
 
 ## How it is tested
 
