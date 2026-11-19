@@ -461,6 +461,14 @@ nothing was decided or applied) is not kept, so a retry runs anew. The key is re
 `inputs.live.key` of the directive's `plan.directive`. Without a key every pull runs; a repeated
 identical setting still meets the game's own approval, which reuses the pending request.
 
+`GET /api/evidence?q=<question>&k=<1-20>` answers passages of this repository at `HEAD` that bear on
+the question (research/agent-loop.md step 5): each with `path`, `lines`, `class` (implementation,
+test, policy, design, knowledge, plan, configuration, documentation, candidate, record), `commit`,
+`file_digest` and `freshness` against the file now (`current`, with `now_lines` when it moved;
+`stale`; `deleted`), and `status` `answered` or `insufficient evidence` when no passage covers half
+of the question's terms. `q` missing answers 400. The CLI `mcp-evidence` answers the same and scores
+`research/evidence-benchmark.json` with `--benchmark`.
+
 `GET /api/bus` answers its `kinds` also while the bus tap is down: 200, `endpoint` null and `error`
 saying why.
 
@@ -1327,7 +1335,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/0b193de96d06abff9ba5e5de37598938a20a7082/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/a57b12cb17a145ad6d209e4da23336c82cdac1ce/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
