@@ -323,4 +323,4 @@ requests. Single clicks stay in the log.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [Human in the loop](research-concepts-human-in-the-loop) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)

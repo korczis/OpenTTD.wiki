@@ -120,4 +120,4 @@ A default build (`OPTION_RESEARCH_INSTRUMENTATION=OFF`) does not contain any of 
 
 ---
 
-**Linked from 2 document(s):** [Playing on official public servers: the vanilla client](research-vanilla-client) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Playing on official public servers: the vanilla client](research-vanilla-client) · [Research / validation layer](research-README)

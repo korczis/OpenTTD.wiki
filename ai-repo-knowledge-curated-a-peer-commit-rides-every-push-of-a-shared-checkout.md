@@ -55,6 +55,10 @@ could; both peer commits and the three named here are on origin.
 - Commit your own paths with `git commit -- <paths>` so a peer's staged files stay theirs, and expect a
   peer commit inside your task's window to fail `finish` on scope: close by handover naming it.
 
+---
+
+**Linked from 1 document(s):** [Agents and supervision](research-concepts-agents-and-supervision)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

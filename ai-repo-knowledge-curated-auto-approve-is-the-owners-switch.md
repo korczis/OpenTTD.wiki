@@ -17,6 +17,10 @@ panel. I have now switched it OFF. Should the running game approve its pending M
 automatically?" The answer was "Keep it off (Recommended)". `mcp-e2e` starts with auto-approve
 off unless the owner passes the flag.
 
+---
+
+**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Approval gate](research-mechanisms-approval-gate) · [Human in the loop](research-concepts-human-in-the-loop)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

@@ -66,7 +66,7 @@ no Majordomus validator for it yet (its use cases run Majordomus's own commands 
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Control panel](research-mechanisms-control-panel) · [Derived, not restated](research-concepts-derived-not-restated) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (10 fields)</summary>

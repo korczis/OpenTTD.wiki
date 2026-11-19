@@ -48,6 +48,10 @@ Close it generically, deriving everything from `tools/list` (no tool named):
 Only `openttd.decision.submit` then needs a real call, which stays on the throwaway `--exercise` path.
 Until this lands, report MCP coverage as exposure complete, exercise about 2%, never as "covered".
 
+---
+
+**Linked from 1 document(s):** [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

@@ -22,7 +22,7 @@ ADR 0002, ADR 0005, `research/README.md`, `research/experiment-template.md`.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 4 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home) · [Validation gate](research-mechanisms-validation-gate)
 
 
 <details><summary>Record metadata (10 fields)</summary>

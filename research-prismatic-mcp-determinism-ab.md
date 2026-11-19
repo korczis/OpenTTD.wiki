@@ -61,8 +61,8 @@ line comparison avoids both problems. The loopback-lockstep variant (server + cl
 stronger tick-exact follow-up if ever needed.
 
 Experiment bundle: `build-research-runs/determinism-ab-20261116/` (manifest.json, summary.md,
-determinism-ab-summary.txt). Harness: [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/determinism-ab).
+determinism-ab-summary.txt). Harness: [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/determinism-ab).
 
 ---
 
-**Linked from 4 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [OpenTTD · LLM & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)
+**Linked from 7 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

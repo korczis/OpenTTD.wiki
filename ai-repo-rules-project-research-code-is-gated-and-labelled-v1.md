@@ -27,7 +27,7 @@ ADR 0004, ADR 0008, `cmake/Options.cmake`, `src/console_cmds.cpp`.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
 
 
 <details><summary>Record metadata (10 fields)</summary>

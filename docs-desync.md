@@ -267,4 +267,4 @@ Last updated: 2014-02-23
 
 ---
 
-**Linked from 1 document(s):** [Debugging / reporting desyncs](docs-debugging_desyncs)
+**Linked from 2 document(s):** [Debugging / reporting desyncs](docs-debugging_desyncs) · [Deterministic lockstep](research-concepts-deterministic-lockstep)

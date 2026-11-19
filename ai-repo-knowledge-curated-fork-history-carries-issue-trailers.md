@@ -10,6 +10,10 @@ byte-identical (`master^{tree}` unchanged), and the pre-rewrite head is the tag
 The MCP series was rebased onto master later the same day and its new commits carry `Refs:`
 trailers for the issues they served; its old heads are under `archive/`.
 
+---
+
+**Linked from 1 document(s):** [Majordomus supervision](research-mechanisms-majordomus-supervision)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

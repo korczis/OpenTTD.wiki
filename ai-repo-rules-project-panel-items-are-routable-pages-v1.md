@@ -54,7 +54,7 @@ and review enforce it.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Control panel](research-mechanisms-control-panel) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (10 fields)</summary>

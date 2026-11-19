@@ -49,10 +49,21 @@
 
 </details>
 
-<details><summary><b>research</b> (95)</summary>
+<details><summary><b>research</b> (131)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
+- [Concepts: what the fork demonstrates](research-concepts-README)
+- [Agents and supervision](research-concepts-agents-and-supervision)
+- [Calibration against reality](research-concepts-calibration-against-reality)
+- [Derived, not restated](research-concepts-derived-not-restated)
+- [Desired-state reconciliation](research-concepts-desired-state-reconciliation)
+- [Deterministic lockstep](research-concepts-deterministic-lockstep)
+- [Digital twin testbed](research-concepts-digital-twin-testbed)
+- [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist)
+- [Evidence and validation status](research-concepts-evidence-and-validation-status)
+- [Human in the loop](research-concepts-human-in-the-loop)
+- [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
 - [Experiment report:](research-experiment-template)
 - [The public C++ API through MCP and OpenAPI](research-mcp-api)
 - [The MCP catalogue in the in-game console](research-mcp-console)
@@ -60,6 +71,20 @@
 - [The MCP hub: every instance, every operation, every event over one WebSocket](research-mcp-hub)
 - [A person-like player: the interface as data, the mouse as input](research-mcp-human)
 - [World View: the game's world in the external console](research-mcp-viz)
+- [Mechanisms](research-mechanisms-README)
+- [Approval gate](research-mechanisms-approval-gate)
+- [Control panel](research-mechanisms-control-panel)
+- [Duels](research-mechanisms-duels)
+- [Event bus and store](research-mechanisms-event-bus-and-store)
+- [Hub](research-mechanisms-hub)
+- [Majordomus supervision](research-mechanisms-majordomus-supervision)
+- [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+- [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph)
+- [PrismaticAI](research-mechanisms-prismatic-ai)
+- [Published surfaces (published-surfaces)](research-mechanisms-published-surfaces)
+- [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)
+- [Rhai scripting](research-mechanisms-rhai-scripting)
+- [Validation gate](research-mechanisms-validation-gate)
 - [A loopback R&D game across a revision mismatch](research-net-compat)
 - [NoirGFX: the SIG NIHL noir base graphics set](research-noirgfx-README)
 - [NoirGFX: the owner's answers](research-noirgfx-owner-answers)
@@ -84,6 +109,8 @@
 - [Exposure Coverage Matrix](research-prismatic-mcp-exposure-coverage-matrix)
 - [Owner answers: the event bus and the store](research-prismatic-mcp-owner-answers-event-bus)
 - [MCP Spec Compliance Matrix (stable 2025-11-25)](research-prismatic-mcp-spec-compliance-matrix)
+- [Rail lines that pay: geometry, a steward and a monitor](research-rail-steward)
+- [A real game: a real opponent, over the real internet](research-real-game)
 - [A/B: the planner's air pair vs no planner (seed 22311, 12 months)](research-results-ab-20261116T014214-seed22311)
 - [A/B: the planner's air pair vs no planner (seed 27377, 12 months)](research-results-ab-20261116T021622-seed27377)
 - [A/B: the planner's air pair vs no planner (seed 12189, 12 months)](research-results-ab-20261116T032858-seed12189)
@@ -137,9 +164,18 @@
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T011804-seed4242)](research-results-duel-20261118T011804-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012204-seed20208)](research-results-duel-20261118T012204-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T012206-seed20208)](research-results-duel-20261118T012206-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 12 months) (duel-20261118T063729-seed4242)](research-results-duel-20261118T063729-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 6 months) (duel-20261118T070703-seed31337)](research-results-duel-20261118T070703-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 12 months) (duel-20261118T071045-seed4242)](research-results-duel-20261118T071045-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 8 months)](research-results-duel-20261118T090800-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 24 months) (duel-20261118T092354-seed4242)](research-results-duel-20261118T092354-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 24 months) (duel-20261118T092354r-seed4242)](research-results-duel-20261118T092354r-seed4242)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 24 months) (duel-20261118T095556-seed31337)](research-results-duel-20261118T095556-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 24 months) (duel-20261118T095701-seed31337)](research-results-duel-20261118T095701-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261118T102030-seed31337)](research-results-duel-20261118T102030-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261118T102031-seed31337)](research-results-duel-20261118T102031-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 24 months) (duel-20261118T102534-seed20208)](research-results-duel-20261118T102534-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 24 months) (duel-20261118T102603-seed20208)](research-results-duel-20261118T102603-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T123135-seed4242)](research-results-duel-20261118T123135-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T123138-seed4242)](research-results-duel-20261118T123138-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143645-seed20208)](research-results-duel-20261118T143645-seed20208)
@@ -149,15 +185,16 @@
 
 </details>
 
-<details><summary><b>tools</b> (3)</summary>
+<details><summary><b>tools</b> (4)</summary>
 
 - [tools/knowledge — source references in the AI layer](tools-knowledge-README)
 - [noirgfx](tools-research-noirgfx-README)
-- [Published surfaces](tools-surfaces-README)
+- [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README)
+- [Published surfaces (README)](tools-surfaces-README)
 
 </details>
 
-<details><summary><b>.ai</b> (280)</summary>
+<details><summary><b>.ai</b> (283)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -279,6 +316,7 @@
 - [Every MCP tool is exposed, but about 2% are ever called, and a call counts as covered before its arguments are checked](ai-repo-knowledge-curated-mcp-exercise-coverage-is-two-percent)
 - [A NewgameOnly setting is refused by the console in a running game: put it in openttd.cfg before the world is made, and read it back](ai-repo-knowledge-curated-newgame-only-settings-are-refused-by-the-console-in-a-running-game)
 - [own_lines derived from stored duel outcomes did not beat the constant 8 on three held-start ten-year pairs](ai-repo-knowledge-curated-own-lines-derived-from-stored-duels-did-not-beat-the-constant)
+- [A rail line holds no 90-degree turn, anywhere: pf.forbid_90_deg is on by default and a train meeting one is lost](ai-repo-knowledge-curated-rail-lines-a-train-can-turn-on)
 - [Forcing Homebrew LLVM on a current Xcode breaks the build; probe the system compiler first](ai-repo-knowledge-curated-research-cli-keeps-the-system-compiler)
 - [A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis](ai-repo-knowledge-curated-road-stops-and-depots-need-their-entrance-road)
 - [PrismaticAI's rail pathfinder: land, level crossings, bridges and tunnels, each taken only as the game allows it](ai-repo-knowledge-curated-the-bots-rail-pathfinder-lays-plain-track-only)
@@ -302,6 +340,7 @@
 - [Repository rules](ai-repo-rules-README)
 - [Project rules](ai-repo-rules-project-README)
 - [A bot or planner default changes on measurement only after held-start duel pairs on three seeds](ai-repo-rules-project-a-tuning-claim-needs-held-start-pairs-v1)
+- [Everything published is derived, inferred, dynamic and generic, kept current by the gates, and every diagram is Mermaid that renders](ai-repo-rules-project-docs-are-derived-and-current-v1)
 - [Game state changes only through the command system, research hooks included](ai-repo-rules-project-game-state-mutates-only-through-commands-v1)
 - [Every MCP surface is derived from one declaration, never listed by hand](ai-repo-rules-project-mcp-surfaces-are-derived-v1)
 - [A validation step that did not run is reported as NOT RUN, and an ambiguous result is not a pass](ai-repo-rules-project-never-report-unrun-validation-as-pass-v1)
@@ -316,6 +355,7 @@
 - [The research network-compatibility override is local-only and never spoofs the build's revision](ai-repo-rules-project-research-net-compat-is-local-and-non-spoofing-v1)
 - [Saved fields are never removed, reordered or renumbered; new ones are version-gated](ai-repo-rules-project-savegame-fields-are-version-gated-v1)
 - [New research tooling is written in Rhai, then Rust, then C++, then C, in that order of preference](ai-repo-rules-project-tooling-language-preference-v1)
+- [Every web UI page is driven end to end in a real browser, or it does not exist](ai-repo-rules-project-web-ui-is-covered-end-to-end-v1)
 - [Architecture decision integrity](ai-repo-rules-vendor-majordomus-rules-adr-integrity-v1)
 - [ai-layout-integrity.v1](ai-repo-rules-vendor-majordomus-rules-ai-layout-integrity-v1)
 - [Blocker resolution](ai-repo-rules-vendor-majordomus-rules-blocker-resolution-v1)

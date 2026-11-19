@@ -16,6 +16,10 @@ procedure is the skill `close-a-task-after-a-history-rewrite`.
 Rewrite history before `majordomus start`, or close the task first and start a new one after
 the rewrite. A task that spans a rewrite cannot be finished, only handed over.
 
+---
+
+**Linked from 1 document(s):** [Agents and supervision](research-concepts-agents-and-supervision)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

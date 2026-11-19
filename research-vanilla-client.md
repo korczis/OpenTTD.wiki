@@ -78,4 +78,4 @@ and the first join is yours to make.
 
 ---
 
-**Linked from 3 document(s):** [08 — Tool Catalog](research-prismatic-mcp-08-tool-catalog) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [08 — Tool Catalog](research-prismatic-mcp-08-tool-catalog) · [A real game: a real opponent, over the real internet](research-real-game) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

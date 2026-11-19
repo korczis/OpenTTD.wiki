@@ -1,6 +1,6 @@
 <p align="center">
   <a href="#plug-in-an-llm-it-asks-before-it-acts">
-    <img src="https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/game-finances.png" alt="A live research game on loopback: the planned bot's finances, the owner's spectator view and the bot playing through the embedded MCP server" width="100%">
+    <img src="https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/game-finances.png" alt="A live research game on loopback: the planned bot's finances, the owner's spectator view and the bot playing through the embedded MCP server" width="100%">
   </a>
 </p>
 
@@ -24,6 +24,7 @@
   <a href="#script-a-live-game-in-rhai"><b>Rhai</b></a> &nbsp;&middot;&nbsp;
   <a href="#plans-in-a-sentence"><b>Plans in a sentence</b></a> &nbsp;&middot;&nbsp;
   <a href="#the-planner-against-itself"><b>Bot duels</b></a> &nbsp;&middot;&nbsp;
+  <a href="#beyond-the-game"><b>Beyond the game</b></a> &nbsp;&middot;&nbsp;
   <a href="#counted-from-the-source"><b>Numbers</b></a> &nbsp;&middot;&nbsp;
   <a href="#how-it-compares"><b>How it compares</b></a> &nbsp;&middot;&nbsp;
   <a href="#quick-start"><b>Quick start</b></a> &nbsp;&middot;&nbsp;
@@ -53,16 +54,19 @@ layers, each one usable on its own:
   held until the operator approves its exact arguments. No script and no model approves itself.
 
 On top of that sit a planner (AlgoGlyph) that prices track on the live map, a company AI that
-builds its plan, and recorded duels that measure whether the plan helps.
+builds its plan with rail lines a train can always run, a Rhai steward that keeps each line paying,
+and recorded duels that measure whether the plan helps. How each idea carries over to the real
+world is [beyond the game](#beyond-the-game). The next step is a real game against real opponents
+over the internet, [prepared here](research-real-game).
 
 ## Three things to try
 
 | | Your LLM in the game | A Rhai script | A bot duel |
 |---|---|---|---|
-| | [![The bot's yes/no question, shown in the game itself](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/your-bot-asks.png)](#plug-in-an-llm-it-asks-before-it-acts) | [![Two clients on one loopback server: the owner's view and the owner's bot](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/online-players.png)](#script-a-live-game-in-rhai) | [![The map the planner reads tile by tile](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/world-view.png)](#the-planner-against-itself) |
+| | [![The bot's yes/no question, shown in the game itself](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/your-bot-asks.png)](#plug-in-an-llm-it-asks-before-it-acts) | [![Two clients on one loopback server: the owner's view and the owner's bot](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/online-players.png)](#script-a-live-game-in-rhai) | [![The map the planner reads tile by tile](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/world-view.png)](#the-planner-against-itself) |
 | **What** | an MCP client reads the live game and proposes moves you approve | a script drives a running game through every tool, console command and panel route | two companies, same AI, one with the planner: watch who wins |
 | **Start** | `tools/research/mcp-e2e`, then [connect your client](#plug-in-an-llm-it-asks-before-it-acts) | `mcp-rhai tools/research/mcp-panel/rhai/full_game.rhai` | `tools/research/mcp-duel --months 36` |
-| **Needs** | a research build (`tools/gate.sh research`) and any MCP client | a research build and `cargo build --release` in [`mcp-rhai`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-rhai) | a research build |
+| **Needs** | a research build (`tools/gate.sh research`) and any MCP client | a research build and `cargo build --release` in [`mcp-rhai`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-rhai) | a research build |
 
 All three need this fork's research build: the MCP server is compiled into it, default OFF and
 loopback only. The one piece that runs in stock OpenTTD is [NoirGFX](#noirgfx-the-game-as-a-linocut),
@@ -87,11 +91,14 @@ tools/research/mcp-e2e    # game + MCP server + bot + panel (http://127.0.0.1:88
 claude mcp add openttd -- "$PWD/tools/research/mcp-auto/openttd-mcp-stdio"
 ```
 
-```text
-MCP client ──stdio──▶ openttd-mcp-stdio ──HTTP──▶ panel (holds the token) ──▶ MCP server in the game
-                                                                               │
-          read: openttd://map, towns, stations, vehicles, companies …          │
-          act:  openttd.cmd.<Command>  ──▶ pending ──(operator approves)──▶ Command<>::Post
+```mermaid
+flowchart LR
+  client["MCP client<br/>(Claude Code, any agent)"] -- stdio --> stdio["openttd-mcp-stdio"]
+  stdio -- HTTP --> panel["panel<br/>(holds the token)"]
+  panel --> mcp["MCP server<br/>in the game"]
+  mcp -. "read: openttd://map, towns,<br/>stations, vehicles, companies …" .-> client
+  mcp -- "act: openttd.cmd.&lt;Command&gt;" --> pending["pending approval"]
+  pending -- "operator approves" --> post["Command&lt;&gt;::Post<br/>(the game's own command system)"]
 ```
 
 The proxy never sees the bearer token: the panel holds it and the proxy only forwards JSON-RPC
@@ -104,7 +111,7 @@ some clients refuse dots. The panel's Swagger UI lists the whole catalogue, ever
 
 [Rhai](https://rhai.rs/) is the fork's extension language: new extension logic is written in Rhai,
 hosts and tools in Rust ([rule](ai-repo-rules-project-tooling-language-preference-v1)).
-[`mcp-rhai`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-rhai) runs a script against a live game, and nothing it calls is
+[`mcp-rhai`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-rhai) runs a script against a live game, and nothing it calls is
 listed by hand. At start-up it derives one function per MCP tool (`openttd_game_set_pause(#{pause:
 true})`), one per OpenTTD console command (`con_companies()`) and one per operation of the panel's
 OpenAPI document (`api_bots()`), so a tool added to the game is a Rhai function the next time a
@@ -121,16 +128,16 @@ print(ttd::report());
 ```
 
 Run one with `mcp-rhai <file.rhai>`, `mcp-rhai -e '<script>'` or `/rhai ...` in the panel's
-developer console. Examples from [`tools/research/mcp-panel/rhai/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/rhai):
+developer console. Examples from [`tools/research/mcp-panel/rhai/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/rhai):
 
 | Script | What it does in the running game |
 |---|---|
-| [`full_game.rhai`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/rhai/full_game.rhai) | plays a whole game for the owner: quarterly reports, a pause that waits for approval, the final result |
-| [`steward.rhai`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/rhai/steward.rhai) | the bot asks yes/no questions in the game's own dialog, and the answer steers what it does next |
-| [`narrator.rhai`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/rhai/narrator.rhai) | reports what the bot and the game do as chat messages and newspapers, derived from the event feed |
-| [`director.rhai`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/rhai/director.rhai) | moves the owner's camera like a hand moves a mouse, to where the bot works, and follows its vehicles |
-| [`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/rhai/ask_relay.rhai) | answers the questions asked from the fork's toolbar menu (*Ask the planner...*) inside the game |
-| [`build_plan.rhai`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/rhai/build_plan.rhai) | carries a plain-language plan out: sends its settings to the bot, each waiting for approval |
+| [`full_game.rhai`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/rhai/full_game.rhai) | plays a whole game for the owner: quarterly reports, a pause that waits for approval, the final result |
+| [`steward.rhai`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/rhai/steward.rhai) | the bot asks yes/no questions in the game's own dialog, and the answer steers what it does next |
+| [`narrator.rhai`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/rhai/narrator.rhai) | reports what the bot and the game do as chat messages and newspapers, derived from the event feed |
+| [`director.rhai`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/rhai/director.rhai) | moves the owner's camera like a hand moves a mouse, to where the bot works, and follows its vehicles |
+| [`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/rhai/ask_relay.rhai) | answers the questions asked from the fork's toolbar menu (*Ask the planner...*) inside the game |
+| [`build_plan.rhai`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/rhai/build_plan.rhai) | carries a plain-language plan out: sends its settings to the bot, each waiting for approval |
 
 ## Plans in a sentence
 
@@ -148,13 +155,13 @@ tools, so a sentence lays no track until the owner approves it. Details:
 One game, one map, two companies running the **same** Company AI. Company A starts from the
 AlgoGlyph planner's portfolio (track priced tile by tile on the live map, lines picked by a
 knapsack over the company's money); company B starts without a plan. Every number below is
-generated from the recorded runs in [`research/results/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/research/results) by
-[`tools/research/readme-scoreboard`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/readme-scoreboard) — nothing is typed by hand.
+generated from the recorded runs in [`research/results/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/research/results) by
+[`tools/research/readme-scoreboard`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/readme-scoreboard) — nothing is typed by hand.
 
 <!-- scoreboard:begin -->
 <!-- generated by tools/research/readme-scoreboard; edit the results, not this block -->
 
-> **Best run: 4,940,838 vs 67,948** company value, planned bot vs the same bot unplanned, one game, one map (seed 31337, 120 months) — [evidence](research-results-duel-20261118T102031-seed31337). The planned bot won **49 of 54** recorded duels.
+> **Best run: 4,940,838 vs 67,948** company value, planned bot vs the same bot unplanned, one game, one map (seed 31337, 120 months) — [evidence](research-results-duel-20261118T102031-seed31337). The planned bot won **57 of 63** recorded duels.
 
 ```mermaid
 ---
@@ -209,12 +216,12 @@ and company value ignores the track a company owns. Two runs of one unchanged bo
 1% one duel at a time and by 10% or more when several run side by side
 ([knowledge record](ai-repo-knowledge-curated-duels-run-side-by-side-are-noisy)), so a gain
 smaller than that is not told apart from noise. Each row links to the run's own write-up with
-both bots' logs; [`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-duel) reproduces one.
+both bots' logs; [`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-duel) reproduces one.
 
 ## Counted from the source
 
 Each number is counted from the tracked files whenever the documents are regenerated
-(`tools/surfaces/surfaces sync`, declared in [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/surfaces.toml)), so it cannot drift
+(`tools/surfaces/surfaces sync`, declared in [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/surfaces.toml)), so it cannot drift
 from the code. The right-hand column says what was counted.
 
 <!-- surfaces:begin facts -->
@@ -223,14 +230,14 @@ from the code. The right-hand column says what was counted.
 | **146** | [game commands, each an MCP tool an agent can call (`openttd.cmd.*`)](research-mcp-api) | `DEF_CMD_TRAIT\(Commands::` in `src/*_cmd.h` |
 | **22** | [live MCP resources (`openttd://…`): map, towns, stations, vehicles, companies, …](research-prismatic-mcp-07-resource-catalog) | `^\s*\{"openttd://` in `src/prismatic_mcp/prismatic_mcp_server.cpp` |
 | **27** | [unit test cases for the MCP server (Catch2, `[prismatic_mcp]`)](research/prismatic-mcp/09-testing.md) | `^TEST_CASE\(` in `src/tests/test_prismatic_mcp.cpp` |
-| **54** | [recorded bot-vs-bot duels, each with its JSON and its write-up](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-duel) | tracked files `research/results/duel-*.json` |
-| **29** | [research tools and checks (`tools/research/*`, shell and Python)](research-tooling) | tracked files `tools/research/*` |
+| **63** | [recorded bot-vs-bot duels, each with its JSON and its write-up](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-duel) | tracked files `research/results/duel-*.json` |
+| **34** | [research tools and checks (`tools/research/*`, shell and Python)](research-tooling) | tracked files `tools/research/*` |
 | **9** | [Rust programs: panel, hub, planner, Rhai runner, coverage, …](research-mcp-control) | tracked files `tools/research/mcp-rhai/src/bin/*.rs` |
-| **9** | [Rhai scripts that drive a live game (director, narrator, steward, …)](research-mcp-control) | tracked files `tools/research/mcp-panel/rhai/*.rhai` |
+| **12** | [Rhai scripts that drive a live game (director, narrator, steward, …)](research-mcp-control) | tracked files `tools/research/mcp-panel/rhai/*.rhai` |
 | **33** | [architecture decisions (ADRs)](ai-repo-adrs-README) | tracked files `.ai/repo/adrs/0*.md` |
 | **86** | [planned issues, each with its evidence](ai-repo-project-README) | tracked files `.ai/repo/project/issues/*.yaml` |
-| **83** | [knowledge records (curated and candidates)](ai-repo-knowledge-README) | tracked files `.ai/repo/knowledge/*/*.md` |
-| **408** | published documents on the site and the wiki | published documents under `/` |
+| **84** | [knowledge records (curated and candidates)](ai-repo-knowledge-README) | tracked files `.ai/repo/knowledge/*/*.md` |
+| **448** | published documents on the site and the wiki | published documents under `/` |
 <!-- surfaces:end facts -->
 
 ## How it compares
@@ -245,13 +252,81 @@ project describes itself (read 2026-11-17):
 | [OVER99K/openttd-directorate-mcp](https://glama.ai/mcp/servers/o8ze0w0kem) | MCP plus a GameScript (TypeScript), observe, plan, apply, verify | yes | through the GameScript; its page says spending limits and destructive-action gates are not handled | a public demo server |
 | [jplattel/openttd-llm](https://jplattel.nl/post/2026-01-22-llm-plays-openttd/) | an LLM drives an in-game AI through logs and Squirrel | yes | through the AI script | write-ups, several LLMs competing |
 
+## Beyond the game
+
+OpenTTD is a complete economy that runs deterministically: towns grow, industries produce, cargo
+pays by distance and time, money runs out. That makes it a safe place to test the hard part of
+putting an AI agent to work, which is not the model. The hard part is everything around it:
+
+- who approves what the agent does;
+- whether its plan survives contact with reality;
+- whether anyone can replay what happened;
+- whether its tools are proven, or only claimed.
+
+Each of these is a concept with a page of its own, and each concept is carried by working
+mechanisms, each with a page as well.
+
+```mermaid
+flowchart LR
+  subgraph game["In this fork"]
+    gate["approval gate"]
+    lock["deterministic lockstep"]
+    steward["rail steward"]
+    planner["planner + AlgoGlyph"]
+    duel["duels"]
+    e2e["browser checks"]
+    surfaces["derived docs"]
+    board["agents' board"]
+  end
+  subgraph world["In the real world"]
+    ops["approving changes to<br/>money, infrastructure, data"]
+    audit["replayable audit trails"]
+    fleet["fleet and capacity control"]
+    capital["capital allocation"]
+    trials["controlled experiments"]
+    qa["release quality"]
+    docs["documentation that cannot drift"]
+    teams["many agents under supervision"]
+  end
+  gate --> ops
+  lock --> audit
+  steward --> fleet
+  planner --> capital
+  duel --> trials
+  e2e --> qa
+  surfaces --> docs
+  board --> teams
+```
+
+| Concept | In the game | In the real world | Mechanism |
+|---|---|---|---|
+| [Human in the loop](research-concepts-human-in-the-loop) | every change the agent proposes waits for the operator's approval of its exact arguments | payments, deployments, data changes | [approval gate](research-mechanisms-approval-gate) |
+| [Deterministic lockstep](research-concepts-deterministic-lockstep) | every client computes the same state from one command stream | event sourcing, replayable audit | [MCP server in the engine](research-mechanisms-mcp-server-in-the-engine) |
+| [Desired-state reconciliation](research-concepts-desired-state-reconciliation) | the steward sets each rail line's target, the bot makes it so | controllers, fleet management | [rail steward and monitor](research-mechanisms-rail-steward-and-monitor) |
+| [Portfolio under a budget](research-concepts-portfolio-under-a-budget) | which lines to build and which trains to buy, chosen by a knapsack over spare money | capital allocation, deal pipelines | [planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) |
+| [Calibration against reality](research-concepts-calibration-against-reality) | the planner's predictions checked against what each line earned | forecasting, model risk | [planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) |
+| [Digital twin as a testbed](research-concepts-digital-twin-testbed) | two companies, one map, held starts: the plan against no plan | A/B tests, trials | [duels](research-mechanisms-duels) |
+| [Evidence and validation status](research-concepts-evidence-and-validation-status) | PASS, FAIL, PARTIAL, NOT RUN: never a claim without a run | audits, compliance | [validation gate](research-mechanisms-validation-gate) |
+| [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) | every web page driven in a real browser, enforced | release quality | [validation gate](research-mechanisms-validation-gate) |
+| [Derived, not restated](research-concepts-derived-not-restated) | site, wiki, tables and charts generated from the sources | documentation that cannot drift | [published surfaces](research-mechanisms-published-surfaces) |
+| [Agents and supervision](research-concepts-agents-and-supervision) | sessions share one board; the monitor posts lost trains to it | teams of agents | [Majordomus supervision](research-mechanisms-majordomus-supervision) |
+
+All concepts: [`research/concepts/`](research-concepts-README) · all mechanisms:
+[`research/mechanisms/`](research-mechanisms-README) · the next step, a real game against a real
+opponent over the internet: [`research/real-game.md`](research-real-game).
+
+<p align="center">
+  <a href="research-rail-steward#the-scripts-page-an-editor-services-and-hot-reload"><img src="https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/scripts-page.png" alt="The panel's Scripts page: the Rhai library, the editor with highlighting and a live parse check, and the rail monitor running as a hot-reloaded service" width="88%"></a><br>
+  <sub>The panel's Scripts page: every Rhai script with its own documentation, an editor that checks as you type, and scripts that run as services and reload when you save.</sub>
+</p>
+
 ## What's inside
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**Embedded MCP server** &mdash; [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/src/prismatic_mcp)<br>
+**Embedded MCP server** &mdash; [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/src/prismatic_mcp)<br>
 Live game state as MCP tools and resources, inside the engine. Loopback only, compile-gated
 (`OPTION_PRISMATIC_MCP_SERVER=ON`, default OFF, which requires `OPTION_RESEARCH_INSTRUMENTATION=ON`).
 Mutations go through the game's own command system after an operator approves the exact arguments.
@@ -260,7 +335,7 @@ Mutations go through the game's own command system after an operator approves th
 </td>
 <td width="50%" valign="top">
 
-**Rhai over everything** &mdash; [`tools/research/mcp-rhai/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-rhai)<br>
+**Rhai over everything** &mdash; [`tools/research/mcp-rhai/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-rhai)<br>
 A Rust host that turns every MCP tool, console command and panel route into a Rhai function,
 plus scripts that play, narrate, direct the camera and talk with the owner in the game.
 &rarr; [guide](research-mcp-control#rhai-toolsresearchmcp-rhai)
@@ -272,8 +347,12 @@ plus scripts that play, narrate, direct the camera and talk with the owner in th
 
 **Plan, then play** &mdash; [`research/mcp-hub.md`](research-mcp-hub)<br>
 The AlgoGlyph planner reads the map, terrain, prices and bridges, prices every candidate rail line,
-and hands a portfolio to PrismaticAI, which re-plans around a refused piece of track. A human-style
-bot ([`mcp-human`](research-mcp-human)) plays through the UI instead, cursor and all.
+and hands a portfolio to [PrismaticAI](tools-research-prismatic-ai-README), which re-plans
+around a refused piece of track, never lays a 90-degree turn and builds two-platform termini with
+path signals. A Rhai steward closes losing lines, lengthens and adds trains where cargo waits, and
+renews locomotives, and a monitor posts lost and broken trains to the agents' board
+([`research/rail-steward.md`](research-rail-steward)). A human-style bot
+([`mcp-human`](research-mcp-human)) plays through the UI instead, cursor and all.
 
 </td>
 <td valign="top">
@@ -287,7 +366,7 @@ an event bus (ZeroMQ, DuckDB store); the hub puts every running instance behind 
 <tr>
 <td valign="top">
 
-**Validation you cannot round up** &mdash; [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/gate.sh)<br>
+**Validation you cannot round up** &mdash; [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/gate.sh)<br>
 `smoke` &middot; `change` &middot; `full` &middot; `research`, each at the cost the change needs.
 Status is `PASS` &middot; `FAIL` &middot; `PARTIAL` &middot; `NOT RUN` &middot; `NOT APPLICABLE`,
 and a report may only claim what actually ran ([`research/README.md`](research-README)).
@@ -295,7 +374,7 @@ and a report may only claim what actually ran ([`research/README.md`](research-R
 </td>
 <td valign="top">
 
-**Reproducible experiments** &mdash; [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/research)<br>
+**Reproducible experiments** &mdash; [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/research)<br>
 Build profiles, toolchain, commands and results recorded into `manifest.json`; the summary is
 generated from the record, never written after the fact ([`research/tooling.md`](research-tooling)).
 
@@ -375,9 +454,9 @@ flowchart LR
 
 | The research loop, live | The bot asks; the owner can auto-answer |
 |---|---|
-| [![A loopback MCP research game: finances, spectator owner-view and the owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/game-finances.png)](docs/screenshots/game-finances.png) | [![The bot's yes/no question as the game's own dialog — turned off with `mcp view.ask.auto answer=yes`](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/your-bot-asks.png)](docs/screenshots/your-bot-asks.png) |
+| [![A loopback MCP research game: finances, spectator owner-view and the owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/game-finances.png)](docs/screenshots/game-finances.png) | [![The bot's yes/no question as the game's own dialog — turned off with `mcp view.ask.auto answer=yes`](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/your-bot-asks.png)](docs/screenshots/your-bot-asks.png) |
 | **Online players — owner-view (spectator) and owner-bot on one loopback server** | **The world the planner reasons over** |
-| [![Two clients on the OpenTTD MCP research server: owner-view and owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/online-players.png)](docs/screenshots/online-players.png) | [![The map the planner reads per tile — terrain, foundations, bridges and tunnels](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/docs/screenshots/world-view.png)](docs/screenshots/world-view.png) |
+| [![Two clients on the OpenTTD MCP research server: owner-view and owner-bot](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/online-players.png)](docs/screenshots/online-players.png) | [![The map the planner reads per tile — terrain, foundations, bridges and tunnels](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/docs/screenshots/world-view.png)](docs/screenshots/world-view.png) |
 
 > Screenshots are from a single-machine R&D game on `127.0.0.1`; the fork joins public servers only
 > with the unmodified release client ([ADR 0029](ai-repo-adrs-0029-a-research-gated-local-only-override-accepts-a-mismatched-pee)).
@@ -395,7 +474,7 @@ written down and checked, not hoped for:
 - **The command system is the only door.** An agent changes the world exactly as a player does,
   so every client stays bit-identical in lockstep.
 - **Never claim what did not run.** A report says `PASS`, `FAIL`, `PARTIAL`, `NOT RUN` or
-  `NOT APPLICABLE`, and the gates ([`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/gate.sh)) record which ran.
+  `NOT APPLICABLE`, and the gates ([`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/gate.sh)) record which ran.
 - **Derive, never restate.** The scoreboard, the numbers, the [site](https://korczis.github.io/OpenTTD/)
   and the [wiki](https://github.com/korczis/OpenTTD/wiki) are generated from the repository, and a
   stale table, a dead link or a flag a tool would refuse fails the commit.
@@ -412,10 +491,10 @@ manifests linked per row, not here.
 
 | Layer | Libraries | Where |
 |---|---|---|
-| **Agent tooling (Rust)** | [Rhai](https://rhai.rs/) (scripting a live game) &middot; [ureq](https://github.com/algesten/ureq) &middot; [tungstenite](https://github.com/snapview/tungstenite-rs) (hub WebSocket) &middot; [serde](https://serde.rs/) / serde_json &middot; libc | [`mcp-rhai`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-rhai/Cargo.toml) &middot; [`mcp-human`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-human/Cargo.toml) |
-| **Engine** | C++20 &middot; CMake &middot; [nlohmann/json](https://github.com/nlohmann/json) (MCP wire format) &middot; [Squirrel](http://squirrel-lang.org/) (AI / Game Scripts) &middot; [{fmt}](https://fmt.dev/) &middot; [Catch2](https://github.com/catchorg/Catch2) &middot; [Monocypher](https://monocypher.org/) &middot; [ICU](https://icu.unicode.org/) | [`src/3rdparty/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/src/3rdparty) |
-| **Control panel** | [Apache ECharts](https://echarts.apache.org/) (duel and economy charts) &middot; [D3](https://d3js.org/) (graphs) &middot; [three.js](https://threejs.org/) (3D map) &middot; [Flowbite](https://flowbite.com/) &middot; [Swagger UI](https://swagger.io/tools/swagger-ui/) (OpenAPI of the tool catalogue) &middot; [Playwright](https://playwright.dev/) (page checks) | [`mcp-panel`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel/package.json) |
-| **Published surfaces** | [Tailwind CSS 4](https://tailwindcss.com/) + [Flowbite](https://flowbite.com/) / flowbite-typography &middot; [Mermaid](https://mermaid.js.org/) &middot; [Apache ECharts](https://echarts.apache.org/) &middot; [markdown-it-py](https://github.com/executablebooks/markdown-it-py) &middot; [PyYAML](https://pyyaml.org/) | [`package.json`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/surfaces/package.json) &middot; [`requirements.txt`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/surfaces/requirements.txt) |
+| **Agent tooling (Rust)** | [Rhai](https://rhai.rs/) (scripting a live game) &middot; [ureq](https://github.com/algesten/ureq) &middot; [tungstenite](https://github.com/snapview/tungstenite-rs) (hub WebSocket) &middot; [serde](https://serde.rs/) / serde_json &middot; libc | [`mcp-rhai`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-rhai/Cargo.toml) &middot; [`mcp-human`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-human/Cargo.toml) |
+| **Engine** | C++20 &middot; CMake &middot; [nlohmann/json](https://github.com/nlohmann/json) (MCP wire format) &middot; [Squirrel](http://squirrel-lang.org/) (AI / Game Scripts) &middot; [{fmt}](https://fmt.dev/) &middot; [Catch2](https://github.com/catchorg/Catch2) &middot; [Monocypher](https://monocypher.org/) &middot; [ICU](https://icu.unicode.org/) | [`src/3rdparty/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/src/3rdparty) |
+| **Control panel** | [Apache ECharts](https://echarts.apache.org/) (duel and economy charts) &middot; [D3](https://d3js.org/) (graphs) &middot; [three.js](https://threejs.org/) (3D map) &middot; [Flowbite](https://flowbite.com/) &middot; [Swagger UI](https://swagger.io/tools/swagger-ui/) (OpenAPI of the tool catalogue) &middot; [Playwright](https://playwright.dev/) (page checks) | [`mcp-panel`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel/package.json) |
+| **Published surfaces** | [Tailwind CSS 4](https://tailwindcss.com/) + [Flowbite](https://flowbite.com/) / flowbite-typography &middot; [Mermaid](https://mermaid.js.org/) &middot; [Apache ECharts](https://echarts.apache.org/) &middot; [markdown-it-py](https://github.com/executablebooks/markdown-it-py) &middot; [PyYAML](https://pyyaml.org/) | [`package.json`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/surfaces/package.json) &middot; [`requirements.txt`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/surfaces/requirements.txt) |
 | **Supervision** | [Majordomus](https://majordomus.dev) (task lifecycle, rules, decisions, peer board, MCP projection of `.ai/`) | [`.ai/`](ai-README) |
 | **Content** | [OpenGFX](https://github.com/OpenTTD/OpenGFX) &middot; [Kenney](https://kenney.nl/) CC0 models (NoirGFX) | [`tools/research/noirgfx/`](tools-research-noirgfx-README) |
 
@@ -460,16 +539,16 @@ of the fork that runs in stock OpenTTD: a `.obg` plus six GRFs in `baseset/`, ne
 picked in *Game Options → Base graphics set* or with `openttd -I NoirGFX`.
 **[Download NoirGFX 1](https://github.com/korczis/OpenTTD/releases/tag/noirgfx-1)** (one `.tar`,
 about 150 MB); tested in the official OpenTTD 15.3 macOS build
-([screenshot](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/research/noirgfx/stock-15.3.png)), Windows and Linux `NOT RUN`.
+([screenshot](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/research/noirgfx/stock-15.3.png)), Windows and Linux `NOT RUN`.
 
 | Ground, rail, road and water (4x) | Trees from Kenney's CC0 models (4x) |
 |---|---|
-| [![NoirGFX terrain at 4x](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/research/noirgfx/preview-ground-4x.png)](research/noirgfx/preview-ground-4x.png) | [![NoirGFX trees rendered from Kenney models](https://raw.githubusercontent.com/korczis/OpenTTD/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/research/noirgfx/preview-kenney-trees-4x.png)](research/noirgfx/preview-kenney-trees-4x.png) |
+| [![NoirGFX terrain at 4x](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/research/noirgfx/preview-ground-4x.png)](research/noirgfx/preview-ground-4x.png) | [![NoirGFX trees rendered from Kenney models](https://raw.githubusercontent.com/korczis/OpenTTD/742fd4ec5f443701b2402933f7b51f225c498ebc/research/noirgfx/preview-kenney-trees-4x.png)](research/noirgfx/preview-kenney-trees-4x.png) |
 
 The pipeline is deterministic and no image model touched the shipped set: grfcodec decodes
 OpenGFX 8.0, a script restyles each sprite by palette material, headless Blender renders the mapped
 sprites from CC0 [Kenney](https://kenney.nl/) models, and grfcodec encodes the result; every colour
-and threshold lives in [`style.toml`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/noirgfx/style.toml). Build it yourself with
+and threshold lives in [`style.toml`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/noirgfx/style.toml). Build it yourself with
 `tools/research/noirgfx/noirgfx bootstrap`, `build` and `install` (about 10 minutes); details in
 [`tools/research/noirgfx/README.md`](tools-research-noirgfx-README) and
 [`research/noirgfx/README.md`](research-noirgfx-README).
@@ -590,13 +669,14 @@ written; world seeding from real elevation data and broader Prismatic decisions 
 
 | Path | Purpose |
 |---|---|
-| [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/src/prismatic_mcp) | The embedded MCP server, gated behind `OPTION_PRISMATIC_MCP_SERVER` (default OFF); research trail in [`research/prismatic-mcp/`](research-prismatic-mcp-README). |
-| [`tools/research/mcp-auto/openttd-mcp-stdio`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-auto/openttd-mcp-stdio) | The stdio MCP proxy an LLM client (Claude Code, MCP Inspector, ...) runs; the panel holds the token. |
-| [`tools/research/mcp-rhai/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-rhai) | The Rust tooling: the Rhai host, the control panel, the hub, the planner and intent clients, the bus bridges, API coverage. |
-| [`tools/research/mcp-panel/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-panel) | The panel's pages and its Rhai scripts (`rhai/`): director, narrator, steward, full game, ... |
-| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-e2e), [`mcp-duel`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-duel), [`mcp-human`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/mcp-human) | The one-command stack, bot-vs-bot duels (results in [`research/results/`](https://github.com/korczis/OpenTTD/tree/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/research/results)), a bot that plays through the UI. |
-| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/gate.sh), [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/tools/research/research) | Layered local validation (0.5) and the research-mode CLI with its experiment manifest ([`research/tooling.md`](research-tooling)). |
-| [`tools/surfaces/`](tools-surfaces-README), [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/surfaces.toml), [`tools/knowledge/`](tools-knowledge-README) | The published surfaces (0.4.2), and the checks that keep the `.ai/` records' citations true. |
+| [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/src/prismatic_mcp) | The embedded MCP server, gated behind `OPTION_PRISMATIC_MCP_SERVER` (default OFF); research trail in [`research/prismatic-mcp/`](research-prismatic-mcp-README). |
+| [`tools/research/mcp-auto/openttd-mcp-stdio`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-auto/openttd-mcp-stdio) | The stdio MCP proxy an LLM client (Claude Code, MCP Inspector, ...) runs; the panel holds the token. |
+| [`tools/research/mcp-rhai/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-rhai) | The Rust tooling: the Rhai host, the control panel, the hub, the planner and intent clients, the bus bridges, API coverage. |
+| [`tools/research/mcp-panel/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-panel) | The panel's pages and its Rhai scripts (`rhai/`): director, narrator, steward, full game, ... |
+| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-e2e), [`mcp-duel`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-duel), [`mcp-human`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/mcp-human) | The one-command stack, bot-vs-bot duels (results in [`research/results/`](https://github.com/korczis/OpenTTD/tree/742fd4ec5f443701b2402933f7b51f225c498ebc/research/results)), a bot that plays through the UI. |
+| [`tools/research/prismatic-ai/`](tools-research-prismatic-ai-README) | The owner's company AI (Squirrel content, not engine code; linked into the personal `ai/` folder by its `install`): planned freight, passenger, air and bus lines, rail termini trains can always run, and line targets the Rhai steward sets — see [`research/rail-steward.md`](research-rail-steward). |
+| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/gate.sh), [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/tools/research/research) | Layered local validation (0.5) and the research-mode CLI with its experiment manifest ([`research/tooling.md`](research-tooling)). |
+| [`tools/surfaces/`](tools-surfaces-README), [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/surfaces.toml), [`tools/knowledge/`](tools-knowledge-README) | The published surfaces (0.4.2), and the checks that keep the `.ai/` records' citations true. |
 | [`tools/research/noirgfx/`](tools-research-noirgfx-README) | NoirGFX, the fork's base graphics set, and its deterministic build pipeline. |
 | [`AGENTS.md`](AGENTS), [`CLAUDE.md`](CLAUDE), [`.ai/`](ai-README) | Ground rules for any agent, Claude Code notes, and the supervised AI layer (ADRs, rules, plan, intents, knowledge) under Majordomus. |
 | `.claude/`, `.aiad/` *(not committed)* | Personal agent tooling, kept local through `.git/info/exclude`. |
@@ -654,8 +734,8 @@ A real, compiling, connectable read-only vertical, plus approval-gated mutations
 | [`research/prismatic-mcp/determinism-ab.md`](research-prismatic-mcp-determinism-ab) — Determinism A/B (I0026): the read-only MCP path does not perturb the simulation | reference |
 | [`research/prismatic-mcp/exposure-coverage-matrix.md`](research-prismatic-mcp-exposure-coverage-matrix) — Exposure coverage matrix (honest per-domain status) | matrix |
 | [`research/prismatic-mcp/spec-compliance-matrix.md`](research-prismatic-mcp-spec-compliance-matrix) — MCP spec compliance matrix (stable 2025-11-25) | matrix |
-| [`research/prismatic-mcp/internal-surface-inventory.json`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/research/prismatic-mcp/internal-surface-inventory.json) — Machine-readable internal surface inventory | data |
-| [`research/prismatic-mcp/continuation-gap-matrix.json`](https://github.com/korczis/OpenTTD/blob/6b9e6b4e5e0a2898a89027886eb87d502577bcbe/research/prismatic-mcp/continuation-gap-matrix.json) — Machine-readable continuation gap matrix | data |
+| [`research/prismatic-mcp/internal-surface-inventory.json`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/research/prismatic-mcp/internal-surface-inventory.json) — Machine-readable internal surface inventory | data |
+| [`research/prismatic-mcp/continuation-gap-matrix.json`](https://github.com/korczis/OpenTTD/blob/742fd4ec5f443701b2402933f7b51f225c498ebc/research/prismatic-mcp/continuation-gap-matrix.json) — Machine-readable continuation gap matrix | data |
 
 Known limitations (also generated from the same source):
 - The native Control Center window is not implemented; the toolbar button and its menu are (I0072).
@@ -722,6 +802,7 @@ those files:
 | Rule | Class | Statement |
 |---|---|---|
 | [project.a-tuning-claim-needs-held-start-pairs](ai-repo-rules-project-a-tuning-claim-needs-held-start-pairs-v1) | advisory | Change a default of the bot or the planner on the strength of a measurement only when held-start duel pairs on three seeds favour it beyond the rival's spread, and record the pairs; report anything less as inconclusive. |
+| [project.docs-are-derived-and-current](ai-repo-rules-project-docs-are-derived-and-current-v1) | blocking | Derive every number, table, list and chart from the sources; infer what can be inferred instead of declaring it; keep code generic (no instance named where data can give it); draw every Markdown diagram in Mermaid; and keep the gates that prove this, surfaces check, e2e-coverage, readme-scoreboard and diagrams-check, passing on every change. |
 | [project.game-state-mutates-only-through-commands](ai-repo-rules-project-game-state-mutates-only-through-commands-v1) | blocking | Change vehicles, companies, map tiles or any other persistent game state only through a registered command issued with Command<>::Post, never by writing a pool from a research hook, the MCP server or any other side channel. |
 | [project.mcp-surfaces-are-derived](ai-repo-rules-project-mcp-surfaces-are-derived-v1) | blocking | Derive every surface of the MCP integration from the live catalogue and the one route table; do not hand-list tools, routes, functions or settings in a second place. |
 | [project.never-report-unrun-validation-as-pass](ai-repo-rules-project-never-report-unrun-validation-as-pass-v1) | blocking | Report every validation layer with the command that ran and its exit status, mark a layer that did not run as NOT RUN, and never round PARTIAL or ambiguous up to PASS. |
@@ -736,6 +817,7 @@ those files:
 | [project.research-net-compat-is-local-and-non-spoofing](ai-repo-rules-project-research-net-compat-is-local-and-non-spoofing-v1) | blocking | The research override of the network revision check may only make IsNetworkCompatibleVersion accept more peers; it must never alter GetNetworkRevisionString or the revision this build sends, must stay compile-gated and default-off, and must never be used to connect to a server the owner does not run. |
 | [project.savegame-fields-are-version-gated](ai-repo-rules-project-savegame-fields-are-version-gated-v1) | blocking | Never remove, reorder or renumber an existing saved field or chunk; give an obsolete field a version-gated load-and-discard path and add a new field behind a SaveLoadVersion check. |
 | [project.tooling-language-preference](ai-repo-rules-project-tooling-language-preference-v1) | advisory | Write new extension logic in Rhai, new hosts and tools in Rust, change OpenTTD itself in C++, and reach for C only where OpenTTD requires it; do not grow new capability in Python or shell. |
+| [project.web-ui-is-covered-end-to-end](ai-repo-rules-project-web-ui-is-covered-end-to-end-v1) | blocking | Cover every web UI page with a Playwright end-to-end check that drives it in a real browser against a live game, declare it with an `e2e-covers:` line, and keep tools/research/e2e-coverage passing; a page, button or flow no such check drives is treated as not built. |
 <!-- surfaces:end ai-rules -->
 
 A failing gate is reported plainly as `FAIL` or `NOT RUN`, with the reason. An agent never retries
@@ -771,7 +853,7 @@ Open questions, not conclusions:
   commands after the operator's approval; the catalogue, the console surface, Rhai and the OpenAPI
   document are all derived from it (rule `project.mcp-surfaces-are-derived`).
 - **Blackboard-style coordination.** The Majordomus peer board and blackboard are in use: agent
-  sessions announce their intent and paths there, and `mcp-bus-blackboard` posts a digest of every
+  sessions announce their intent and paths there, and `mcp-bus-blackboard` (with the Rhai rail monitor, [`research/rail-steward.md`](research-rail-steward)) posts a digest of every
   running game's event bus to it ([`research/mcp-control.md`](research-mcp-control)). Whether
   shared state improves handoffs or just spreads a wrong assumption is an open question; its
   existence is not evidence of better coordination.

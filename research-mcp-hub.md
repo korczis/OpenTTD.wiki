@@ -242,4 +242,4 @@ label is refused with the game's list.
 
 ---
 
-**Linked from 3 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 7 document(s):** [12 — Continuation Plan & Adversarial Review (Phase 2)](research-prismatic-mcp-12-continuation-plan) · [Derived, not restated](research-concepts-derived-not-restated) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Hub](research-mechanisms-hub) · [OpenTTD · LLM & agent lab](Home) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Research / validation layer](research-README)

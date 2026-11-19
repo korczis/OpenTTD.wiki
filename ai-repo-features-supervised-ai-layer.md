@@ -11,7 +11,7 @@ It does not accept a proposed ADR. That is the owner's act.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (16 fields)</summary>

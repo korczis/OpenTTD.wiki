@@ -66,7 +66,7 @@ discovers it.
 
 ---
 
-**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Derived, not restated](research-concepts-derived-not-restated) · [Published surfaces](research-mechanisms-published-surfaces)
 
 
 <details><summary>Record metadata (9 fields)</summary>

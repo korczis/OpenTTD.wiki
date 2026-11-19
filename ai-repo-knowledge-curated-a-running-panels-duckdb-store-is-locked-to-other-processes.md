@@ -19,6 +19,10 @@
 - Do not work around this by giving a second process its own write connection. Two panels never
   share a file, because each instance writes `<instance>.duckdb`.
 
+---
+
+**Linked from 1 document(s):** [Event bus and store](research-mechanisms-event-bus-and-store)
+
 
 <details><summary>Record metadata (12 fields)</summary>
 

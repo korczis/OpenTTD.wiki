@@ -18,6 +18,10 @@ push then went through.
 - When a refusal does happen, report it and close with a note that names the paths outside the
   scope. Do not work around it.
 
+---
+
+**Linked from 2 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Majordomus supervision](research-mechanisms-majordomus-supervision)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

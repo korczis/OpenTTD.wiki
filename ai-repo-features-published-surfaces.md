@@ -22,7 +22,7 @@ overwritten on every sync, so an edit made there is lost.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Published surfaces](research-mechanisms-published-surfaces)
 
 
 <details><summary>Record metadata (15 fields)</summary>

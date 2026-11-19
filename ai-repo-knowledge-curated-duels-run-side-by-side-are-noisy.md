@@ -40,7 +40,7 @@ about the size of the effects measured so far (knowledge
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 4 document(s):** [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

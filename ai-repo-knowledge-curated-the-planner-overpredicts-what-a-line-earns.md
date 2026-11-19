@@ -47,6 +47,10 @@ is for its own fleet size, divided per vehicle.
 - Re-measure after a change to the payment or load model, and with more vehicles per line; record
   the new reading here rather than a second record.
 
+---
+
+**Linked from 4 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

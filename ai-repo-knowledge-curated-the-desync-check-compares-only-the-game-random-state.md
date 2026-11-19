@@ -18,6 +18,10 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 - src/network/network.cpp:1292 _sync_seed_1 = _random.state[0]; the second seed is compiled only under NETWORK_SEND_DOUBLE_SEED (network.cpp:81, 1293).
 - src/network/network_client.cpp:926 and :951 receive _sync_seed_1; the second seed again only under NETWORK_SEND_DOUBLE_SEED (:920, :927, :952).
 
+---
+
+**Linked from 1 document(s):** [Deterministic lockstep](research-concepts-deterministic-lockstep)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

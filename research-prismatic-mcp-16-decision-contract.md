@@ -83,4 +83,4 @@ they are the commands `command.RenameCompany`, `command.StartStopVehicle` and
 
 ---
 
-**Linked from 4 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [OpenTTD · LLM & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)
+**Linked from 5 document(s):** [Approval gate](research-mechanisms-approval-gate) · [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [OpenTTD · LLM & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README)

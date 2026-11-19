@@ -40,7 +40,7 @@ run is reported as NOT RUN.
 
 ---
 
-**Linked from 1 document(s):** [Architecture decisions](ai-repo-adrs-README)
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Validation gate](research-mechanisms-validation-gate)
 
 
 <details><summary>Record metadata (9 fields)</summary>

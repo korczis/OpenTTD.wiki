@@ -27,3 +27,7 @@ whether that is where the branch belongs; start new work with `majordomus worktr
 `majordomus worktree migrate` rather than continuing where you are. `majordomus worktree
 guard` refuses a feature branch committed elsewhere wherever the pre-commit hook asks it;
 the policy's `enforcement` says whether it does, and `majordomus doctor` proves the wiring.
+
+---
+
+**Linked from 1 document(s):** [Majordomus supervision](research-mechanisms-majordomus-supervision)

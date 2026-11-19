@@ -52,4 +52,4 @@ milestone that plans the known cases is `planning-is-generated-from-recorded-his
 
 ---
 
-**Linked from 1 document(s):** [Workflows](ai-repo-workflows-README)
+**Linked from 2 document(s):** [Duels](research-mechanisms-duels) · [Workflows](ai-repo-workflows-README)

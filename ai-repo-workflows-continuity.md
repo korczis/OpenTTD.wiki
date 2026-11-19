@@ -37,4 +37,4 @@ close with a handover and start again at the current commit.
 
 ---
 
-**Linked from 1 document(s):** [Workflows](ai-repo-workflows-README)
+**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [Workflows](ai-repo-workflows-README)
