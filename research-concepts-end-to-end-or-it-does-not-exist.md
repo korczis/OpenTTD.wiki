@@ -14,7 +14,7 @@ is blocking. It quotes the owner's order of 2026-11-18 and requires:
 
 - **Pages are derived.** The pages are every page of every app in the one shell's registry,
   `APPS` in
-  [`tools/research/mcp-panel/static/shell.js`](https://github.com/korczis/OpenTTD/blob/8396b19dc0ccfe03671471933da9d4cdd9bcd925/tools/research/mcp-panel/static/shell.js).
+  [`tools/research/mcp-panel/static/shell.js`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-panel/static/shell.js).
   A new page is covered by the rule the moment it joins the registry.
 - **A check drives a real browser.** It launches the installed Chrome through `playwright-core`
   against a running stack and proves, for each page: the page answers, its own content renders,
@@ -23,7 +23,7 @@ is blocking. It quotes the owner's order of 2026-11-18 and requires:
   its controls.
 - **Coverage is declared where it is proven**, as a comment line in the check:
   `// e2e-covers: panel /scripts, hub /viz`.
-- **Enforced.** [`tools/research/e2e-coverage`](https://github.com/korczis/OpenTTD/blob/8396b19dc0ccfe03671471933da9d4cdd9bcd925/tools/research/e2e-coverage) fails on a
+- **Enforced.** [`tools/research/e2e-coverage`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/e2e-coverage) fails on a
   shell page no check declares, on a declaration in a file that drives no browser, and on a
   declared page the shell does not have. `tools/gate.sh change` runs it
   ([mechanism: validation gate](research-mechanisms-validation-gate)).
@@ -32,11 +32,11 @@ is blocking. It quotes the owner's order of 2026-11-18 and requires:
   and says so.
 
 The browser checks today are
-[`mcp-overview-check`](https://github.com/korczis/OpenTTD/blob/8396b19dc0ccfe03671471933da9d4cdd9bcd925/tools/research/mcp-overview-check),
-[`mcp-pages-check`](https://github.com/korczis/OpenTTD/blob/8396b19dc0ccfe03671471933da9d4cdd9bcd925/tools/research/mcp-pages-check),
-[`mcp-scripts-check`](https://github.com/korczis/OpenTTD/blob/8396b19dc0ccfe03671471933da9d4cdd9bcd925/tools/research/mcp-scripts-check),
-[`mcp-hub-page-check`](https://github.com/korczis/OpenTTD/blob/8396b19dc0ccfe03671471933da9d4cdd9bcd925/tools/research/mcp-hub-page-check) and
-[`mcp-viz-check`](https://github.com/korczis/OpenTTD/blob/8396b19dc0ccfe03671471933da9d4cdd9bcd925/tools/research/mcp-viz-check). Other `tools/research/mcp-*-check`
+[`mcp-overview-check`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-overview-check),
+[`mcp-pages-check`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-pages-check),
+[`mcp-scripts-check`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-scripts-check),
+[`mcp-hub-page-check`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-hub-page-check) and
+[`mcp-viz-check`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-viz-check). Other `tools/research/mcp-*-check`
 scripts check the API side against a live stack. For example `mcp-route-check` reads the panel's
 own `/openapi.json` and calls every read-only operation in it
 ([`research/mcp-control.md`](research-mcp-control), "Every route works").
