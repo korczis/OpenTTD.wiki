@@ -6,8 +6,8 @@ only place a part is claimed: a part without a passing check there is not built.
 
 ## What exists before this milestone
 
-The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/OpenTTD/blob/799f5927fa1a4de8472f5180ced4e09f65657e7c/tools/research/mcp-panel/static/scripts.js),
-[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/799f5927fa1a4de8472f5180ced4e09f65657e7c/tools/research/mcp-rhai/src/panel_scripts.rs)) already has:
+The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/OpenTTD/blob/0b0c3317697e55b7ebc3320e66293e3630641fd0/tools/research/mcp-panel/static/scripts.js),
+[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/0b0c3317697e55b7ebc3320e66293e3630641fd0/tools/research/mcp-rhai/src/panel_scripts.rs)) already has:
 
 - a library of every script with its header comment, imports and importers;
 - a hand-written editor with its own tokenizer, line numbers, an outline and a live parse check;
@@ -15,7 +15,7 @@ The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/O
   reloads when its file or a library it imports changes.
 
 Scripts run in the panel's own process, in the engine `mcp-rhai` builds
-([`src/main.rs`](https://github.com/korczis/OpenTTD/blob/799f5927fa1a4de8472f5180ced4e09f65657e7c/tools/research/mcp-rhai/src/main.rs) `host`), with one function per MCP tool,
+([`src/main.rs`](https://github.com/korczis/OpenTTD/blob/0b0c3317697e55b7ebc3320e66293e3630641fd0/tools/research/mcp-rhai/src/main.rs) `host`), with one function per MCP tool,
 console command and OpenAPI operation derived at start ([mechanism](research-mechanisms-rhai-scripting)).
 
 ## What the milestone adds
@@ -61,7 +61,7 @@ flowchart LR
 | I0090 | **done**: `src/rhai_debug.rs` on rhai's debugging interface; `POST /api/rhai/debug`, `GET /api/rhai/debug`, `POST /api/rhai/debug/command`; a breakpoint gutter, the paused line highlighted, Continue/Step/Over/Out/Stop and F5/F10/F11 keys, the scope and the call stack on the page; `cargo test` 153/153 (7 new: breakpoint, into, out, over, stop, breakpoints changed while paused, run-through); live: `mcp-scripts-check` 29/29 (gutter click, pause at line 6, highlight, scope `x = 1`, Step into `add`, Continue to the end), `mcp-route-check` 841 passed 0 failed |
 | I0091 | **done**: `src/rhai_shared.rs`, `GET/POST /api/rhai/shared`, `POST /api/rhai/shared/delete`, Rhai `shared_get`, `shared_entry`, `shared_set`, `shared_cas`, `shared_delete`, `shared_keys`; the Scripts page's live Shared memory table; `cargo test` 146/146 (7 new, among them 8 threads × 50 compare-and-swap increments losing none); live: `mcp-scripts-check` 23/23, `mcp-route-check` 838 passed 0 failed, every write a `rhai.shared` event in the DuckDB store; not a session console (deferred: a script runs once or as a service, see I0090) |
 | I0092 | **done for this repository**: `src/prismatic.rs` and the `prismatic_*` Rhai functions over what prismatic_api serves (the decision, MCP tools and exec, the `blackboard.*` tools); 100% line coverage (272/272, `cargo llvm-cov`), enforced by `tools/gate.sh change` (proven to fail at 272 of 275); contract tests on a fixture server 10/10 (refusals, timeouts, a silent server, off-contract answers, tokens never in a URL or an error); `tools/research/prismatic-rhai-check` against a live prismatic_api `NOT RUN` (nothing answers on 4004), against a fixture 6/6. Not done: the new loopback routes in prismatic-platform for Axon/EXLA inference and `prismatic_blackboard` (owner's answer 5: that repository's own task) |
-| I0093 | planned |
+| I0093 | **done**: this page, the README's Rhai section and the indexes describe what is built; `tools/surfaces/surfaces check` 0 findings, the site builds every page (515) and `diagrams-check` renders 45/45; `origin/master` holds the milestone (799f5927fa) |
 
 ## What Prismatic offers over HTTP today
 
