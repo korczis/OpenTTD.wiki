@@ -6,10 +6,10 @@ each line paying afterwards. The parts:
 - the bot (PrismaticAI, [`tools/research/prismatic-ai/`](tools-research-prismatic-ai-README))
   builds the line;
 - the Rhai steward
-  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/c16fb03951597b3ee313d2fe6d7f5cda32ea86c7/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
+  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/46b6ff96a9224db436857bc563d90720a6455da4/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
   line should run;
 - the Rhai monitor
-  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/c16fb03951597b3ee313d2fe6d7f5cda32ea86c7/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
+  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/46b6ff96a9224db436857bc563d90720a6455da4/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
   wrong to the Majordomus board;
 - the panel's Scripts page edits and runs these scripts, and reloads a running script when its
   file changes.
@@ -151,9 +151,9 @@ Every agent session sees the post in `majordomus_blackboard` and `majordomus_pee
 ## The Scripts page: an editor, services and hot reload
 
 The panel serves `/scripts` and `/scripts/<name>`
-([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/c16fb03951597b3ee313d2fe6d7f5cda32ea86c7/tools/research/mcp-panel/static/scripts.html),
-[`scripts.js`](https://github.com/korczis/OpenTTD/blob/c16fb03951597b3ee313d2fe6d7f5cda32ea86c7/tools/research/mcp-panel/static/scripts.js),
-[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/c16fb03951597b3ee313d2fe6d7f5cda32ea86c7/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
+([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/46b6ff96a9224db436857bc563d90720a6455da4/tools/research/mcp-panel/static/scripts.html),
+[`scripts.js`](https://github.com/korczis/OpenTTD/blob/46b6ff96a9224db436857bc563d90720a6455da4/tools/research/mcp-panel/static/scripts.js),
+[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/46b6ff96a9224db436857bc563d90720a6455da4/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
 the panel's one shell.
 
 - **Library.** Every `.rhai` file of `$MCP_RHAI_PATH` (default `tools/research/mcp-panel/rhai`),
