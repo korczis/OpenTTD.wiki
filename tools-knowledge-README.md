@@ -59,3 +59,7 @@ statement becomes a record only after a worker verified it (skill `consult-an-ex
 Tests: `python3 -m unittest tools/knowledge/test_consult.py` (a stub provider; no network) and
 `tools/knowledge/test_focused_context.py` (end to end against this repository: every subsystem map
 attaches to the files it tracks, and its citations resolve).
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
