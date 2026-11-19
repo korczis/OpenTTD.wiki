@@ -55,12 +55,12 @@ sequenceDiagram
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-panel/rhai/rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/17cf96039a050eb21f3afa13dc00b0901d7a2afa/tools/research/mcp-panel/rhai/rail_lib.rhai) | pure functions: records, lines, targets, choices, renewals, problems |
-| [`tools/research/mcp-panel/rhai/rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/17cf96039a050eb21f3afa13dc00b0901d7a2afa/tools/research/mcp-panel/rhai/rail_steward.rhai) | the steward's round |
-| [`tools/research/mcp-panel/rhai/rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/17cf96039a050eb21f3afa13dc00b0901d7a2afa/tools/research/mcp-panel/rhai/rail_monitor.rhai) | the monitor's round |
-| [`tools/research/prismatic-ai/PrismaticAI/lines.nut`](https://github.com/korczis/OpenTTD/blob/17cf96039a050eb21f3afa13dc00b0901d7a2afa/tools/research/prismatic-ai/PrismaticAI/lines.nut) | the bot side: records and `ReconcileLines` |
-| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/17cf96039a050eb21f3afa13dc00b0901d7a2afa/tools/research/mcp-rhai/src/board.rs) | the board client behind `board_post` |
-| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/17cf96039a050eb21f3afa13dc00b0901d7a2afa/tools/research/mcp-rhai/src/panel_scripts.rs) | services and hot reload |
+| [`tools/research/mcp-panel/rhai/rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/706c4fc97f516deab4845b1d65d4440b52263363/tools/research/mcp-panel/rhai/rail_lib.rhai) | pure functions: records, lines, targets, choices, renewals, problems |
+| [`tools/research/mcp-panel/rhai/rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/706c4fc97f516deab4845b1d65d4440b52263363/tools/research/mcp-panel/rhai/rail_steward.rhai) | the steward's round |
+| [`tools/research/mcp-panel/rhai/rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/706c4fc97f516deab4845b1d65d4440b52263363/tools/research/mcp-panel/rhai/rail_monitor.rhai) | the monitor's round |
+| [`tools/research/prismatic-ai/PrismaticAI/lines.nut`](https://github.com/korczis/OpenTTD/blob/706c4fc97f516deab4845b1d65d4440b52263363/tools/research/prismatic-ai/PrismaticAI/lines.nut) | the bot side: records and `ReconcileLines` |
+| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/706c4fc97f516deab4845b1d65d4440b52263363/tools/research/mcp-rhai/src/board.rs) | the board client behind `board_post` |
+| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/706c4fc97f516deab4845b1d65d4440b52263363/tools/research/mcp-rhai/src/panel_scripts.rs) | services and hot reload |
 
 ## How it is tested
 
@@ -68,7 +68,7 @@ sequenceDiagram
   fixtures (records, targets, choices within a budget, renewals, the monitor's ranking).
 - `tools/research/mcp-scripts-check` drives the Scripts page that runs them.
 - Duels on seed 4242 with the new geometry and with line targets are recorded in
-  [`research/results/`](https://github.com/korczis/OpenTTD/tree/17cf96039a050eb21f3afa13dc00b0901d7a2afa/research/results) and read in [`../rail-steward.md`](research-rail-steward)
+  [`research/results/`](https://github.com/korczis/OpenTTD/tree/706c4fc97f516deab4845b1d65d4440b52263363/research/results) and read in [`../rail-steward.md`](research-rail-steward)
   ("What was checked"), which also says what is still to run: a held-start A/B against the earlier
   geometry.
 
