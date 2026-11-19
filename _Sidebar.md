@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (131)</summary>
+<details><summary><b>research</b> (132)</summary>
 
 - [Research / validation layer](research-README)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
@@ -111,6 +111,7 @@
 - [MCP Spec Compliance Matrix (stable 2025-11-25)](research-prismatic-mcp-spec-compliance-matrix)
 - [Rail lines that pay: geometry, a steward and a monitor](research-rail-steward)
 - [A real game: a real opponent, over the real internet](research-real-game)
+- [Real-world scenarios: a place as an OpenTTD map](research-real-world-scenario)
 - [A/B: the planner's air pair vs no planner (seed 22311, 12 months)](research-results-ab-20261116T014214-seed22311)
 - [A/B: the planner's air pair vs no planner (seed 27377, 12 months)](research-results-ab-20261116T021622-seed27377)
 - [A/B: the planner's air pair vs no planner (seed 12189, 12 months)](research-results-ab-20261116T032858-seed12189)
