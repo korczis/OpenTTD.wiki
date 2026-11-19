@@ -449,6 +449,14 @@ step waits any more the panel publishes `plan.directive_outcome` (`inputs.live.d
 the `plan.directive`). A denied approval leaves no decision record, so a directive with no verdict
 after an hour is closed as `expired`, never as applied.
 
+`POST /api/decision/pull {url, key}` with an idempotency `key` (1-128 letters, digits and `_ . : -`)
+runs once per key (research/agent-loop.md step 3): its first completed answer is kept for a day,
+and a repeat answers it again with `replayed: true`, applying nothing and publishing no second
+`plan.directive`; a repeat while it still runs is refused (409). A transient answer (501, 502:
+nothing was decided or applied) is not kept, so a retry runs anew. The key is recorded as
+`inputs.live.key` of the directive's `plan.directive`. Without a key every pull runs; a repeated
+identical setting still meets the game's own approval, which reuses the pending request.
+
 `GET /api/bus` answers its `kinds` also while the bus tap is down: 200, `endpoint` null and `error`
 saying why.
 
@@ -1315,7 +1323,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/d5b0ded2bc7bccf4e00465cfe68006b5e0fc6944/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/f10b6c05078fa36ae2b28fbf03bc232e4b738c2d/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
