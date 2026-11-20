@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (259)</summary>
+<details><summary><b>research</b> (261)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -234,6 +234,8 @@
 - [battle-20261120T030832-0490dbe4](research-results-battle-20261120T030832-0490dbe4)
 - [battle-20261120T031914-84db6585](research-results-battle-20261120T031914-84db6585)
 - [battle-20261120T033154-d950e586](research-results-battle-20261120T033154-d950e586)
+- [battle-20261120T034356-c4a14a38](research-results-battle-20261120T034356-c4a14a38)
+- [battle-20261120T035451-1d3052e4](research-results-battle-20261120T035451-1d3052e4)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
