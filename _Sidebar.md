@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (323)</summary>
+<details><summary><b>research</b> (333)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -298,6 +298,16 @@
 - [battle-20261120T151611-3466e2f0](research-results-battle-20261120T151611-3466e2f0)
 - [battle-20261120T152558-3198f440](research-results-battle-20261120T152558-3198f440)
 - [battle-20261120T153542-7fcdd213](research-results-battle-20261120T153542-7fcdd213)
+- [battle-20261120T154856-81da57f4](research-results-battle-20261120T154856-81da57f4)
+- [battle-20261120T155949-9e6f95e1](research-results-battle-20261120T155949-9e6f95e1)
+- [battle-20261120T161043-c00449e7](research-results-battle-20261120T161043-c00449e7)
+- [battle-20261120T161953-a671ae2e](research-results-battle-20261120T161953-a671ae2e)
+- [battle-20261120T162931-35cd73aa](research-results-battle-20261120T162931-35cd73aa)
+- [battle-20261120T164305-3aab43e0](research-results-battle-20261120T164305-3aab43e0)
+- [battle-20261120T165230-720469c5](research-results-battle-20261120T165230-720469c5)
+- [battle-20261120T170219-be00f066](research-results-battle-20261120T170219-be00f066)
+- [battle-20261120T171242-355194e4](research-results-battle-20261120T171242-355194e4)
+- [battle-20261120T172301-1a43fb5a](research-results-battle-20261120T172301-1a43fb5a)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
