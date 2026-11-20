@@ -47,7 +47,7 @@ flowchart TB
   `project/` (intents, milestones, issues `I00NN.yaml` with scope, acceptance criteria and the
   validation that proves them). `.ai/local/` is the checkout's own state, ignored by git and never
   read as policy. Discovery starts from [`.ai/README.md`](ai-README) and
-  [`.ai/manifest.yaml`](https://github.com/korczis/OpenTTD/blob/ae007fb746250baded716f08a9bbcb7a2eedda75/.ai/manifest.yaml).
+  [`.ai/manifest.yaml`](https://github.com/korczis/OpenTTD/blob/760be44d6b5263f6bfcc453ad387bef4cf721e45/.ai/manifest.yaml).
 - **Tasks.** `majordomus start "<task>" --scope <paths>`, then `check`, then `finish --outcome
   completed --verify-command "<cmd>"`. `check` and `finish` fail on a touched file outside the
   scope ([`task-lifecycle.md`](ai-repo-workflows-task-lifecycle),
@@ -76,15 +76,15 @@ flowchart TB
 | File | What it holds |
 |---|---|
 | [`.ai/README.md`](ai-README) | the layer's protocol: ownership, discovery, scoped context |
-| [`.ai/manifest.yaml`](https://github.com/korczis/OpenTTD/blob/ae007fb746250baded716f08a9bbcb7a2eedda75/.ai/manifest.yaml) | the section registry |
-| [`.ai/repo/policy.yaml`](https://github.com/korczis/OpenTTD/blob/ae007fb746250baded716f08a9bbcb7a2eedda75/.ai/repo/policy.yaml) | profiles, enforcement hooks, projections |
+| [`.ai/manifest.yaml`](https://github.com/korczis/OpenTTD/blob/760be44d6b5263f6bfcc453ad387bef4cf721e45/.ai/manifest.yaml) | the section registry |
+| [`.ai/repo/policy.yaml`](https://github.com/korczis/OpenTTD/blob/760be44d6b5263f6bfcc453ad387bef4cf721e45/.ai/repo/policy.yaml) | profiles, enforcement hooks, projections |
 | [`.ai/repo/rules/project/`](ai-repo-rules-project-README) | this fork's rules |
 | [`.ai/repo/project/`](ai-repo-project-README) | intents, milestones, issues, gaps, critiques |
 | [`.ai/repo/workflows/`](ai-repo-workflows-README) | task lifecycle, continuity, plan, research experiment |
 | [`.ai/repo/features/supervised-ai-layer.md`](ai-repo-features-supervised-ai-layer) | the feature record of this layer |
-| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/ae007fb746250baded716f08a9bbcb7a2eedda75/tools/research/mcp-rhai/src/board.rs) | the board client the game tools use |
-| [`tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs`](https://github.com/korczis/OpenTTD/blob/ae007fb746250baded716f08a9bbcb7a2eedda75/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) | the bus digest on the board |
-| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/ae007fb746250baded716f08a9bbcb7a2eedda75/tools/research/mcp-e2e) | sets `PRISMATIC_MCP_SUPERVISOR` |
+| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/760be44d6b5263f6bfcc453ad387bef4cf721e45/tools/research/mcp-rhai/src/board.rs) | the board client the game tools use |
+| [`tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs`](https://github.com/korczis/OpenTTD/blob/760be44d6b5263f6bfcc453ad387bef4cf721e45/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) | the bus digest on the board |
+| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/760be44d6b5263f6bfcc453ad387bef4cf721e45/tools/research/mcp-e2e) | sets `PRISMATIC_MCP_SUPERVISOR` |
 
 ## How it is tested
 
