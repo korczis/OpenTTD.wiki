@@ -63,14 +63,14 @@ the Majordomus blackboard"). The feature record is
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/panel_events.rs`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-rhai/src/panel_events.rs) | `KINDS`, the `plan` payload, the external-kind check |
-| [`tools/research/mcp-rhai/src/panel_store.rs`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-rhai/src/panel_store.rs) | the panel's tap and its read routes |
-| [`tools/research/mcp-rhai/src/bus_sinks.rs`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-rhai/src/bus_sinks.rs) | the ZeroMQ and DuckDB sinks, the read-only guard |
-| [`tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs) | a SUB client that prints envelopes |
-| [`tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) | the digest to the Majordomus board |
-| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-rhai/src/board.rs) | the board client it shares with Rhai's `board_post` |
-| [`tools/research/mcp-rhai/build.rs`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-rhai/build.rs) | finds libduckdb, stamps the git revision |
-| [`tools/research/mcp-panel/static/data.html`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-panel/static/data.html), [`data.js`](https://github.com/korczis/OpenTTD/blob/b031f713653526b9dd519ab45ea9ef74a308e14c/tools/research/mcp-panel/static/data.js) | the Data page: a query, its rows, a chart |
+| [`tools/research/mcp-rhai/src/panel_events.rs`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-rhai/src/panel_events.rs) | `KINDS`, the `plan` payload, the external-kind check |
+| [`tools/research/mcp-rhai/src/panel_store.rs`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-rhai/src/panel_store.rs) | the panel's tap and its read routes |
+| [`tools/research/mcp-rhai/src/bus_sinks.rs`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-rhai/src/bus_sinks.rs) | the ZeroMQ and DuckDB sinks, the read-only guard |
+| [`tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs) | a SUB client that prints envelopes |
+| [`tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) | the digest to the Majordomus board |
+| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-rhai/src/board.rs) | the board client it shares with Rhai's `board_post` |
+| [`tools/research/mcp-rhai/build.rs`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-rhai/build.rs) | finds libduckdb, stamps the git revision |
+| [`tools/research/mcp-panel/static/data.html`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-panel/static/data.html), [`data.js`](https://github.com/korczis/OpenTTD/blob/a7416470de5e76864bf868553815fbfd98ab0f46/tools/research/mcp-panel/static/data.js) | the Data page: a query, its rows, a chart |
 
 ## How it is tested
 
