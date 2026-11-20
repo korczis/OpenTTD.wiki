@@ -17,10 +17,10 @@ that would change the game goes through a two-phase approval
    `approval_id`.
 2. **The approval binds to the exact arguments.** The server stores the tool and its serialized
    arguments (`canonical_args` in
-   [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/f28085168b491847782f6ae4f57fd0abff066c91/src/prismatic_mcp/prismatic_mcp_server.cpp)
-   and [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/f28085168b491847782f6ae4f57fd0abff066c91/src/prismatic_mcp/prismatic_mcp.h)). The pure
+   [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/1b22ecda44f52891023289077dd8b032c25fde2b/src/prismatic_mcp/prismatic_mcp_server.cpp)
+   and [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/1b22ecda44f52891023289077dd8b032c25fde2b/src/prismatic_mcp/prismatic_mcp.h)). The pure
    classifier `ClassifySubmit` in
-   [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/f28085168b491847782f6ae4f57fd0abff066c91/src/prismatic_mcp/prismatic_mcp_detail.h)
+   [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/1b22ecda44f52891023289077dd8b032c25fde2b/src/prismatic_mcp/prismatic_mcp_detail.h)
    executes a submission only when an approved, unexpired, unconsumed approval holds the same
    arguments. An approval is used once (state `Consumed`), and it expires after a fixed number of
    ticks (`APPROVAL_TTL_TICKS`).
@@ -30,7 +30,7 @@ that would change the game goes through a two-phase approval
    deliberately no bulk approval in this build.
 4. **The same call is resubmitted.** The panel keeps each pending call with its arguments and,
    after the approval, sends the identical call again
-   (`approve` in [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/f28085168b491847782f6ae4f57fd0abff066c91/tools/research/mcp-rhai/src/panel.rs)).
+   (`approve` in [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/1b22ecda44f52891023289077dd8b032c25fde2b/tools/research/mcp-rhai/src/panel.rs)).
 5. **The effect is checked.** Each decision gets a provenance record: decision, approval,
    command, then a verdict. `VERIFIED_FAILURE` means a command failed. `VERIFIED_SUCCESS` means
    it succeeded and, where the tool defines a check, the intended effect was observed in the game
@@ -51,7 +51,7 @@ The same pattern appears in other places:
 - The Rhai rail steward hands each line target to the bot through `openttd.ai.set_setting`, so
   every target waits for approval
   ([`research/rail-steward.md`](research-rail-steward), step 5).
-- The ask relay ([`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/f28085168b491847782f6ae4f57fd0abff066c91/tools/research/mcp-panel/rhai/ask_relay.rhai)) carries
+- The ask relay ([`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/1b22ecda44f52891023289077dd8b032c25fde2b/tools/research/mcp-panel/rhai/ask_relay.rhai)) carries
   out a sentence typed in the game by sending the planner's settings to the bot. Its header says it
   approves nothing; the answer names the approvals now waiting.
 - The person-like player asks a yes/no question in the game's own dialog before it starts and
