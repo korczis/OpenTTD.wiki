@@ -18,8 +18,8 @@ state. The steward joins these records with `openttd://vehicles`, `openttd://sta
 nothing (`rail_lib.rhai`).
 
 **The decider.** The Rhai steward
-[`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/63fdcc65735bcfffeb3d8dd922510449b629b1a4/tools/research/mcp-panel/rhai/rail_steward.rhai), with the logic in
-[`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/63fdcc65735bcfffeb3d8dd922510449b629b1a4/tools/research/mcp-panel/rhai/rail_lib.rhai) (`target`, thresholds in
+[`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/7a925f73d1566769e5cd197bf9d38e3450b665ee/tools/research/mcp-panel/rhai/rail_steward.rhai), with the logic in
+[`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/7a925f73d1566769e5cd197bf9d38e3450b665ee/tools/research/mcp-panel/rhai/rail_lib.rhai) (`target`, thresholds in
 `policy()`), decides per line:
 
 - close a line that lost money last year and again this year, once its oldest train is old enough
@@ -37,8 +37,8 @@ owner's approval unless the owner switched auto-approve on
 
 **The reconciler.** The bot, PrismaticAI
 ([mechanism: PrismaticAI](research-mechanisms-prismatic-ai)), calls `ReconcileLines` in
-[`lines.nut`](https://github.com/korczis/OpenTTD/blob/63fdcc65735bcfffeb3d8dd922510449b629b1a4/tools/research/prismatic-ai/PrismaticAI/lines.nut) on every heartbeat
-(from [`main.nut`](https://github.com/korczis/OpenTTD/blob/63fdcc65735bcfffeb3d8dd922510449b629b1a4/tools/research/prismatic-ai/PrismaticAI/main.nut)):
+[`lines.nut`](https://github.com/korczis/OpenTTD/blob/7a925f73d1566769e5cd197bf9d38e3450b665ee/tools/research/prismatic-ai/PrismaticAI/lines.nut) on every heartbeat
+(from [`main.nut`](https://github.com/korczis/OpenTTD/blob/7a925f73d1566769e5cd197bf9d38e3450b665ee/tools/research/prismatic-ai/PrismaticAI/main.nut)):
 
 - a train with a different wagon count is sent to the depot, resized there and started again;
 - a missing train is cloned with shared orders;
@@ -53,7 +53,7 @@ A target is capped by what the line can hold (`wagons_fit`). The rail-steward pa
 where a target above that cap was capped and caused no resizing loop.
 
 **A separate observer.** The Rhai monitor
-[`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/63fdcc65735bcfffeb3d8dd922510449b629b1a4/tools/research/mcp-panel/rhai/rail_monitor.rhai) does not decide or
+[`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/7a925f73d1566769e5cd197bf9d38e3450b665ee/tools/research/mcp-panel/rhai/rail_monitor.rhai) does not decide or
 act. It reports what is wrong (crashed, lost, unserved, warnings, broken down, stopped, old) to the
 Majordomus board ([Agents and supervision](research-concepts-agents-and-supervision)).
 
