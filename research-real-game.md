@@ -99,14 +99,14 @@ is a fair one.
 |---|---|---|
 | The bot builds rail trains can run, two-platform termini, line targets | duels on seed 4242, the line-close duel ([`rail-steward.md`](research-rail-steward)) | proven on loopback |
 | The new geometry earns more than the old one | held-start A/B on seeds 4242, 31337 and 20208: +25%, +48%, +78% at 24 months | proven on loopback, against the same AI, not a person |
-| The bot against another AI in one game | `tools/research/mcp-duel --opponent <AI>` | proven on loopback (duel records in [`results/`](https://github.com/korczis/OpenTTD/tree/76090a768b3aec01f7396b81a989105aef1bad72/research/results)) |
+| The bot against another AI in one game | `tools/research/mcp-duel --opponent <AI>` | proven on loopback (duel records in [`results/`](https://github.com/korczis/OpenTTD/tree/f51e9014dab511c678fd52190d44a9eef808b0ac/research/results)) |
 | A human-style client playing through the UI | [`mcp-human.md`](research-mcp-human) | proven on loopback |
 | Every web UI page in a real browser | `tools/research/e2e-coverage --run` (rule `project.web-ui-is-covered-end-to-end`) | proven on loopback |
 | A remote human joining over the internet | none yet | **NOT RUN**: needs a second machine and a person |
 | An invite-only game through the coordinator | none yet | **NOT RUN** |
 
 A NOT RUN row is not a claim (rule `project.never-report-unrun-validation-as-pass`). The first real
-game is also the first run of those rows, and its record belongs in [`results/`](https://github.com/korczis/OpenTTD/tree/76090a768b3aec01f7396b81a989105aef1bad72/research/results) like
+game is also the first run of those rows, and its record belongs in [`results/`](https://github.com/korczis/OpenTTD/tree/f51e9014dab511c678fd52190d44a9eef808b0ac/research/results) like
 any duel.
 
 ## Related
