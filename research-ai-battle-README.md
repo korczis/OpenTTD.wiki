@@ -22,30 +22,30 @@ The table below is derived from the newest record under `research/results/battle
 is stale.
 
 <!-- battle:begin -->
-<!-- derived from research/results/battle-20261120T115744-7b50c7c1.json by `battle.py report`; `battle.py check` fails when it is stale -->
-Latest record: [`battle-20261120T115744-7b50c7c1`](research-results-battle-20261120T115744-7b50c7c1) (0/1 replays identical).
+<!-- derived from research/results/battle-20261120T134525-b8b04ae2.json by `battle.py report`; `battle.py check` fails when it is stale -->
+Latest record: [`battle-20261120T134525-b8b04ae2`](research-results-battle-20261120T134525-b8b04ae2) (1/1 replays identical).
 
-- Edition `7b50c7c1499efbbc`: PrismaticAI and referee at `2cab9e0314edf484880fedf08e9fc11d63d5357c`, base set `opengfx-8.0.tar`
+- Edition `b8b04ae2e4160a32`: PrismaticAI and referee at `2cab9e0314edf484880fedf08e9fc11d63d5357c`, base set `opengfx-8.0.tar`
 - 20-year free-for-all from 1960, map 256x256 temperate, breakdowns 1
 - 42 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261120-master-m17653b726e), `mbp2` (20261119-master-gdf1e05e7d8)
-- Replays: 0 of 1 identical to their original on another arena
+- Replays: 1 of 1 identical to their original on another arena
 
 | # | Contestant | Played | Wins | Points | Points/match | Avg rank | Avg final value | Squirrel errors | Matches with anomalies |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | AAAHogEx | 42 | 42 | 168 | 4.0 | 1.0 | 100.4 M | 0 | 0 |
-| 2 | PrismaticAI | 7 | 0 | 21 | 3.0 | 2.0 | 19.5 M | 0 | 2 |
-| 3 | PrismaticAI pre-elite | 8 | 0 | 24 | 3.0 | 2.0 | 17.2 M | 0 | 0 |
-| 4 | PrismaticAI GA g138.brainSafe | 7 | 0 | 21 | 3.0 | 2.0 | 15.7 M | 0 | 2 |
-| 5 | PrismaticAI GA g138.3 | 6 | 0 | 18 | 3.0 | 2.0 | 14.7 M | 0 | 1 |
-| 6 | PrismaticAI GA g138.0 | 7 | 0 | 21 | 3.0 | 2.0 | 14.3 M | 0 | 2 |
-| 7 | PrismaticAI GA g138.brainExplore | 7 | 0 | 21 | 3.0 | 2.0 | 12.4 M | 0 | 6 |
-| 8 | AdmiralAI | 42 | 0 | 83 | 1.976 | 3.02 | 5.8 M | 0 | 2 |
-| 9 | LuDiAI AfterFix | 42 | 0 | 40 | 0.952 | 4.05 | 1.9 M | 0 | 0 |
-| 10 | CivilAI | 42 | 0 | 3 | 0.071 | 4.93 | 618.3 k | 3645 | 12 |
+| 1 | AAAHogEx | 42 | 42 | 168 | 4.0 | 1.0 | 101.5 M | 0 | 0 |
+| 2 | PrismaticAI | 6 | 0 | 18 | 3.0 | 2.0 | 17.5 M | 0 | 2 |
+| 3 | PrismaticAI GA g145.brainExplore | 8 | 0 | 23 | 2.875 | 2.12 | 11.3 M | 0 | 0 |
+| 4 | PrismaticAI GA g145.brainSafe | 8 | 0 | 23 | 2.875 | 2.12 | 11.1 M | 0 | 2 |
+| 5 | PrismaticAI pre-elite | 7 | 0 | 20 | 2.857 | 2.14 | 17.1 M | 0 | 0 |
+| 6 | PrismaticAI GA g145.0 | 7 | 0 | 18 | 2.571 | 2.43 | 11.8 M | 0 | 0 |
+| 7 | AdmiralAI | 42 | 0 | 92 | 2.19 | 2.81 | 7.6 M | 0 | 0 |
+| 8 | PrismaticAI GA g145.3 | 6 | 0 | 11 | 1.833 | 3.17 | 3.5 M | 0 | 0 |
+| 9 | LuDiAI AfterFix | 42 | 0 | 32 | 0.762 | 4.24 | 1.5 M | 0 | 2 |
+| 10 | CivilAI | 42 | 0 | 15 | 0.357 | 4.64 | 883.8 k | 0 | 11 |
 
 | Seed | Original | Replay | Arenas | Identical |
 |---|---|---|---|---|
-| 99970183 | m-0012 | m-0056 | imac / mbp | NO |
+| 289036769 | m-0001 | m-0048 | mbp / mbp2 | yes |
 <!-- battle:end -->
 
 ## How it fits together

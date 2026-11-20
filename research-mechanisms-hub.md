@@ -60,13 +60,13 @@ The full method list and limits are in [`../mcp-hub.md`](research-mcp-hub).
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/bin/mcp-hub.rs`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-rhai/src/bin/mcp-hub.rs) | the binary, its HTTP and WebSocket server, its tests |
-| [`tools/research/mcp-rhai/src/hub.rs`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-rhai/src/hub.rs) | discovery, derived operations, events, audit, `State::raise` |
-| [`tools/research/mcp-rhai/src/hub_graphql.rs`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-rhai/src/hub_graphql.rs) | the GraphQL subset derived from the method table |
-| [`tools/research/mcp-rhai/src/hub_algoglyph.rs`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-rhai/src/hub_algoglyph.rs) | AlgoGlyph kernels as hub methods |
-| [`tools/research/mcp-rhai/src/bus_sinks.rs`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-rhai/src/bus_sinks.rs) | the ZeroMQ and DuckDB sinks it shares with the panel |
-| [`tools/research/mcp-panel/static/hub.html`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-panel/static/hub.html), [`components.js`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-panel/static/components.js) | the hub page and its components (`HubClient`, `catalogueView`, `eventsView`, ...) |
-| [`tools/research/mcp-panel/static/viz.html`](https://github.com/korczis/OpenTTD/blob/c0049b2a292b0a531cd6fc63eeb1f0e5d99fd8c3/tools/research/mcp-panel/static/viz.html) | the World view served by the hub ([`../mcp-viz.md`](research-mcp-viz)) |
+| [`tools/research/mcp-rhai/src/bin/mcp-hub.rs`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-rhai/src/bin/mcp-hub.rs) | the binary, its HTTP and WebSocket server, its tests |
+| [`tools/research/mcp-rhai/src/hub.rs`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-rhai/src/hub.rs) | discovery, derived operations, events, audit, `State::raise` |
+| [`tools/research/mcp-rhai/src/hub_graphql.rs`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-rhai/src/hub_graphql.rs) | the GraphQL subset derived from the method table |
+| [`tools/research/mcp-rhai/src/hub_algoglyph.rs`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-rhai/src/hub_algoglyph.rs) | AlgoGlyph kernels as hub methods |
+| [`tools/research/mcp-rhai/src/bus_sinks.rs`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-rhai/src/bus_sinks.rs) | the ZeroMQ and DuckDB sinks it shares with the panel |
+| [`tools/research/mcp-panel/static/hub.html`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-panel/static/hub.html), [`components.js`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-panel/static/components.js) | the hub page and its components (`HubClient`, `catalogueView`, `eventsView`, ...) |
+| [`tools/research/mcp-panel/static/viz.html`](https://github.com/korczis/OpenTTD/blob/2b32ecb6f1049e718e513efb309e963aa0a5205c/tools/research/mcp-panel/static/viz.html) | the World view served by the hub ([`../mcp-viz.md`](research-mcp-viz)) |
 
 ## How it is tested
 
