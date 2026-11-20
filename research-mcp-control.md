@@ -463,7 +463,8 @@ identical setting still meets the game's own approval, which reuses the pending 
 
 `GET /api/evidence?q=<question>&k=<1-20>` answers passages of this repository at `HEAD` that bear on
 the question (research/agent-loop.md step 5): each with `path`, `lines`, `class` (implementation,
-test, policy, design, knowledge, plan, configuration, documentation, candidate, record), `commit`,
+test, policy, design, knowledge, plan, configuration, documentation, candidate, record), `repository`
+(the `origin` remote without user or password), `commit`,
 `file_digest` and `freshness` against the file now (`current`, with `now_lines` when it moved;
 `stale`; `deleted`), and `status` `answered` or `insufficient evidence` when no passage covers half
 of the question's terms. `q` missing answers 400. The CLI `mcp-evidence` answers the same and scores
@@ -1335,7 +1336,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/d6ffcd36095a660955cfe83d470500f1d9dd0f34/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/0e3e3667c46498d8993dae310bfcf3bb6f5c381c/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
