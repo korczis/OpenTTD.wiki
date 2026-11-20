@@ -2,7 +2,7 @@
 
 A base graphics set that recuts every OpenGFX sprite as a red-black linocut in the owner's SIG
 NIHL style, 32bpp at 1x, 2x and 4x zoom, seamless across tiles, with Kenney's CC0 models
-replacing original assets. Issue [I0079](https://github.com/korczis/OpenTTD/blob/9197004b1c5d8f774df49528e59b475ca8e849ed/.ai/repo/project/issues/I0079.yaml); tool and
+replacing original assets. Issue [I0079](https://github.com/korczis/OpenTTD/blob/11eb50bb40312c7155456fa1bf885a9abd444c73/.ai/repo/project/issues/I0079.yaml); tool and
 method in [`tools/research/noirgfx/`](tools-research-noirgfx-README).
 
 The owner asked for every tile in their dark-noir style (strict black / cream / signal red, sharp
@@ -11,13 +11,13 @@ most of the original assets. NoirGFX is a base graphics set built from the OpenG
 every sprite keeps its number, size and offsets and gains 32bpp alternatives at 1x, 2x and 4x.
 Trees are rendered from Kenney models; everything else is restyled from OpenGFX for now.
 
-![In-game, title game, 4x zoom](https://raw.githubusercontent.com/korczis/OpenTTD/9197004b1c5d8f774df49528e59b475ca8e849ed/research/noirgfx/ingame-title-4x.png)
+![In-game, title game, 4x zoom](https://raw.githubusercontent.com/korczis/OpenTTD/11eb50bb40312c7155456fa1bf885a9abd444c73/research/noirgfx/ingame-title-4x.png)
 
 *OpenTTD (this fork's master build) running NoirGFX, title game, `screenshot big` (4x).*
 
 | Ground, rail, road and water (offline preview, 4x) | Kenney trees through the renderer (4x) |
 |---|---|
-| ![ground](https://raw.githubusercontent.com/korczis/OpenTTD/9197004b1c5d8f774df49528e59b475ca8e849ed/research/noirgfx/preview-ground-4x.png) | ![trees](https://raw.githubusercontent.com/korczis/OpenTTD/9197004b1c5d8f774df49528e59b475ca8e849ed/research/noirgfx/preview-kenney-trees-4x.png) |
+| ![ground](https://raw.githubusercontent.com/korczis/OpenTTD/11eb50bb40312c7155456fa1bf885a9abd444c73/research/noirgfx/preview-ground-4x.png) | ![trees](https://raw.githubusercontent.com/korczis/OpenTTD/11eb50bb40312c7155456fa1bf885a9abd444c73/research/noirgfx/preview-kenney-trees-4x.png) |
 
 ## What was built
 
@@ -43,7 +43,7 @@ Trees are rendered from Kenney models; everything else is restyled from OpenGFX 
 | OpenTTD loads the set | `dbg: [grf:1] Using the NoirGFX base graphics set`, blitter `32bpp-anim` |
 | Not the default, still selectable | fresh config, OpenGFX and NoirGFX installed: no choice gives `Using the OpenGFX base graphics set`; `-I NoirGFX` and `[graphicsset] name = NoirGFX` both give `Using the NoirGFX base graphics set` (`-v null:ticks=5 -d grf=1`) |
 | In-game screenshot | `ingame-title-4x.png` above, via `noirgfx shot` |
-| Stock OpenTTD 15.3 | PASS: the official macOS universal build (notarized, Developer ID OpenTTD Distribution Ltd, zip sha256 `c2ac22ab…f579`), an isolated `HOME` holding only `noirgfx-1.tar`, `-I NoirGFX -g -G 31337`: `Using the NoirGFX base graphics set`, and the game's own screenshot [`stock-15.3.png`](https://raw.githubusercontent.com/korczis/OpenTTD/9197004b1c5d8f774df49528e59b475ca8e849ed/research/noirgfx/stock-15.3.png) (2026-11-18). Windows, Linux, 14.x and 16.0-RC1: NOT RUN |
+| Stock OpenTTD 15.3 | PASS: the official macOS universal build (notarized, Developer ID OpenTTD Distribution Ltd, zip sha256 `c2ac22ab…f579`), an isolated `HOME` holding only `noirgfx-1.tar`, `-I NoirGFX -g -G 31337`: `Using the NoirGFX base graphics set`, and the game's own screenshot [`stock-15.3.png`](https://raw.githubusercontent.com/korczis/OpenTTD/11eb50bb40312c7155456fa1bf885a9abd444c73/research/noirgfx/stock-15.3.png) (2026-11-18). Windows, Linux, 14.x and 16.0-RC1: NOT RUN |
 | `noirgfx check --rebuild` | PASS: a build from scratch into an empty temporary cache, Blender re-rendering all 1,113 Kenney sprites, gives a byte-identical tar (md5 `f50545e170c9381873c82dfff1c6f84a`, the set with `fallback = 1`), models from `noirgfx curate` verified against `kenney-curated.sha256` |
 
 Configuration: `build/openttd` built from master at the time (`OpenTTD 20261115-master`), macOS 26
