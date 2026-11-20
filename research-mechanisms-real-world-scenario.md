@@ -50,10 +50,10 @@ Maps is excluded, because its terms forbid making terrain models from it.
 
 | File | Role |
 |---|---|
-| [`tools/research/real-world/`](https://github.com/korczis/OpenTTD/tree/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/real-world) | the pipeline (`rw-scenario`): resolve, acquire, snapshot, compile, emit, load |
-| [`tools/research/schema/real-world-scenario.v1.schema.json`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/schema/real-world-scenario.v1.schema.json) | the scenario contract every artifact is checked against |
-| [`tools/research/mcp-rhai/src/panel_realworld.rs`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-rhai/src/panel_realworld.rs) | the panel's routes (`GET /api/realworld`, `GET /api/realworld/scenario`, `POST /api/realworld/compile`), derived into OpenAPI, Swagger UI, the hub and Rhai |
-| [`tools/research/mcp-panel/static/realworld.html`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-panel/static/realworld.html), [`realworld.js`](https://github.com/korczis/OpenTTD/blob/6a9340a71000a85da34016cf7f235d62c0a06ebc/tools/research/mcp-panel/static/realworld.js) | `/realworld`, and a page per place on one ECharts map by evidence class |
+| [`tools/research/real-world/`](https://github.com/korczis/OpenTTD/tree/5ef3530d38ff12c29932f2c2ef61a61dc307665d/tools/research/real-world) | the pipeline (`rw-scenario`): resolve, acquire, snapshot, compile, emit, load |
+| [`tools/research/schema/real-world-scenario.v1.schema.json`](https://github.com/korczis/OpenTTD/blob/5ef3530d38ff12c29932f2c2ef61a61dc307665d/tools/research/schema/real-world-scenario.v1.schema.json) | the scenario contract every artifact is checked against |
+| [`tools/research/mcp-rhai/src/panel_realworld.rs`](https://github.com/korczis/OpenTTD/blob/5ef3530d38ff12c29932f2c2ef61a61dc307665d/tools/research/mcp-rhai/src/panel_realworld.rs) | the panel's routes (`GET /api/realworld`, `GET /api/realworld/scenario`, `POST /api/realworld/compile`), derived into OpenAPI, Swagger UI, the hub and Rhai |
+| [`tools/research/mcp-panel/static/realworld.html`](https://github.com/korczis/OpenTTD/blob/5ef3530d38ff12c29932f2c2ef61a61dc307665d/tools/research/mcp-panel/static/realworld.html), [`realworld.js`](https://github.com/korczis/OpenTTD/blob/5ef3530d38ff12c29932f2c2ef61a61dc307665d/tools/research/mcp-panel/static/realworld.js) | `/realworld`, and a page per place on one ECharts map by evidence class |
 | [`research/real-world-scenario.md`](research-real-world-scenario) | the flow, the evidence rules, sources and terms, limits, the Brno slice |
 
 ## How it is tested

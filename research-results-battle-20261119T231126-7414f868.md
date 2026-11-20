@@ -77,4 +77,4 @@ Derived from `battle-20261119T231126-7414f868.json` by `tools/research/ai-battle
 
 ---
 
-**Linked from 2 document(s):** [LAN AI battle](research-ai-battle-README) · [Research / validation layer](research-README)
+**Linked from 1 document(s):** [Research / validation layer](research-README)

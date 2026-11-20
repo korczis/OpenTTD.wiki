@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (237)</summary>
+<details><summary><b>research</b> (241)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -212,6 +212,10 @@
 - [battle-20261119T224544-1cff10c1](research-results-battle-20261119T224544-1cff10c1)
 - [battle-20261119T230131-1524d960](research-results-battle-20261119T230131-1524d960)
 - [battle-20261119T231126-7414f868](research-results-battle-20261119T231126-7414f868)
+- [battle-20261119T232203-686a46df](research-results-battle-20261119T232203-686a46df)
+- [battle-20261119T233253-c99c7d61](research-results-battle-20261119T233253-c99c7d61)
+- [battle-20261119T234425-b7216173](research-results-battle-20261119T234425-b7216173)
+- [battle-20261119T235555-48c3b343](research-results-battle-20261119T235555-48c3b343)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
