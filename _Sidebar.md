@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (264)</summary>
+<details><summary><b>research</b> (278)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -239,6 +239,20 @@
 - [battle-20261120T040605-cab83ddf](research-results-battle-20261120T040605-cab83ddf)
 - [battle-20261120T041601-40bca4e2](research-results-battle-20261120T041601-40bca4e2)
 - [battle-20261120T042713-1f1b1f1b](research-results-battle-20261120T042713-1f1b1f1b)
+- [battle-20261120T044112-632a0bda](research-results-battle-20261120T044112-632a0bda)
+- [battle-20261120T045217-682d4f00](research-results-battle-20261120T045217-682d4f00)
+- [battle-20261120T050545-e102d35c](research-results-battle-20261120T050545-e102d35c)
+- [battle-20261120T051858-8bd335c4](research-results-battle-20261120T051858-8bd335c4)
+- [battle-20261120T052836-528348a4](research-results-battle-20261120T052836-528348a4)
+- [battle-20261120T053809-e0509aa1](research-results-battle-20261120T053809-e0509aa1)
+- [battle-20261120T054727-989403b7](research-results-battle-20261120T054727-989403b7)
+- [battle-20261120T055819-fb73f23e](research-results-battle-20261120T055819-fb73f23e)
+- [battle-20261120T060804-526b6b0a](research-results-battle-20261120T060804-526b6b0a)
+- [battle-20261120T061707-9d2ebb68](research-results-battle-20261120T061707-9d2ebb68)
+- [battle-20261120T062708-b6d4d394](research-results-battle-20261120T062708-b6d4d394)
+- [battle-20261120T063607-25ac8f6f](research-results-battle-20261120T063607-25ac8f6f)
+- [battle-20261120T064620-0741aa05](research-results-battle-20261120T064620-0741aa05)
+- [battle-20261120T065527-551ec0cb](research-results-battle-20261120T065527-551ec0cb)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
