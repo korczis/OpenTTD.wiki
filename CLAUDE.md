@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `korczis/OpenTTD` is a personal academic research fork (public on GitHub) used as a validation target for the Prismatic platform, not staged for upstream contribution. The full ground rules, the four-kinds-of-change distinction, and the layered validation model (`tools/gate.sh`, `research/`) live in [AGENTS.md](AGENTS) and apply to Claude Code exactly as to any other agent — read that first. This file only adds Claude-specific workflow notes and OpenTTD's own technical reference (build/run/test, architecture, code style) on top.
 
-One concrete example of research-mode work living in this fork: [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/c34bed4f2465bdce21917b59ae1628b1d257f3aa/src/prismatic_mcp) is an embedded, research-only, compile-gated MCP server (default OFF, requires `OPTION_RESEARCH_INSTRUMENTATION=ON`) — see [`research/prismatic-mcp/README.md`](research-prismatic-mcp-README) for what's actually implemented vs. staged before assuming either.
+One concrete example of research-mode work living in this fork: [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/fac1f37957ad93c5c6c2adc2291d1decd7ca3624/src/prismatic_mcp) is an embedded, research-only, compile-gated MCP server (default OFF, requires `OPTION_RESEARCH_INSTRUMENTATION=ON`) — see [`research/prismatic-mcp/README.md`](research-prismatic-mcp-README) for what's actually implemented vs. staged before assuming either.
 
 ## Research mode: internals, debugging, and instrumentation
 
