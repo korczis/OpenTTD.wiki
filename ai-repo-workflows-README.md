@@ -11,6 +11,7 @@ and the workflows show when to apply them.
 | [`plan.md`](ai-repo-workflows-plan) | the repository has a plan under `../project/` and work is taken from it |
 | [`continuity.md`](ai-repo-workflows-continuity) | resuming after a session ended, or leaving work for one that has not begun |
 | [`a-decision-reads-the-store.md`](ai-repo-workflows-a-decision-reads-the-store) | a planning decision should come from recorded history (the panel's store) instead of a constant or one snapshot |
+| [`ai-battle-last-place-diagnosis.md`](ai-repo-workflows-ai-battle-last-place-diagnosis) | a PrismaticAI configuration ended last, went bankrupt or stalled in the AI battle, and the cause should become a bot fix |
 
 
 <details><summary>Record metadata (11 fields)</summary>
