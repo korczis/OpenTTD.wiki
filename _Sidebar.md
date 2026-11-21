@@ -545,7 +545,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (294)</summary>
+<details><summary><b>.ai</b> (295)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -643,6 +643,7 @@
 - [openttd://vehicles reports the front vehicle's cargo capacity only, so a train led by an engine shows 0](ai-repo-knowledge-candidates-vehicles-resource-gives-the-front-vehicles-capacity-only)
 - [The widget enums in src/widgets/widget.h are generated into the ScriptWindow API, so widgets are appended, never inserted](ai-repo-knowledge-candidates-widget-enums-are-part-of-the-script-api)
 - [Curated notes](ai-repo-knowledge-curated-README)
+- [A PrismaticAI change that moves a few units of money in every game sends exact replays down other paths](ai-repo-knowledge-curated-a-bot-change-that-moves-money-in-every-game-replays-as-chaos)
 - [Rewriting history under an active task leaves finish nothing to accept](ai-repo-knowledge-curated-a-history-rewrite-strands-the-active-task)
 - [A panel announces itself before its game's MCP server is up, so a catalogue read once at discovery lacks every resource route](ai-repo-knowledge-curated-a-panel-registers-before-its-game-is-up)
 - [In the shared checkout a peer's commit rides every push; whether it goes out is the owner's call](ai-repo-knowledge-curated-a-peer-commit-rides-every-push-of-a-shared-checkout)
