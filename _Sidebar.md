@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (469)</summary>
+<details><summary><b>research</b> (482)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -444,6 +444,19 @@
 - [battle-20261121T191154-ec551237](research-results-battle-20261121T191154-ec551237)
 - [battle-20261121T192445-949e3ba2](research-results-battle-20261121T192445-949e3ba2)
 - [battle-20261121T193828-50877fda](research-results-battle-20261121T193828-50877fda)
+- [battle-20261121T195450-000b3198](research-results-battle-20261121T195450-000b3198)
+- [battle-20261121T200629-24701968](research-results-battle-20261121T200629-24701968)
+- [battle-20261121T201921-512c95be](research-results-battle-20261121T201921-512c95be)
+- [battle-20261121T203045-6fd8a125](research-results-battle-20261121T203045-6fd8a125)
+- [battle-20261121T204426-4871c0a5](research-results-battle-20261121T204426-4871c0a5)
+- [battle-20261121T205616-7fd43cdc](research-results-battle-20261121T205616-7fd43cdc)
+- [battle-20261121T210732-8451654e](research-results-battle-20261121T210732-8451654e)
+- [battle-20261121T212008-5f958d60](research-results-battle-20261121T212008-5f958d60)
+- [battle-20261121T213221-d4a99081](research-results-battle-20261121T213221-d4a99081)
+- [battle-20261121T214432-3d1249dc](research-results-battle-20261121T214432-3d1249dc)
+- [battle-20261121T215623-0ccb796a](research-results-battle-20261121T215623-0ccb796a)
+- [battle-20261121T220656-b6828652](research-results-battle-20261121T220656-b6828652)
+- [battle-20261121T221911-20aef493](research-results-battle-20261121T221911-20aef493)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)

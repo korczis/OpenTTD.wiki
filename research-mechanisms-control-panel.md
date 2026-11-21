@@ -57,16 +57,16 @@ The surface in full, with every route and page, is [`../mcp-control.md`](researc
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/bin/mcp-panel.rs`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-rhai/src/bin/mcp-panel.rs) | the binary: command line, start-up, the modules it compiles in |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-rhai/src/panel.rs) | `Game`, the MCP client, `routes()`, `derive_routes`, OpenAPI, the bus, the registry |
-| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-rhai/src/panel_bot.rs) | the owner's bot: AIs, settings, the planned start |
-| [`tools/research/mcp-rhai/src/panel_results.rs`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-rhai/src/panel_results.rs) | duel results, the duel form, the scoreboard routes |
-| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-rhai/src/panel_scripts.rs) | the Scripts page's library and services |
-| [`tools/research/mcp-rhai/src/panel_decision.rs`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-rhai/src/panel_decision.rs) | Prismatic's decision contract, pulled and applied |
-| [`tools/research/mcp-panel/static/shell.js`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-panel/static/shell.js) | the one shell and the page registry `APPS` |
-| [`tools/research/mcp-panel/static/`](https://github.com/korczis/OpenTTD/tree/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-panel/static) | the pages (`index.html`, `world.html`, `ui.html`, `tool.html`, `results.html`, `data.html`, `scripts.html`) and their scripts |
-| [`tools/research/mcp-panel/input.css`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-panel/input.css) | the Tailwind source of `static/app.css` |
-| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/c11bdaf1b9f6c5557fdcb44c79689482f0d1358a/tools/research/mcp-e2e) | starts game, panel, bot and a spectator client in one command |
+| [`tools/research/mcp-rhai/src/bin/mcp-panel.rs`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-rhai/src/bin/mcp-panel.rs) | the binary: command line, start-up, the modules it compiles in |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-rhai/src/panel.rs) | `Game`, the MCP client, `routes()`, `derive_routes`, OpenAPI, the bus, the registry |
+| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-rhai/src/panel_bot.rs) | the owner's bot: AIs, settings, the planned start |
+| [`tools/research/mcp-rhai/src/panel_results.rs`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-rhai/src/panel_results.rs) | duel results, the duel form, the scoreboard routes |
+| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-rhai/src/panel_scripts.rs) | the Scripts page's library and services |
+| [`tools/research/mcp-rhai/src/panel_decision.rs`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-rhai/src/panel_decision.rs) | Prismatic's decision contract, pulled and applied |
+| [`tools/research/mcp-panel/static/shell.js`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-panel/static/shell.js) | the one shell and the page registry `APPS` |
+| [`tools/research/mcp-panel/static/`](https://github.com/korczis/OpenTTD/tree/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-panel/static) | the pages (`index.html`, `world.html`, `ui.html`, `tool.html`, `results.html`, `data.html`, `scripts.html`) and their scripts |
+| [`tools/research/mcp-panel/input.css`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-panel/input.css) | the Tailwind source of `static/app.css` |
+| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/8c8d025388e85261a60027d9983d8588d720a2e9/tools/research/mcp-e2e) | starts game, panel, bot and a spectator client in one command |
 
 ## How it is tested
 
