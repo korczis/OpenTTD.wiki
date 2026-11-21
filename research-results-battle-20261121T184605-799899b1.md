@@ -69,4 +69,4 @@ Derived from `battle-20261121T184605-799899b1.json` by `tools/research/ai-battle
 
 ---
 
-**Linked from 2 document(s):** [LAN AI battle](research-ai-battle-README) · [Research / validation layer](research-README)
+**Linked from 1 document(s):** [Research / validation layer](research-README)
