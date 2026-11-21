@@ -22,26 +22,31 @@ The table below is derived from the newest record under `research/results/battle
 is stale.
 
 <!-- battle:begin -->
-<!-- derived from research/results/battle-20261121T164022-20a48c81.json by `battle.py report`; `battle.py check` fails when it is stale -->
-Latest record: [`battle-20261121T164022-20a48c81`](research-results-battle-20261121T164022-20a48c81) (0/0 replays identical).
+<!-- derived from research/results/battle-20261121T184605-799899b1.json by `battle.py report`; `battle.py check` fails when it is stale -->
+Latest record: [`battle-20261121T184605-799899b1`](research-results-battle-20261121T184605-799899b1) (0/2 replays identical).
 
-- Edition `20a48c818e0f6dac`: PrismaticAI and referee at `c3e8a705e21596bbdc0536482373eb176e5e9d8b`, base set `opengfx-8.0.tar`
+- Edition `799899b1aea419ea`: PrismaticAI and referee at `05aa9a18c30f55c72b8d5101385cbfdce4fa3ba4`, base set `opengfx-8.0.tar`
 - 20-year free-for-all from 1960, map 256x256 temperate, breakdowns 1
-- 38 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261120-master-m17653b726e), `mbp2` (20261119-master-gdf1e05e7d8)
-- Replays: 0 of 0 identical to their original on another arena
+- 37 scored match(es) on `imac` (20261119-master-gdf1e05e7d8), `mbp` (20261120-master-m17653b726e)
+- Replays: 0 of 2 identical to their original on another arena
 
 | # | Contestant | Played | Wins | Points | Points/match | Avg rank | Avg final value | Squirrel errors | Matches with anomalies |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | AAAHogEx | 38 | 38 | 152 | 4.0 | 1.0 | 92.1 M | 0 | 0 |
-| 2 | PrismaticAI pre-g150 | 6 | 0 | 18 | 3.0 | 2.0 | 15.9 M | 0 | 0 |
-| 3 | PrismaticAI GA g288.0 | 7 | 0 | 21 | 3.0 | 2.0 | 11.4 M | 0 | 0 |
-| 4 | PrismaticAI | 6 | 0 | 17 | 2.833 | 2.17 | 15.7 M | 0 | 0 |
-| 5 | PrismaticAI GA g288.brainExplore | 6 | 0 | 16 | 2.667 | 2.33 | 9.2 M | 0 | 0 |
-| 6 | AdmiralAI | 38 | 0 | 84 | 2.211 | 2.79 | 6.9 M | 0 | 1 |
-| 7 | PrismaticAI GA g288.3 | 6 | 0 | 13 | 2.167 | 2.83 | 6.5 M | 0 | 0 |
-| 8 | PrismaticAI GA g288.brainSafe | 7 | 0 | 15 | 2.143 | 2.86 | 7.3 M | 0 | 0 |
-| 9 | LuDiAI AfterFix | 38 | 0 | 36 | 0.947 | 4.05 | 1.8 M | 0 | 3 |
-| 10 | CivilAI | 38 | 0 | 8 | 0.211 | 4.79 | 882.1 k | 0 | 5 |
+| 1 | AAAHogEx | 37 | 37 | 148 | 4.0 | 1.0 | 90.2 M | 0 | 0 |
+| 2 | PrismaticAI | 6 | 0 | 18 | 3.0 | 2.0 | 18.2 M | 0 | 0 |
+| 3 | PrismaticAI GA g297.brainSafe | 7 | 0 | 21 | 3.0 | 2.0 | 11.5 M | 0 | 0 |
+| 4 | PrismaticAI GA g297.3 | 6 | 0 | 17 | 2.833 | 2.17 | 14.8 M | 0 | 0 |
+| 5 | PrismaticAI pre-g150 | 6 | 0 | 17 | 2.833 | 2.17 | 13.6 M | 0 | 0 |
+| 6 | PrismaticAI GA g297.brainExplore | 6 | 0 | 17 | 2.833 | 2.17 | 10.1 M | 0 | 0 |
+| 7 | PrismaticAI GA g297.0 | 6 | 0 | 16 | 2.667 | 2.33 | 10.6 M | 0 | 0 |
+| 8 | AdmiralAI | 37 | 0 | 74 | 2.0 | 3.0 | 6.2 M | 0 | 0 |
+| 9 | LuDiAI AfterFix | 37 | 0 | 32 | 0.865 | 4.14 | 1.5 M | 0 | 3 |
+| 10 | CivilAI | 37 | 0 | 10 | 0.27 | 4.73 | 740.1 k | 3965 | 5 |
+
+| Seed | Original | Replay | Arenas | Identical |
+|---|---|---|---|---|
+| 1930266242 | m-0011 | m-0048 | imac / mbp | NO |
+| 1930266242 | m-0010 | m-0064 | imac / mbp | NO |
 <!-- battle:end -->
 
 ## How it fits together
@@ -310,6 +315,12 @@ The first editions showed two failures. The battle now catches both by itself.
 - **Replays use the match's whole lineup (2026-11-21).** `ablate --lineup <game_start.scr>`
   takes the field, slot and settings from the match. With only `--seed` and `--slot`, the replay
   plays two opponents instead of four, which is another game.
+- **Locomotives must have power on the line's rail (2026-11-21).** The bot picked the fastest
+  locomotive that could run on plain rail, which includes electric ones once they appear. Those
+  cannot be built in a plain depot (ERR_UNKNOWN), so a finished line got no train and the
+  replacement loop failed every heartbeat. Over 7 replays in the arena's lineups the default
+  changed by +27.5%, -5.2%, -4.2%, -5.7%, 0, 0 and 0 (about +1.3% geometric). g288.brainSafe's
+  genes went from 1.02M to 1.89M on its last-place game.
 - **New maps every generation.** A match's seed includes its edition, so each GA generation meets
   new maps. Before, every generation was judged, and tuned, on the same handful of seeds.
 - **Promotion, detected automatically.** The orchestrator pairs every configuration (its settings, not

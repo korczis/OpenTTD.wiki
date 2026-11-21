@@ -57,7 +57,7 @@ Needs `uv`, `cmake`, a C++ compiler, `git`, `unzip` and Blender (`brew install -
 5. **Pack.** `.obg` with OpenTTD's checksums (data section only, see `build.py:grf_md5`), OpenGFX's
    GPL-2 licence, a readme, a deterministic tar and `manifest.json`.
 
-All colours, thresholds and the AI prompt live in [`style.toml`](https://github.com/korczis/OpenTTD/blob/2717c01c9b54b69410233ecf0c7f32534e0defcb/tools/research/noirgfx/style.toml); nothing else carries
+All colours, thresholds and the AI prompt live in [`style.toml`](https://github.com/korczis/OpenTTD/blob/1832048b0fbb5984cca81dd86ad980809573db5b/tools/research/noirgfx/style.toml); nothing else carries
 a number of its own.
 
 ## Limits (v1)
