@@ -186,10 +186,10 @@ Derived from the tables above:
 
 | Part | Path |
 |---|---|
-| Generator | [`tools/research/town-model/derive.py`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/town-model/derive.py) |
-| Model | [`tools/research/town-model/town_model.json`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/town-model/town_model.json) |
-| Rhai | [`town_model.rhai`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/mcp-panel/rhai/town_model.rhai), [`town_lib.rhai`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/mcp-panel/rhai/town_lib.rhai) |
-| Bot | [`town_model.nut`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/prismatic-ai/PrismaticAI/town_model.nut) |
+| Generator | [`tools/research/town-model/derive.py`](https://github.com/korczis/OpenTTD/blob/940fddb4e8fadba0bfdc8634a3de0c9818f4a6b2/tools/research/town-model/derive.py) |
+| Model | [`tools/research/town-model/town_model.json`](https://github.com/korczis/OpenTTD/blob/940fddb4e8fadba0bfdc8634a3de0c9818f4a6b2/tools/research/town-model/town_model.json) |
+| Rhai | [`town_model.rhai`](https://github.com/korczis/OpenTTD/blob/940fddb4e8fadba0bfdc8634a3de0c9818f4a6b2/tools/research/mcp-panel/rhai/town_model.rhai), [`town_lib.rhai`](https://github.com/korczis/OpenTTD/blob/940fddb4e8fadba0bfdc8634a3de0c9818f4a6b2/tools/research/mcp-panel/rhai/town_lib.rhai) |
+| Bot | [`town_model.nut`](https://github.com/korczis/OpenTTD/blob/940fddb4e8fadba0bfdc8634a3de0c9818f4a6b2/tools/research/prismatic-ai/PrismaticAI/town_model.nut) |
 
 ## How it is tested
 

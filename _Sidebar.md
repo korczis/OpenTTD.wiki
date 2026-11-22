@@ -591,7 +591,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (298)</summary>
+<details><summary><b>.ai</b> (299)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -856,6 +856,7 @@
 - [Adding a decision that reads recorded history](ai-repo-workflows-a-decision-reads-the-store)
 - [Diagnosing a PrismaticAI last place in the AI battle](ai-repo-workflows-ai-battle-last-place-diagnosis)
 - [Continuity](ai-repo-workflows-continuity)
+- [Delivering to master: a pull request that merges itself when it passes](ai-repo-workflows-delivery)
 - [Working on the fork's own process, site and history](ai-repo-workflows-fork-process-README)
 - [Taking work from the plan](ai-repo-workflows-plan)
 - [Running a research experiment that needs internals](ai-repo-workflows-research-experiment)
