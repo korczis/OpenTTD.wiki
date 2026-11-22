@@ -125,9 +125,9 @@ until then.
 A chart is a number drawn, so it is generated like one. Every chart in a document is a Mermaid
 `pie` or `xychart-beta` block written by a region (`facts as=pie`, `ai-* as=pie|bar`,
 `table-chart`) or by a tool between its own markers: the README scoreboard, every duel page
-(`tools/research/mcp-duel --render`, markers `duel-charts`) and every AI battle record page
-(`battle.py render`, markers `battle-charts`), each drawn from its record's JSON and declared as a
-generator below. GitHub and the wiki render Mermaid natively, so a reader of the repository sees
+(`tools/research/mcp-duel --render`, markers `duel-charts`) and every AI battle record and
+ablation page (`battle.py render`, markers `battle-charts` and `ablation-charts`), each drawn from
+its record's JSON and declared as a generator below. GitHub and the wiki render Mermaid natively, so a reader of the repository sees
 the chart without a build.
 
 The site reads the same block back (`mermaid_chart_spec`) and draws it with Apache ECharts in the
@@ -292,4 +292,4 @@ The project rule `project.published-surfaces-are-derived` states the contract.
 
 ---
 
-**Linked from 5 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [Derived, not restated](research-concepts-derived-not-restated) · [OpenTTD · LLM & agent lab](Home) · [Published surfaces](research-mechanisms-published-surfaces)
+**Linked from 6 document(s):** [AGENTS.md](AGENTS) · [Battle post-mortem](research-battle-postmortem) · [CLAUDE.md](CLAUDE) · [Derived, not restated](research-concepts-derived-not-restated) · [OpenTTD · LLM & agent lab](Home) · [Published surfaces](research-mechanisms-published-surfaces)
