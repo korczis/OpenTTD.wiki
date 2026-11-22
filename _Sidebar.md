@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (537)</summary>
+<details><summary><b>research</b> (538)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -76,6 +76,7 @@
 - [Duel evidence audit and a frozen duel set](research-duel-evidence-audit)
 - [Experiment report:](research-experiment-template)
 - [Incident 2026-11-19 to 11-22: an unowned AI battle held three machines, and master's CI broke twice](research-incident-2026-11-19-ai-battle-overload)
+- [Incident 2026-11-22: four PrismaticAI companies of one map built on the same mines](research-incident-2026-11-22-sibling-industries)
 - [Live arena](research-live-arena)
 - [The public C++ API through MCP and OpenAPI](research-mcp-api)
 - [The MCP catalogue in the in-game console](research-mcp-console)
