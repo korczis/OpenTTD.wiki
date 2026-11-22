@@ -95,7 +95,7 @@ held-start seeds (-2.7%, -3.8%, +6.8%; knowledge `the-planner-overpredicts-what-
 
 ---
 
-**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Calibration against reality](research-concepts-calibration-against-reality) · [Event bus and store](research-mechanisms-event-bus-and-store) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Calibration against reality](research-concepts-calibration-against-reality) · [Event bus and store](research-mechanisms-event-bus-and-store) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

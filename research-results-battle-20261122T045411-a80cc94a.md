@@ -166,4 +166,4 @@ xychart-beta
 
 ---
 
-**Linked from 3 document(s):** [LAN AI battle](research-ai-battle-README) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [LAN AI battle](research-ai-battle-README) · [README](Home) · [Research / validation layer](research-README)

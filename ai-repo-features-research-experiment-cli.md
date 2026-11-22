@@ -13,7 +13,7 @@ configure-only.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Product features](ai-repo-features-README)
+**Linked from 2 document(s):** [Product features](ai-repo-features-README) · [README](Home)
 
 
 <details><summary>Record metadata (17 fields)</summary>

@@ -124,4 +124,4 @@ for a turn on the exit) targets that.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 2 document(s):** [README](Home) · [Research / validation layer](research-README)

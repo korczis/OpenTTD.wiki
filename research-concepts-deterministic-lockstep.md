@@ -28,7 +28,7 @@ This is upstream OpenTTD's design, not the fork's. The fork records it and build
   This is why an approved MCP decision is an ordinary command
   ([mechanism: MCP server in the engine](research-mechanisms-mcp-server-in-the-engine),
   [mechanism: approval gate](research-mechanisms-approval-gate)).
-- **Measured, once.** [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/determinism-ab) runs
+- **Measured, once.** [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/tools/research/determinism-ab) runs
   one map seed three times on a headless server: idle, an idle control, and a run with constant
   read-only MCP reads. It compares the engine's per-day `sync:` lines and the `cmd:` lines of
   `commands-out.log`. The recorded result
@@ -97,4 +97,4 @@ flowchart LR
 
 ---
 
-**Linked from 8 document(s):** [Approval gate](research-mechanisms-approval-gate) · [Concepts: what the fork demonstrates](research-concepts-README) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Human in the loop](research-concepts-human-in-the-loop) · [OpenTTD · LLM & agent lab](Home) · [PrismaticAI](research-mechanisms-prismatic-ai) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 8 document(s):** [Approval gate](research-mechanisms-approval-gate) · [Concepts: what the fork demonstrates](research-concepts-README) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Human in the loop](research-concepts-human-in-the-loop) · [PrismaticAI](research-mechanisms-prismatic-ai) · [README](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

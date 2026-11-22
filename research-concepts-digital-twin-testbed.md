@@ -24,7 +24,7 @@ through game commands ([Deterministic lockstep](research-concepts-deterministic-
 
 **Duels are the controlled experiment**
 ([mechanism: duels](research-mechanisms-duels)).
-[`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/mcp-duel) runs one game on one map with two
+[`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/tools/research/mcp-duel) runs one game on one map with two
 companies competing for the same towns and industries:
 
 - company A is the owner's bot, PrismaticAI, started from the planner's portfolio
@@ -37,10 +37,10 @@ companies competing for the same towns and industries:
 - by default the game is held paused until both companies exist (`PRISMATIC_START_PAUSED=2`), so
   two runs of one seed start from the same state.
 
-Each duel writes a record to [`research/results/`](https://github.com/korczis/OpenTTD/tree/c185427564f9c6982aa59a804b526468d0835355/research/results): a Markdown page and a JSON file
+Each duel writes a record to [`research/results/`](https://github.com/korczis/OpenTTD/tree/6ae9064c594bfaf8f49637050b9b8442819b0f6a/research/results): a Markdown page and a JSON file
 with the plan, the months and both bots' logs, read from the panel's event store
 ([mechanism: event bus and store](research-mechanisms-event-bus-and-store)). The earlier
-[`tools/research/mcp-ab`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/mcp-ab) ran two separate games from one seed
+[`tools/research/mcp-ab`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/tools/research/mcp-ab) ran two separate games from one seed
 instead. The panel's `/results` page lists and charts every duel
 ([`research/mcp-control.md`](research-mcp-control), "Duels on a click").
 
@@ -118,4 +118,4 @@ flowchart TD
 
 ---
 
-**Linked from 10 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Concepts: what the fork demonstrates](research-concepts-README) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [Hub](research-mechanisms-hub) · [OpenTTD · LLM & agent lab](Home) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 10 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Concepts: what the fork demonstrates](research-concepts-README) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [Hub](research-mechanisms-hub) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [README](Home) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

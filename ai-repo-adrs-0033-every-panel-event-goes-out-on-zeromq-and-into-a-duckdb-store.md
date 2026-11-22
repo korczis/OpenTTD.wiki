@@ -69,7 +69,7 @@ Majordomus.
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Event bus and store](research-mechanisms-event-bus-and-store) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Event bus and store](research-mechanisms-event-bus-and-store) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

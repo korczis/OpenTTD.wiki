@@ -139,7 +139,7 @@ optional installation of the tool itself and is not repository AI state.
 
 ---
 
-**Linked from 6 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [GEMINI.md](GEMINI) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 6 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [GEMINI.md](GEMINI) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [README](Home)
 
 
 <details><summary>Record metadata (11 fields)</summary>

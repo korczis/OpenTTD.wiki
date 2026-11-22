@@ -144,4 +144,4 @@ This is one seed. Repeating it on 20208 and 4242 would show whether the gain hol
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 2 document(s):** [README](Home) · [Research / validation layer](research-README)

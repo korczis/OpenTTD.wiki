@@ -133,4 +133,4 @@ reverted, so the bot builds as in the best run; the next try needs the corridor 
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 2 document(s):** [README](Home) · [Research / validation layer](research-README)

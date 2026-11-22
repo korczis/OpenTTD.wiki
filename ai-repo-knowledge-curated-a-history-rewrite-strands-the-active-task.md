@@ -18,7 +18,7 @@ the rewrite. A task that spans a rewrite cannot be finished, only handed over.
 
 ---
 
-**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Knowledge](ai-repo-knowledge-README) · [README](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

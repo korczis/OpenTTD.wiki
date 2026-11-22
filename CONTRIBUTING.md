@@ -181,7 +181,7 @@ There is no single source for OpenTTD development docs. It's a complex project w
 
 A good entry point is [Development](https://wiki.openttd.org/en/Development/) on the OpenTTD wiki; this provides links to wiki documentation and other sources.
 
-The GitHub repo also includes some non-comprehensive documentation in [/docs](https://github.com/korczis/OpenTTD/tree/c185427564f9c6982aa59a804b526468d0835355/docs).
+The GitHub repo also includes some non-comprehensive documentation in [/docs](https://github.com/korczis/OpenTTD/tree/6ae9064c594bfaf8f49637050b9b8442819b0f6a/docs).
 These include:
 - When to [change other languages and when not to](docs-eints).
 - The [savegame format](docs-savegame_format).
@@ -309,4 +309,4 @@ The GDPR notice is adapted from [rsyslog](https://github.com/rsyslog/rsyslog/blo
 
 ---
 
-**Linked from 2 document(s):** [Open Code Review](REVIEWING) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Open Code Review](REVIEWING) · [README](Home)

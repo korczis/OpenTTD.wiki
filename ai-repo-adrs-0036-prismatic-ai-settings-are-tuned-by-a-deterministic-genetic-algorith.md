@@ -46,7 +46,7 @@ cheap, noise-free fitness function, where duels are expensive and noisy (knowled
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

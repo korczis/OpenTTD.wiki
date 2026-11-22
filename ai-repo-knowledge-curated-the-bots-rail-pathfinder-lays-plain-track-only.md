@@ -114,7 +114,7 @@ Three later findings on seed 31337 (bridge repository, branch feat/live-behaviou
 
 ---
 
-**Linked from 3 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home) · [PrismaticAI](research-mechanisms-prismatic-ai)
+**Linked from 3 document(s):** [Knowledge](ai-repo-knowledge-README) · [PrismaticAI](research-mechanisms-prismatic-ai) · [README](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

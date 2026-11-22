@@ -66,4 +66,4 @@
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 1 document(s):** [README](Home)

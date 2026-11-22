@@ -115,4 +115,4 @@ xychart-beta
 
 ---
 
-**Linked from 3 document(s):** [Duel evidence audit and a frozen duel set](research-duel-evidence-audit) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Duel evidence audit and a frozen duel set](research-duel-evidence-audit) · [README](Home) · [Research / validation layer](research-README)

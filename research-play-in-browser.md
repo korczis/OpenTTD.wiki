@@ -165,4 +165,4 @@ window listed `browser-ms89` next to the native GUI client and the bot.
 
 ---
 
-**Linked from 3 document(s):** [Live arena](research-live-arena) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Live arena](research-live-arena) · [README](Home) · [Research / validation layer](research-README)

@@ -179,4 +179,4 @@ the approval-gated command path. See `02-threat-model.md` and the ADR.
 
 ---
 
-**Linked from 5 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 5 document(s):** [AGENTS.md](AGENTS) · [CLAUDE.md](CLAUDE) · [README](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

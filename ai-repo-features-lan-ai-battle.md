@@ -39,7 +39,7 @@ The dashboard is not a page of the panel shell.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Product features](ai-repo-features-README)
+**Linked from 2 document(s):** [Product features](ai-repo-features-README) · [README](Home)
 
 
 <details><summary>Record metadata (16 fields)</summary>

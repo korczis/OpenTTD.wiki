@@ -50,7 +50,7 @@ enforce it.
 
 ---
 
-**Linked from 3 document(s):** [Control panel](research-mechanisms-control-panel) · [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
+**Linked from 3 document(s):** [Control panel](research-mechanisms-control-panel) · [README](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

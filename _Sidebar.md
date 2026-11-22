@@ -10,7 +10,7 @@
 - [COPYING](COPYING)
 - [CREDITS](CREDITS)
 - [GEMINI.md](GEMINI)
-- [OpenTTD · LLM & agent lab](Home)
+- [README (README)](Home)
 - [Open Code Review](REVIEWING)
 - [changelog](changelog)
 - [OpenTTD's known bugs](known-bugs)
@@ -45,7 +45,7 @@
 
 <details><summary><b>os</b> (1)</summary>
 
-- [README](os-emscripten-README)
+- [README (README)](os-emscripten-README)
 
 </details>
 
@@ -588,10 +588,11 @@
 
 </details>
 
-<details><summary><b>tools</b> (7)</summary>
+<details><summary><b>tools</b> (8)</summary>
 
 - [tools/knowledge — source references in the AI layer](tools-knowledge-README)
 - [plan-github](tools-plan-github-README)
+- [Research Atlas](tools-research-atlas-README)
 - [The store's SQL](tools-research-mcp-rhai-sql-README)
 - [noirgfx](tools-research-noirgfx-README)
 - [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README)

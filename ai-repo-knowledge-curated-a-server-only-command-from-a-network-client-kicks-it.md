@@ -38,7 +38,7 @@ Re-verified against origin/master at 1a1297fce2 (owner-delegated review, task t-
 
 ---
 
-**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [README](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

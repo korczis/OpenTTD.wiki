@@ -41,7 +41,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 5 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [OpenTTD · LLM & agent lab](Home) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [Towns, industries, stations and cargo: who produces, who holds and who moves cargo](ai-repo-workflows-substrate-towns-industries-stations-README)
+**Linked from 5 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Map and tiles: the tile array, per-type tile procs, terrain, water, trees, bridges and tunnels](ai-repo-workflows-substrate-map-and-tiles-README) · [PrismaticMCP (fork only): the embedded loopback MCP server, its view, UI and input tools, and the approval boundary](ai-repo-workflows-substrate-prismatic-mcp-README) · [README](Home) · [Towns, industries, stations and cargo: who produces, who holds and who moves cargo](ai-repo-workflows-substrate-towns-industries-stations-README)
 
 
 <details><summary>Record metadata (9 fields)</summary>

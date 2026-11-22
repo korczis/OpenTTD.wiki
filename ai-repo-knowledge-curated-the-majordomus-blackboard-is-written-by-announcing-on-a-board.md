@@ -48,7 +48,7 @@ Re-verified against Majordomus v1.1.0 (prismatic-majordomus tag v1.1.0 = 5bc2ddb
 
 ---
 
-**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [README](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

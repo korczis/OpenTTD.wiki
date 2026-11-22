@@ -24,7 +24,7 @@ checks it.
 
 ---
 
-**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [README](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

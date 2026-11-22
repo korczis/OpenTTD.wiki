@@ -34,7 +34,7 @@ ADR 0029, ADR 0016, `project.research-code-is-gated-and-labelled`, `project.no-u
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
+**Linked from 2 document(s):** [README](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

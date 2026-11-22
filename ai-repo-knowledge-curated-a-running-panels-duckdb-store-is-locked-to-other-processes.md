@@ -21,7 +21,7 @@
 
 ---
 
-**Linked from 3 document(s):** [Event bus and store](research-mechanisms-event-bus-and-store) · [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Event bus and store](research-mechanisms-event-bus-and-store) · [Knowledge](ai-repo-knowledge-README) · [README](Home)
 
 
 <details><summary>Record metadata (12 fields)</summary>

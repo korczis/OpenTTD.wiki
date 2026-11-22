@@ -99,14 +99,14 @@ is a fair one.
 |---|---|---|
 | The bot builds rail trains can run, two-platform termini, line targets | duels on seed 4242, the line-close duel ([`rail-steward.md`](research-rail-steward)) | proven on loopback |
 | The new geometry earns more than the old one | held-start A/B on seeds 4242, 31337 and 20208: +25%, +48%, +78% at 24 months | proven on loopback, against the same AI, not a person |
-| The bot against another AI in one game | `tools/research/mcp-duel --opponent <AI>` | proven on loopback (duel records in [`results/`](https://github.com/korczis/OpenTTD/tree/c185427564f9c6982aa59a804b526468d0835355/research/results)) |
+| The bot against another AI in one game | `tools/research/mcp-duel --opponent <AI>` | proven on loopback (duel records in [`results/`](https://github.com/korczis/OpenTTD/tree/6ae9064c594bfaf8f49637050b9b8442819b0f6a/research/results)) |
 | A human-style client playing through the UI | [`mcp-human.md`](research-mcp-human) | proven on loopback |
 | Every web UI page in a real browser | `tools/research/e2e-coverage --run` (rule `project.web-ui-is-covered-end-to-end`) | proven on loopback |
 | A remote human joining over the internet | none yet | **NOT RUN**: needs a second machine and a person |
 | An invite-only game through the coordinator | none yet | **NOT RUN** |
 
 A NOT RUN row is not a claim (rule `project.never-report-unrun-validation-as-pass`). The first real
-game is also the first run of those rows, and its record belongs in [`results/`](https://github.com/korczis/OpenTTD/tree/c185427564f9c6982aa59a804b526468d0835355/research/results) like
+game is also the first run of those rows, and its record belongs in [`results/`](https://github.com/korczis/OpenTTD/tree/6ae9064c594bfaf8f49637050b9b8442819b0f6a/research/results) like
 any duel.
 
 ## Related
@@ -119,4 +119,4 @@ a place name into a heightmap and a GameScript that a dedicated server loads.
 
 ---
 
-**Linked from 5 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [OpenTTD · LLM & agent lab](Home) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README)
+**Linked from 5 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [README](Home) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README)

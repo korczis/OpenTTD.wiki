@@ -616,4 +616,4 @@ repository.
 
 ---
 
-**Linked from 7 document(s):** [AGENTS.md](AGENTS) · [Battle brain and live tuner](research-battle-brain) · [Battle post-mortem](research-battle-postmortem) · [Live arena](research-live-arena) · [OpenTTD · LLM & agent lab](Home) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [Research / validation layer](research-README)
+**Linked from 8 document(s):** [AGENTS.md](AGENTS) · [Battle brain and live tuner](research-battle-brain) · [Battle post-mortem](research-battle-postmortem) · [Live arena](research-live-arena) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [README](Home) · [Research / validation layer](research-README) · [Research Atlas](tools-research-atlas-README)

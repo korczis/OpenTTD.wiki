@@ -77,7 +77,7 @@ Rules `project.panel-items-are-routable-pages`, `project.never-report-unrun-vali
 
 ---
 
-**Linked from 4 document(s):** [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README) · [Validation gate](research-mechanisms-validation-gate)
+**Linked from 4 document(s):** [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [README](Home) · [Repository rules](ai-repo-rules-README) · [Validation gate](research-mechanisms-validation-gate)
 
 
 <details><summary>Record metadata (10 fields)</summary>

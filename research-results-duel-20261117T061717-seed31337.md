@@ -122,4 +122,4 @@ not differences of about 1%.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 2 document(s):** [README](Home) · [Research / validation layer](research-README)

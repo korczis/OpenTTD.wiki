@@ -41,7 +41,7 @@ model, where old versions must stay loadable.
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

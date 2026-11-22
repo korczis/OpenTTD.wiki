@@ -211,4 +211,4 @@ for example by adding `--dns 1.1.1.1` to your `docker run` command.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 1 document(s):** [README](Home)

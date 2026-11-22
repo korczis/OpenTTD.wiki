@@ -69,17 +69,17 @@ The full contract, with every field, is
 
 | File | What it holds |
 |---|---|
-| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
-| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine |
-| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `decisions` |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
+| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
+| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine |
+| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `decisions` |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
 
 ## How it is tested
 
 - Catch2 case "The approval state machine binds to canonical args, executes once, refuses replay
   and changed args" and "ArgDigest is deterministic and argument-binding" in
-  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/src/tests/test_prismatic_mcp.cpp), run by
+  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/src/tests/test_prismatic_mcp.cpp), run by
   `tools/gate.sh research`.
 - `tools/research/mcp-live-check` approves and denies real mutations over HTTP.
 - `cargo test` in `tools/research/mcp-rhai` covers `is_approval_line` and that
@@ -97,4 +97,4 @@ The full contract, with every field, is
 
 ---
 
-**Linked from 10 document(s):** [Control panel](research-mechanisms-control-panel) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Human in the loop](research-concepts-human-in-the-loop) · [Mechanisms](research-mechanisms-README) · [OpenTTD · LLM & agent lab](Home) · [PrismaticAI](research-mechanisms-prismatic-ai) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 10 document(s):** [Control panel](research-mechanisms-control-panel) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Human in the loop](research-concepts-human-in-the-loop) · [Mechanisms](research-mechanisms-README) · [PrismaticAI](research-mechanisms-prismatic-ai) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

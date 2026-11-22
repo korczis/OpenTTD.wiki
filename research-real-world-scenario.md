@@ -368,4 +368,4 @@ was not run.
 
 ---
 
-**Linked from 4 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [OpenTTD · LLM & agent lab](Home) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [README](Home) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README)

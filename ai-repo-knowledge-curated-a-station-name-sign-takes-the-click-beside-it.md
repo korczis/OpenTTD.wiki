@@ -18,7 +18,7 @@ stations (`rail.rs` `build_rail_station`) and on its second for depots (`play.rs
 
 ---
 
-**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [README](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

@@ -40,7 +40,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console](ai-repo-workflows-substrate-gui-and-console-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [GUI and console: windows, widgets, viewport, input, hotkeys and the in-game console](ai-repo-workflows-substrate-gui-and-console-README) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

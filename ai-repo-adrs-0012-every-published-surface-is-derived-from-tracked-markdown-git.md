@@ -68,7 +68,7 @@ discovers it.
 
 ---
 
-**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Derived, not restated](research-concepts-derived-not-restated) · [OpenTTD · LLM & agent lab](Home) · [Published surfaces](research-mechanisms-published-surfaces)
+**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Derived, not restated](research-concepts-derived-not-restated) · [Published surfaces](research-mechanisms-published-surfaces) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

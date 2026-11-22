@@ -67,4 +67,4 @@ Full build + both gate tiers PASS at 98/98 once a base graphics set is present. 
 
 ---
 
-**Linked from 3 document(s):** [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Evidence and validation status](research-concepts-evidence-and-validation-status) · [README](Home) · [Research / validation layer](research-README)

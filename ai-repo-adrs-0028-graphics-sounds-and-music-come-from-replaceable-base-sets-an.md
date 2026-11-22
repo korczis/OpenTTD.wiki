@@ -37,7 +37,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [NewGRF: GRF scanning, staged loading, per-action and per-feature handlers, callbacks and sprite-group resolution](ai-repo-workflows-substrate-newgrf-README) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

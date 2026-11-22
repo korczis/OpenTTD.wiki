@@ -162,7 +162,7 @@ pie showData title Documents under .ai/repo/knowledge/ by epistemics
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 1 document(s):** [README](Home)
 
 
 <details><summary>Record metadata (11 fields)</summary>

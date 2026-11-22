@@ -28,7 +28,7 @@ overwritten on every sync, so an edit made there is lost.
 
 ---
 
-**Linked from 3 document(s):** [OpenTTD · LLM & agent lab](Home) · [Product features](ai-repo-features-README) · [Published surfaces](research-mechanisms-published-surfaces)
+**Linked from 3 document(s):** [Product features](ai-repo-features-README) · [Published surfaces](research-mechanisms-published-surfaces) · [README](Home)
 
 
 <details><summary>Record metadata (15 fields)</summary>

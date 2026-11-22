@@ -120,4 +120,4 @@ A default build (`OPTION_RESEARCH_INSTRUMENTATION=OFF`) does not contain any of 
 
 ---
 
-**Linked from 6 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [Co-play: the owner and the bot in one company](research-coplay) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [OpenTTD · LLM & agent lab](Home) · [Playing on official public servers: the vanilla client](research-vanilla-client) · [Research / validation layer](research-README)
+**Linked from 6 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [Co-play: the owner and the bot in one company](research-coplay) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Playing on official public servers: the vanilla client](research-vanilla-client) · [README](Home) · [Research / validation layer](research-README)

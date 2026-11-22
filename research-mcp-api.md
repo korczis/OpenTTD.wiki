@@ -63,4 +63,4 @@ the dedicated server) and `ScriptTown.GetName [0]` reads back "Prismatic City".
 
 ---
 
-**Linked from 4 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 4 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [README](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

@@ -80,7 +80,7 @@ no Majordomus validator for it yet (its use cases run Majordomus's own commands 
 
 ---
 
-**Linked from 4 document(s):** [Control panel](research-mechanisms-control-panel) · [Derived, not restated](research-concepts-derived-not-restated) · [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
+**Linked from 4 document(s):** [Control panel](research-mechanisms-control-panel) · [Derived, not restated](research-concepts-derived-not-restated) · [README](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

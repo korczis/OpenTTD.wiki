@@ -13,7 +13,7 @@ candidate line's monthly profit from the game's payment formula, vehicle speeds 
 assumptions (load factor, the share of supply a pair of stations catches). The game reports what
 each vehicle really earned last year.
 
-[`tools/research/mcp-rhai/src/calibrate.rs`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/mcp-rhai/src/calibrate.rs)
+[`tools/research/mcp-rhai/src/calibrate.rs`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/tools/research/mcp-rhai/src/calibrate.rs)
 compares the two:
 
 - A running line is a pair of stations that vehicles shuttle between (`openttd://vehicles`, two
@@ -107,4 +107,4 @@ flowchart LR
 
 ---
 
-**Linked from 10 document(s):** [Concepts: what the fork demonstrates](research-concepts-README) · [Desired-state reconciliation](research-concepts-desired-state-reconciliation) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Event bus and store](research-mechanisms-event-bus-and-store) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [Research / validation layer](research-README)
+**Linked from 10 document(s):** [Concepts: what the fork demonstrates](research-concepts-README) · [Desired-state reconciliation](research-concepts-desired-state-reconciliation) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Event bus and store](research-mechanisms-event-bus-and-store) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [README](Home) · [Research / validation layer](research-README)

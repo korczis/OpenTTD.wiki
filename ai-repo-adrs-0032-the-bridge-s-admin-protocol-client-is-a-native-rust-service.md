@@ -89,7 +89,7 @@ follow-up issues, preserving the existing HTTP contract and port-for-port behavi
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home) · [Prismatic ↔ OpenTTD bridge — architecture design](research-prismatic-bridge-ARCHITECTURE)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Prismatic ↔ OpenTTD bridge — architecture design](research-prismatic-bridge-ARCHITECTURE) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

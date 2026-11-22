@@ -156,4 +156,4 @@ rule that exists here and nowhere else is a bug.
 
 ---
 
-**Linked from 5 document(s):** [CLAUDE.md](CLAUDE) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)
+**Linked from 5 document(s):** [CLAUDE.md](CLAUDE) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [README](Home) · [Research / validation layer](research-README) · [Research-mode tooling](research-tooling)

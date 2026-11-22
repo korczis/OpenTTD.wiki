@@ -42,7 +42,7 @@ Upstream's deliberation is not in this repository, so no rejected alternative is
 
 ---
 
-**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [OpenTTD · LLM & agent lab](Home) · [Settings: declaration tables, settingsgen, config files, savegame and network sync](ai-repo-workflows-substrate-settings-README)
+**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [README](Home) · [Settings: declaration tables, settingsgen, config files, savegame and network sync](ai-repo-workflows-substrate-settings-README)
 
 
 <details><summary>Record metadata (9 fields)</summary>

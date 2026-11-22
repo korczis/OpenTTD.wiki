@@ -141,4 +141,4 @@ create one after closing.
 
 ---
 
-**Linked from 2 document(s):** [Fonts for OpenTTD](docs-fonts) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Fonts for OpenTTD](docs-fonts) · [README](Home)

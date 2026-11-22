@@ -69,7 +69,7 @@ Rank company AIs in **headless free-for-all matches** run by `tools/research/ai-
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

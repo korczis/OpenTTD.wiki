@@ -71,4 +71,4 @@ no command runs without an operator approval.
 
 ---
 
-**Linked from 4 document(s):** [OpenTTD · LLM & agent lab](Home) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 4 document(s):** [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

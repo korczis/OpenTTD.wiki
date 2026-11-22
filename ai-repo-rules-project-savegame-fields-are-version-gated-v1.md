@@ -21,7 +21,7 @@ ADR 0003, ADR 0008, `docs/savegame_format.md`.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
+**Linked from 2 document(s):** [README](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

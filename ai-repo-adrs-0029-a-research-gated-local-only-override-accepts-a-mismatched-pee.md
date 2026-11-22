@@ -79,7 +79,7 @@ Add a **research-gated, local-only, non-spoofing** acceptance policy over the re
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Network: lockstep multiplayer transport, command distribution, desync checks, admin port and coordinator](ai-repo-workflows-substrate-network-README) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

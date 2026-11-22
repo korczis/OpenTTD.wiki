@@ -51,7 +51,7 @@ input path does not, and leaves to the owner whether that is the intended bounda
 
 ---
 
-**Linked from 3 document(s):** [04 — Architecture Decision Record (Phase 4)](research-prismatic-mcp-04-architecture-decision-record) · [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [04 — Architecture Decision Record (Phase 4)](research-prismatic-mcp-04-architecture-decision-record) · [Architecture decisions](ai-repo-adrs-README) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

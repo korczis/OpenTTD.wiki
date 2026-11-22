@@ -326,4 +326,4 @@ genetic algorithm), [Rhai scripting](research-mechanisms-rhai-scripting), [Live 
 
 ---
 
-**Linked from 5 document(s):** [OpenTTD · LLM & agent lab](Home) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
+**Linked from 5 document(s):** [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)

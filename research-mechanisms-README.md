@@ -58,4 +58,4 @@ flowchart TB
 
 ---
 
-**Linked from 3 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [README](Home) · [Research / validation layer](research-README)
