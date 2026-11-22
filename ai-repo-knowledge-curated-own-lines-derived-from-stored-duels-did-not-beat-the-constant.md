@@ -50,7 +50,7 @@ the pairs of this table published into their own stores (each later derived half
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

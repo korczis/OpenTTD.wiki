@@ -16,6 +16,10 @@ Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the own
 
 Fixed by I0061: Stop, RotateToken and a world whose tick counter restarted (detail::WorldChanged) now clear every approval; the statement held at f069e8f0f5 and no longer does.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

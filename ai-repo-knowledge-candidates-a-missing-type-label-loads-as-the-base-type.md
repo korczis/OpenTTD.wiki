@@ -14,6 +14,10 @@ loaded network can silently change gauge, power and speed limits.
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-missing-type-label-loads-as-the-base-type` with evidence, or `majordomus knowledge reject a-missing-type-label-loads-as-the-base-type --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

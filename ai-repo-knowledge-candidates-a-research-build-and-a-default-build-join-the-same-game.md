@@ -12,6 +12,10 @@ participant of a multiplayer experiment on the same profile, and record it in th
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote a-research-build-and-a-default-build-join-the-same-game` with evidence, or `majordomus knowledge reject a-research-build-and-a-default-build-join-the-same-game --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

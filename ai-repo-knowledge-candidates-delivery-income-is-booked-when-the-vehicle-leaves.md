@@ -10,6 +10,10 @@ Sample money after departure.
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote delivery-income-is-booked-when-the-vehicle-leaves` with evidence, or `majordomus knowledge reject delivery-income-is-booked-when-the-vehicle-leaves --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

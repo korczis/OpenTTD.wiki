@@ -10,6 +10,10 @@ behind a version gate (rule `project.savegame-fields-are-version-gated`).
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote a-renamed-table-key-loses-its-value-silently` with evidence, or `majordomus knowledge reject a-renamed-table-key-loses-its-value-silently --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

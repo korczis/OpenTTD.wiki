@@ -34,6 +34,10 @@ never flew: 20 vehicles, 0 aircraft. They measure only `catchment_stops`, and ar
 - In these pairs the planned bot (with `a23cbe0df4`) beat the unplanned rival by about 21% on seed
   4242 in both arms. That is the fix's effect, not the defaults'.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (13 fields)</summary>
 

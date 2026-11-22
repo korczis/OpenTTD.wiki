@@ -16,6 +16,10 @@ into one client's state.
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote the-purchase-window-cost-query-builds-a-real-vehicle` with evidence, or `majordomus knowledge reject the-purchase-window-cost-query-builds-a-real-vehicle --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

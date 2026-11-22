@@ -24,7 +24,7 @@ the same bot and plan on seed 31337 went from 597075 to 995647 company value in 
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

@@ -16,6 +16,10 @@ or take the capacity from the link graph; never treat a train as empty.
 
 Superseded by f7d13d3c71 (2026-11-16 07:55, after this record was added at 86b8ff0723 04:41): openttd://vehicles now also publishes parts, consist_capacity and consist_count summed over v->Next() (src/prismatic_mcp/prismatic_mcp_entities.cpp:70-86 at 5778b8909c), the fix this record asked for. cargo_capacity alone is still the front vehicle's; a train no longer reads as empty.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

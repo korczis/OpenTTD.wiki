@@ -14,6 +14,10 @@ Ship or point a binary at the `lang/` directory built with it.
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-language-pack-must-match-the-binarys-english-txt` with evidence, or `majordomus knowledge reject a-language-pack-must-match-the-binarys-english-txt --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

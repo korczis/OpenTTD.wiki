@@ -10,6 +10,10 @@ machine starts the game with `-x`.
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote a-console-setting-change-rewrites-the-users-config` with evidence, or `majordomus knowledge reject a-console-setting-change-rewrites-the-users-config --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

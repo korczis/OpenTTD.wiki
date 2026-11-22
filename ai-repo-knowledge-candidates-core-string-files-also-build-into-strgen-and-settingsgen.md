@@ -15,6 +15,10 @@ symbol added to those files breaks the build of the tools, not of `openttd`. Gua
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote core-string-files-also-build-into-strgen-and-settingsgen` with evidence, or `majordomus knowledge reject core-string-files-also-build-into-strgen-and-settingsgen --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

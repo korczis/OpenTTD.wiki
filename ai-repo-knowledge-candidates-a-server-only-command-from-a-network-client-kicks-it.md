@@ -26,6 +26,10 @@ A tool that posts a command from a process that may be a network client checks t
 `CommandFlag::Server` against `_networking` and `_network_server` before posting, and refuses with an
 explanation instead (`ClientMayPost` on `research/mcp-full-auto` does this for the MCP actions).
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

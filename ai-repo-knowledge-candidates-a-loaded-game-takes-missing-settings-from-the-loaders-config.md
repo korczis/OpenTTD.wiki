@@ -10,6 +10,10 @@ value unless `src/saveload/afterload.cpp:AfterLoadGame` pins it. Record the conf
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote a-loaded-game-takes-missing-settings-from-the-loaders-config` with evidence, or `majordomus knowledge reject a-loaded-game-takes-missing-settings-from-the-loaders-config --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

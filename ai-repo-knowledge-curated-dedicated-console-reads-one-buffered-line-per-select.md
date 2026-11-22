@@ -20,7 +20,7 @@ the rest minutes later, each one released only by the next unrelated console wri
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

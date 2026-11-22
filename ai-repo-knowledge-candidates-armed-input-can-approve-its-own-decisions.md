@@ -14,6 +14,10 @@ Inferred from the source; not reproduced. Found by an independent model review a
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote armed-input-can-approve-its-own-decisions` with evidence, or `majordomus knowledge reject armed-input-can-approve-its-own-decisions --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

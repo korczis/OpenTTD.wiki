@@ -13,6 +13,10 @@ A console line that a tool parses is an interface. Change its text only with the
 commit, and verify the change with a running stack (`tools/research/mcp-e2e --no-gui --no-browser`
 with explicit free ports until "MCP up"), not with `tools/gate.sh research` alone.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

@@ -32,6 +32,10 @@ a tool's.
 Authored from the read and the live run of issue-less task t-20261118022636-0218; awaiting the
 owner's review.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

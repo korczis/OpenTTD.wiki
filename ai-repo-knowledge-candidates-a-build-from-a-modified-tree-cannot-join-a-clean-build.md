@@ -16,6 +16,10 @@ change the string, the tree state does.
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-build-from-a-modified-tree-cannot-join-a-clean-build` with evidence, or `majordomus knowledge reject a-build-from-a-modified-tree-cannot-join-a-clean-build --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

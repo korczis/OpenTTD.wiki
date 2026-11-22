@@ -10,6 +10,10 @@ commands (`src/script/script_instance.cpp`). Issue commands only from `Start()` 
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote a-script-command-outside-a-suspendable-context-is-fatal` with evidence, or `majordomus knowledge reject a-script-command-outside-a-suspendable-context-is-fatal --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

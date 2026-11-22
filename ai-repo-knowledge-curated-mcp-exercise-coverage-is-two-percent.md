@@ -50,7 +50,7 @@ Until this lands, report MCP coverage as exposure complete, exercise about 2%, n
 
 ---
 
-**Linked from 2 document(s):** [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

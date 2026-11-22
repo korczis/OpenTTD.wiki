@@ -13,6 +13,10 @@ which is exact only in single player.
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote post-in-a-network-game-only-sends` with evidence, or `majordomus knowledge reject post-in-a-network-game-only-sends --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

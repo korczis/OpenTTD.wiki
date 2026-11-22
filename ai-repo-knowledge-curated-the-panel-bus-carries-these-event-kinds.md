@@ -199,7 +199,7 @@ record whose `/api/db/query` could answer for it.
 
 ---
 
-**Linked from 3 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [Event bus and store](research-mechanisms-event-bus-and-store) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 4 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [Event bus and store](research-mechanisms-event-bus-and-store) · [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

@@ -43,13 +43,13 @@ Its layer is the [`.ai/`](ai-README) directory:
 
 **The game agents report to the same board.**
 
-- [`mcp-bus-blackboard`](https://github.com/korczis/OpenTTD/blob/1a1297fce2e5f661fc86a4110844a64366c944b3/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) subscribes
+- [`mcp-bus-blackboard`](https://github.com/korczis/OpenTTD/blob/993a12ec5f5653719321fdea3cd19be88abf1a91/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) subscribes
   to each control panel's event bus and posts a digest to the Majordomus board: one line per
   instance per game month, plus rare events (company founded or removed, a new world, decisions,
   `plan.*`). It is off by default and only subscribes to the panels
   ([mechanism: event bus and store](research-mechanisms-event-bus-and-store)).
 - Rhai scripts post with `board_post(claim, text)`, the Rhai side of
-  [`board.rs`](https://github.com/korczis/OpenTTD/blob/1a1297fce2e5f661fc86a4110844a64366c944b3/tools/research/mcp-rhai/src/board.rs)
+  [`board.rs`](https://github.com/korczis/OpenTTD/blob/993a12ec5f5653719321fdea3cd19be88abf1a91/tools/research/mcp-rhai/src/board.rs)
   ([mechanism: Rhai scripting](research-mechanisms-rhai-scripting)). The rail monitor posts problems
   as `openttd:<instance>:rail` and the steward posts its decisions as
   `openttd:<instance>:steward` ([`research/rail-steward.md`](research-rail-steward);

@@ -14,6 +14,10 @@ needs `map_x`/`map_y` (and `heightmap_height`) in its config to get the intended
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-heightmap-is-scaled-into-the-configured-map-and-sets-freeform-edges` with evidence, or `majordomus knowledge reject a-heightmap-is-scaled-into-the-configured-map-and-sets-freeform-edges --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

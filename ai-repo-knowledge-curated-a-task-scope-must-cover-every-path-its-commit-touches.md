@@ -20,7 +20,7 @@ push then went through.
 
 ---
 
-**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 4 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Knowledge](ai-repo-knowledge-README) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

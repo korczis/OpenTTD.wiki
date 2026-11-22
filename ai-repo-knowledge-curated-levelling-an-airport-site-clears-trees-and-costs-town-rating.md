@@ -46,7 +46,7 @@ caller's accounting; the replay is identical to the unit and logs 16947 and 3683
 
 ---
 
-**Linked from 3 document(s):** [LAN AI battle](research-ai-battle-README) · [OpenTTD · LLM & agent lab](Home) · [Town authority model](research-mechanisms-town-authority)
+**Linked from 4 document(s):** [Knowledge](ai-repo-knowledge-README) · [LAN AI battle](research-ai-battle-README) · [OpenTTD · LLM & agent lab](Home) · [Town authority model](research-mechanisms-town-authority)
 
 
 <details><summary>Record metadata (13 fields)</summary>

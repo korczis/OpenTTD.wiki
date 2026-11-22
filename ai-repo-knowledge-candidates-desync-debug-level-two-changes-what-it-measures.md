@@ -11,6 +11,10 @@ already logs every executed command to `commands-out.log` and writes `dmp_cmds` 
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote desync-debug-level-two-changes-what-it-measures` with evidence, or `majordomus knowledge reject desync-debug-level-two-changes-what-it-measures --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

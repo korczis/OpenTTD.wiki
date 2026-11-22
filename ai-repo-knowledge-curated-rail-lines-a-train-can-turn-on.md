@@ -125,7 +125,7 @@ single-seed difference of a few percent is therefore not evidence.
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [PrismaticAI](research-mechanisms-prismatic-ai)
+**Linked from 3 document(s):** [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home) · [PrismaticAI](research-mechanisms-prismatic-ai)
 
 
 <details><summary>Record metadata (13 fields)</summary>

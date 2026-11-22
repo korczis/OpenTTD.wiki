@@ -32,6 +32,10 @@ machine can read is a record nobody reads. Add a candidate beside the session re
 names; `doctor` names the ones version control does not hold, and the queue is measured
 against the policy's cap and age so that it is reviewed rather than accumulated.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

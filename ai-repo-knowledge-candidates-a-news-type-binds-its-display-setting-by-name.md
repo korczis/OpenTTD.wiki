@@ -13,6 +13,10 @@ Add or rename the row and the ini entry together and show one such item before c
 Authored from a read of the source at f8b1d52e80 (issue I0066); awaiting the owner's review.
 `majordomus knowledge promote a-news-type-binds-its-display-setting-by-name` with evidence, or `majordomus knowledge reject a-news-type-binds-its-display-setting-by-name --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

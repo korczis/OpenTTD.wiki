@@ -10,6 +10,10 @@ by line. A new log line in a covered path is a failure until `result.txt` is upd
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote a-regression-case-fails-on-any-stdout-or-changed-stderr-line` with evidence, or `majordomus knowledge reject a-regression-case-fails-on-any-stdout-or-changed-stderr-line --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 

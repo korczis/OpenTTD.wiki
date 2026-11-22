@@ -20,7 +20,7 @@ Re-verified against master at 5778b8909c (triage session ff4a0d12, 2026-11-17), 
 
 ---
 
-**Linked from 2 document(s):** [Deterministic lockstep](research-concepts-deterministic-lockstep) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Knowledge](ai-repo-knowledge-README) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

@@ -11,6 +11,10 @@ handler that reads `_settings_game`, a pool or `Random()` races the game loop an
 Authored from a read of the source at f069e8f0f5 (issue I0055); awaiting the owner's review.
 `majordomus knowledge promote link-graph-handlers-read-only-their-job` with evidence, or `majordomus knowledge reject link-graph-handlers-read-only-their-job --reason ...`.
 
+---
+
+**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+
 
 <details><summary>Record metadata (14 fields)</summary>
 
