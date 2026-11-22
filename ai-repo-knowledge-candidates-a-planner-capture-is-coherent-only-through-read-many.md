@@ -26,7 +26,7 @@ capture had been made when this was written (PR #44: NOT RUN). Awaiting the owne
 
 ---
 
-**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [Open findings](research-open-findings)
 
 
 <details><summary>Record metadata (13 fields)</summary>

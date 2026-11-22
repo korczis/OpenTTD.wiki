@@ -6,10 +6,10 @@ each line paying afterwards. The parts:
 - the bot (PrismaticAI, [`tools/research/prismatic-ai/`](tools-research-prismatic-ai-README))
   builds the line;
 - the Rhai steward
-  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/a5fd9a1938713636f931ff8477172b428147cb17/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
+  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
   line should run;
 - the Rhai monitor
-  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/a5fd9a1938713636f931ff8477172b428147cb17/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
+  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
   wrong to the Majordomus board;
 - the panel's Scripts page edits and runs these scripts, and reloads a running script when its
   file changes.
@@ -151,9 +151,9 @@ Every agent session sees the post in `majordomus_blackboard` and `majordomus_pee
 ## The Scripts page: an editor, services and hot reload
 
 The panel serves `/scripts` and `/scripts/<name>`
-([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/a5fd9a1938713636f931ff8477172b428147cb17/tools/research/mcp-panel/static/scripts.html),
-[`scripts.js`](https://github.com/korczis/OpenTTD/blob/a5fd9a1938713636f931ff8477172b428147cb17/tools/research/mcp-panel/static/scripts.js),
-[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/a5fd9a1938713636f931ff8477172b428147cb17/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
+([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/static/scripts.html),
+[`scripts.js`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/static/scripts.js),
+[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
 the panel's one shell.
 
 - **Library.** Every `.rhai` file of `$MCP_RHAI_PATH` (default `tools/research/mcp-panel/rhai`),
@@ -174,7 +174,9 @@ the panel's one shell.
   - The saved script runs in the background (`POST /api/services/start`, `/stop`), and its log
     streams into the page (`GET /api/services/log`).
   - **Hot reload:** a watcher looks every second, and a running service whose file, or any library
-    it imports, changed is restarted on the new text. This works for a Save on the page and for an
+    it imports, changed is restarted on the new text. A library in a subdirectory
+    (`import "policy/lib"`) counts, and a template import (`` import `policy/${name}` ``) counts
+    every script under its directory. This works for a Save on the page and for an
     edit in any editor. A change that does not parse leaves the old run going and says why in the
     log.
   - A file changed on disk is loaded into the page when the page holds no unsaved edit, and

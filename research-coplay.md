@@ -101,4 +101,4 @@ that check.
 
 ---
 
-**Linked from 3 document(s):** [Live arena](research-live-arena) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [Live arena](research-live-arena) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)

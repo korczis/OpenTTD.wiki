@@ -157,4 +157,4 @@ Each closes one row above without a new tracking record:
 
 ---
 
-**Linked from 3 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)

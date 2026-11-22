@@ -309,4 +309,4 @@ complete. The offline regression gate C1 is `PASS`.
 
 ---
 
-**Linked from 2 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [Open findings](research-open-findings) · [Research / validation layer](research-README)

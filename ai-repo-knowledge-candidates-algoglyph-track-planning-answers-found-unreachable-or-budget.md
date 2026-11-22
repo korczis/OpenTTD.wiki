@@ -26,7 +26,7 @@ evidence, or `majordomus knowledge reject algoglyph-track-planning-answers-found
 
 ---
 
-**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [Open findings](research-open-findings)
 
 
 <details><summary>Record metadata (13 fields)</summary>

@@ -25,7 +25,7 @@ awaiting the owner's review. `majordomus knowledge promote an-extracted-adr-is-a
 
 ---
 
-**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [Open findings](research-open-findings)
 
 
 <details><summary>Record metadata (13 fields)</summary>

@@ -24,7 +24,7 @@ Authored 2026-11-22 from the recorded run above; awaiting the owner's review.
 
 ---
 
-**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [Open findings](research-open-findings)
 
 
 <details><summary>Record metadata (13 fields)</summary>

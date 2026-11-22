@@ -29,7 +29,7 @@ review. `majordomus knowledge promote planner-v4-budgets-against-max-loan-not-mo
 
 ---
 
-**Linked from 1 document(s):** [Knowledge](ai-repo-knowledge-README)
+**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [Open findings](research-open-findings)
 
 
 <details><summary>Record metadata (14 fields)</summary>

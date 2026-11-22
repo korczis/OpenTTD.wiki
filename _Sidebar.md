@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (535)</summary>
+<details><summary><b>research</b> (536)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -101,6 +101,7 @@
 - [A loopback R&D game across a revision mismatch](research-net-compat)
 - [NoirGFX: the SIG NIHL noir base graphics set](research-noirgfx-README)
 - [NoirGFX: the owner's answers](research-noirgfx-owner-answers)
+- [Open findings](research-open-findings)
 - [Play in the browser](research-play-in-browser)
 - [Prismatic ↔ OpenTTD bridge — architecture design](research-prismatic-bridge-ARCHITECTURE)
 - [00 — Baseline (Phase 0)](research-prismatic-mcp-00-baseline)
@@ -589,8 +590,9 @@
 
 </details>
 
-<details><summary><b>tools</b> (8)</summary>
+<details><summary><b>tools</b> (9)</summary>
 
+- [Changed-line coverage](tools-coverage-README)
 - [tools/knowledge — source references in the AI layer](tools-knowledge-README)
 - [plan-github](tools-plan-github-README)
 - [Research Atlas](tools-research-atlas-README)
@@ -602,7 +604,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (312)</summary>
+<details><summary><b>.ai</b> (313)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -776,6 +778,7 @@
 - [A long-running job names its owner on every machine it uses, stays within each machine's floors, and stops without its author](ai-repo-rules-project-long-runs-are-owned-bounded-and-stoppable-v1)
 - [Every MCP surface is derived from one declaration, never listed by hand](ai-repo-rules-project-mcp-surfaces-are-derived-v1)
 - [A validation step that did not run is reported as NOT RUN, and an ambiguous result is not a pass](ai-repo-rules-project-never-report-unrun-validation-as-pass-v1)
+- [Every line a change adds or modifies is run by a test, and a Python line no test runs fails the gate](ai-repo-rules-project-new-code-tested-v1)
 - [A commit or a push needs an explicit instruction for this change, now](ai-repo-rules-project-no-commit-without-current-instruction-v1)
 - [Nothing from this fork reaches upstream OpenTTD](ai-repo-rules-project-no-upstream-interaction-v1)
 - [Every chart of the panel goes through one layer, is registered, maximizable and linked](ai-repo-rules-project-panel-charts-go-through-one-layer-v1)

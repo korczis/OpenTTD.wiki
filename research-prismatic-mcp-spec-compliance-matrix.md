@@ -36,4 +36,4 @@ were exercised over real HTTP+JSON-RPC in the in-game vertical (`10-in-game-runb
 
 ---
 
-**Linked from 3 document(s):** [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [Open findings](research-open-findings) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README)
