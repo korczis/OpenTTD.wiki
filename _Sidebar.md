@@ -587,9 +587,10 @@
 
 </details>
 
-<details><summary><b>tools</b> (5)</summary>
+<details><summary><b>tools</b> (6)</summary>
 
 - [tools/knowledge — source references in the AI layer](tools-knowledge-README)
+- [plan-github](tools-plan-github-README)
 - [noirgfx](tools-research-noirgfx-README)
 - [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README)
 - [Town model](tools-research-town-model-README)
