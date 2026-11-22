@@ -64,23 +64,23 @@ The full design trail, threat model and phase status start at
 
 | File | What it holds |
 |---|---|
-| [`cmake/Options.cmake`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/cmake/Options.cmake) | the two options; MCP refuses to configure without research instrumentation |
-| [`src/prismatic_mcp/CMakeLists.txt`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/CMakeLists.txt) | adds the module only under `OPTION_PRISMATIC_MCP_SERVER` |
-| [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp.h) | lifecycle API: `Init`, `Poll`, `Start`, `Stop`, token |
-| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_server.cpp) | HTTP and JSON-RPC, resources, approvals, decision trace |
-| [`src/prismatic_mcp/prismatic_mcp_commands.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_commands.cpp) | one tool per game command, derived from the command table |
-| [`src/prismatic_mcp/prismatic_mcp_params.hpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_params.hpp) | JSON to command parameter conversion by declared type |
-| [`src/prismatic_mcp/prismatic_mcp_api.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_api.cpp) | the Script API as tools, through private script engines |
-| [`src/prismatic_mcp/prismatic_mcp_ai.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_ai.cpp) | `openttd.ai.*`: company AIs and their settings |
-| [`src/prismatic_mcp/prismatic_mcp_world.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_world.cpp), [`prismatic_mcp_graph.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_graph.cpp), [`prismatic_mcp_entities.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_entities.cpp) | map, terrain, entities and the world graph as resources |
-| [`src/prismatic_mcp/prismatic_mcp_view.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_view.cpp), [`prismatic_mcp_ui.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_ui.cpp), [`prismatic_mcp_menu.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_menu.cpp) | the local window, interface as data, armed input, the toolbar menu |
-| [`src/prismatic_mcp/prismatic_mcp_console.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/prismatic_mcp/prismatic_mcp_console.cpp) | the `mcp` console command family over the same catalogue |
-| [`src/openttd.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/openttd.cpp) | the three call sites: `Init`, `Poll`, `Shutdown` |
+| [`cmake/Options.cmake`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/cmake/Options.cmake) | the two options; MCP refuses to configure without research instrumentation |
+| [`src/prismatic_mcp/CMakeLists.txt`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/CMakeLists.txt) | adds the module only under `OPTION_PRISMATIC_MCP_SERVER` |
+| [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp.h) | lifecycle API: `Init`, `Poll`, `Start`, `Stop`, token |
+| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_server.cpp) | HTTP and JSON-RPC, resources, approvals, decision trace |
+| [`src/prismatic_mcp/prismatic_mcp_commands.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_commands.cpp) | one tool per game command, derived from the command table |
+| [`src/prismatic_mcp/prismatic_mcp_params.hpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_params.hpp) | JSON to command parameter conversion by declared type |
+| [`src/prismatic_mcp/prismatic_mcp_api.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_api.cpp) | the Script API as tools, through private script engines |
+| [`src/prismatic_mcp/prismatic_mcp_ai.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_ai.cpp) | `openttd.ai.*`: company AIs and their settings |
+| [`src/prismatic_mcp/prismatic_mcp_world.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_world.cpp), [`prismatic_mcp_graph.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_graph.cpp), [`prismatic_mcp_entities.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_entities.cpp) | map, terrain, entities and the world graph as resources |
+| [`src/prismatic_mcp/prismatic_mcp_view.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_view.cpp), [`prismatic_mcp_ui.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_ui.cpp), [`prismatic_mcp_menu.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_menu.cpp) | the local window, interface as data, armed input, the toolbar menu |
+| [`src/prismatic_mcp/prismatic_mcp_console.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_console.cpp) | the `mcp` console command family over the same catalogue |
+| [`src/openttd.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/openttd.cpp) | the three call sites: `Init`, `Poll`, `Shutdown` |
 
 ## How it is tested
 
 - **Catch2 unit tests** tagged `[prismatic_mcp]` in
-  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/2f6e34fad28a6e47cd7f87cd4390caf9f0c3cd54/src/tests/test_prismatic_mcp.cpp): bearer parsing,
+  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/tests/test_prismatic_mcp.cpp): bearer parsing,
   constant-time compare, parameter conversion, the approval state machine, the toolbar menu, the
   console family, read-only annotations. `tools/gate.sh research` builds the research binary and
   runs them.
