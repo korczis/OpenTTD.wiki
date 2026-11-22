@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `policy`, and the command tha
 
 `mj_validate_policy` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/02_doctor_basic.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

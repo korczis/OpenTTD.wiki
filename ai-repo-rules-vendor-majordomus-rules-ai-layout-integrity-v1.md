@@ -34,3 +34,7 @@ A violation is a `FAIL` finding under the category `layout`, and the command tha
 # Verification
 
 `mj_validate_ai_layout` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/01_init.sh` proves it, and CI runs that case.
+
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)

@@ -15,6 +15,10 @@ Nothing decides this rule directly, so a violation is reported by nobody; it is 
 
 The enforced rules whose `depends_on` names this one carry the validators, the tests and the CI wiring. `majordomus doctrine list` shows them.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (10 fields)</summary>
 

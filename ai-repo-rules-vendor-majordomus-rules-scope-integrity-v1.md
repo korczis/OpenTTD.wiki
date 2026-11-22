@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `scope`, and the command that
 
 `mj_validate_scope` decides it, dispatched from `check, finish, watch`. The behavioural case `test/cases/04_start_check.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

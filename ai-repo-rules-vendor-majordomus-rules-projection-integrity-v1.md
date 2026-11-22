@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `projection`, and the command
 
 `mj_validate_projection` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/03_update.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

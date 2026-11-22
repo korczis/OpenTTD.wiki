@@ -27,6 +27,10 @@ case `test/cases/30_command_registry.sh` proves it, `test/cases/35_future_comman
 that a command added to the dispatcher alone is refused by every surface that owes it
 something, and CI runs both.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

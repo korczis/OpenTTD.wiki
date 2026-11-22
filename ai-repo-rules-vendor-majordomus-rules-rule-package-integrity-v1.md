@@ -34,3 +34,7 @@ A violation is a `FAIL` finding under the category `rules`, and the command that
 # Verification
 
 `mj_validate_rule_package` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/67_rule_dag.sh` proves it, and CI runs that case.
+
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)

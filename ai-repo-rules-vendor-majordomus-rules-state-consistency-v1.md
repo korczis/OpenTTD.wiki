@@ -35,3 +35,7 @@ A violation is a `FAIL` finding under the category `state`, and the command that
 # Verification
 
 `mj_validate_state` decides it, dispatched from `check, finish, watch`. The behavioural case `test/cases/04_start_check.sh` proves it, and CI runs that case.
+
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)

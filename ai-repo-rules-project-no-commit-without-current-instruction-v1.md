@@ -22,7 +22,7 @@ ADR 0011, `AGENTS.md` (Ground rules).
 
 ---
 
-**Linked from 2 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

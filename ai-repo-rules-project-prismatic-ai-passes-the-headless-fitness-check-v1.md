@@ -35,7 +35,7 @@ The gate fails with it.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

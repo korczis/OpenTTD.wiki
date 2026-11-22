@@ -26,6 +26,10 @@ one reports the rule as skipped.
 `mj_validate_command_coverage` decides it, dispatched from `doctor, watch`. The behavioural
 case `test/cases/31_command_coverage.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

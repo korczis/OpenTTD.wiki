@@ -17,6 +17,10 @@ A violation is a `FAIL` finding under the category `adr`, naming the file and ev
 
 `mj_validate_adr` decides it, dispatched from `doctor, watch`; `majordomus adr check` runs the same examination on demand and prints its counts. The behavioural case `test/cases/99_adr.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

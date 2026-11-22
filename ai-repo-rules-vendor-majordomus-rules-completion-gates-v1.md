@@ -78,6 +78,10 @@ finding; `check` and every other outcome report it without refusing.
 `test/cases/578_an_unknown_gate_refuses_completed.sh` proves that an unreadable verdict refuses
 `completed` and nothing else; CI runs both.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

@@ -66,6 +66,10 @@ work is named and that the exhaust is not. Its last section removes a declaratio
 the path comes back, which is what shows the exclusion came from the declaration and not
 from a constant in the classifier.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

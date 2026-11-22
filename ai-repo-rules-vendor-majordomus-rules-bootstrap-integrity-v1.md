@@ -20,6 +20,10 @@ A violation is a `FAIL` finding under the category `bootstrap` (`rule-refs` for 
 
 `mj_validate_bootstrap` decides it, dispatched from `doctor, watch`. The behavioural cases `test/cases/03_update.sh` and `test/cases/899_a_bootstrap_names_only_rules_in_force.sh` (the rule ids and both grades) prove it, and CI runs them.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

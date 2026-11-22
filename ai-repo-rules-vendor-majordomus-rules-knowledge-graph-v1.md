@@ -51,6 +51,10 @@ proves the command's verdict, the doctor and watch levels, that doctor names the
 buildable, and that nothing is written. `test/cases/74_knowledge_edges.sh` proves the
 compiler's own refusals.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

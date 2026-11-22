@@ -30,6 +30,10 @@ the refusal is recorded like every other, naming this rule. `partial`, `blocked`
 and `failed` are not refused: a worker whose server never came up still has a way out. A
 repository that declares no enabled mesh is not judged at all.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

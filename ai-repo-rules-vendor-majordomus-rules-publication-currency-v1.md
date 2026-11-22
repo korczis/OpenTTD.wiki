@@ -103,3 +103,7 @@ exits 0, one that exits 10, one that exits 12 (refused, and named as unreachable
 declares no such gate, and one finishing with an outcome other than `completed`;
 `test/cases/578_an_unknown_gate_refuses_completed.sh` proves the unreachable refusal beside the
 completion-gates reader's.
+
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)

@@ -63,6 +63,10 @@ establish or record it again. `finish` exits 10 and writes nothing.
 `mj_validate_obligations` decides it, dispatched from `check, finish`. The behavioural case
 `test/cases/103_obligations.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

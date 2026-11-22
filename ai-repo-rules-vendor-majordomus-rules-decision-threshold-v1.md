@@ -52,6 +52,10 @@ Review, with `majordomus adr affected --base <ref>` as the aid: it lists the dec
 own file or whose named paths the change set touches. `test/cases/99_adr.sh` proves that
 listing, and the format checks it depends on, by mutation.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

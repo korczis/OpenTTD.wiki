@@ -15,6 +15,10 @@ A violation is a `WARN` finding under the category `layout`; the command continu
 
 `mj_validate_layout` decides it, dispatched from `doctor`. The behavioural case `test/cases/25_continuity_lifecycle.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

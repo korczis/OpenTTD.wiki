@@ -63,3 +63,7 @@ case `test/cases/63_session_records.sh` proves it by mutation: a record with an 
 with an absolute path, with a duplicate identity and with an unknown schema, each refused by
 name; and one closed episode that reaches the index, the graph and the listing without
 anything being registered. ADR 0014 records the decision.
+
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)

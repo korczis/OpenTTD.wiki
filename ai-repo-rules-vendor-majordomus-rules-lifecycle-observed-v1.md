@@ -50,6 +50,10 @@ exits 10. Under `watch` the same violation is reported as drift and the command 
 runs against the exact state that stopped it, the second that health goes red when the writer
 stops — and CI runs both.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

@@ -25,6 +25,10 @@ the policy key `use_cases_covered` refuses completion.
 `mj_validate_use_case_coverage` decides it, dispatched from `doctor, check, finish`. The
 behavioural case `test/cases/94_use_cases.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

@@ -32,6 +32,10 @@ answer for a tree with any problem rather than answering partially.
 `mj_validate_context` decides it, dispatched from `doctor, watch`. The behavioural case
 `test/cases/69_context_documents.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

@@ -13,7 +13,7 @@ base graphics set its regression cases need on macOS.
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Product features](ai-repo-features-README)
 
 
 <details><summary>Record metadata (17 fields)</summary>

@@ -101,6 +101,10 @@ library functions — through a live episode, an orphan, a reconciliation and a 
 a fake credential through the real capture path to assert the persisted representation does
 not carry it. CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

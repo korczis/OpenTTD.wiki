@@ -55,6 +55,10 @@ exits 10. Under `watch` the same violation is reported as drift and the command 
 behavioural case `test/cases/32_schema_integrity.sh` proves them by removing a kind's schema,
 adding a schema no kind names, and adding a path no source claims, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

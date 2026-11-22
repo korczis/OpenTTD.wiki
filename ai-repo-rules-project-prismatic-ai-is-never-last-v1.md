@@ -35,7 +35,7 @@ fitness`, and `tools/research/test_ai_battle.py` (`test_fitness_fails_when_a_nev
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

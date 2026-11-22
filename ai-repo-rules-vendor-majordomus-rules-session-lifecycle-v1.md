@@ -85,6 +85,10 @@ decides the provider state, both dispatched from `doctor, watch`. The behavioura
 the briefing the start event writes and the silence of the other two; `test/cases/55_session_context.sh` proves the document's
 contract and the findings each mutation of it produces. ADR 0015 records the decision; ADR 0017 records the briefing and the compaction event.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

@@ -60,6 +60,10 @@ the provider, the third that health goes red when the writer stops and clears wh
 derivation is written, and that a lifecycle source with the call removed is named — and CI
 runs all three.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

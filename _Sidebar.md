@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (527)</summary>
+<details><summary><b>research</b> (528)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -68,6 +68,7 @@
 - [Evidence and validation status](research-concepts-evidence-and-validation-status)
 - [Human in the loop](research-concepts-human-in-the-loop)
 - [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
+- [Co-play: the owner and the bot in one company](research-coplay)
 - [Duel evidence audit and a frozen duel set](research-duel-evidence-audit)
 - [Experiment report:](research-experiment-template)
 - [Incident 2026-11-19 to 11-22: an unowned AI battle held three machines, and master's CI broke twice](research-incident-2026-11-19-ai-battle-overload)

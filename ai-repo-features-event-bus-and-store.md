@@ -25,7 +25,7 @@ the fit it reports (I0085); Prismatic's own fit and AlgoGlyph's subscriber are n
 
 ---
 
-**Linked from 2 document(s):** [Event bus and store](research-mechanisms-event-bus-and-store) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Event bus and store](research-mechanisms-event-bus-and-store) · [OpenTTD · LLM & agent lab](Home) · [Product features](ai-repo-features-README)
 
 
 <details><summary>Record metadata (16 fields)</summary>

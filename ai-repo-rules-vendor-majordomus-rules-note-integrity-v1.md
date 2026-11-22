@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `note`, and the command that 
 
 `mj_validate_note` decides it, dispatched from `finish`. The behavioural case `test/cases/06_finish.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

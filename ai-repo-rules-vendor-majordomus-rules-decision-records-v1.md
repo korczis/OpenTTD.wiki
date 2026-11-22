@@ -15,6 +15,10 @@ A violation is a `WARN` finding under the category `records`; the command contin
 
 `mj_validate_decisions` decides it, dispatched from `check, doctor, watch`. The behavioural case `test/cases/21_decision_question.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

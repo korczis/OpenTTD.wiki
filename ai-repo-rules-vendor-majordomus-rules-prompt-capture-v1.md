@@ -132,6 +132,10 @@ synthetic payload through the shim and reads back both halves, so `verified` mea
 was produced and not merely that the hook ran. The behavioural case
 `test/cases/29_prompt_capture.sh` proves them, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

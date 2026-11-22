@@ -22,7 +22,7 @@ Advisory: a reviewer reports new capability written in a less preferred language
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `doctrine`, and the command t
 
 `mj_validate_doctrine_wiring` decides it, dispatched from `doctor`. The behavioural case `test/cases/18_doctrine_wiring.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `records`, and the command th
 
 `mj_validate_ledger` decides it, dispatched from `check, doctor, watch`. The behavioural case `test/cases/22_history.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

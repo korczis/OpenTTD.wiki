@@ -26,7 +26,7 @@ start, or a difference inside the rival's spread, and the claim is reported as i
 
 ---
 
-**Linked from 5 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 6 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [OpenTTD · LLM & agent lab](Home) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

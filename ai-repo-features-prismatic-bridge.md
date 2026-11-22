@@ -20,7 +20,7 @@ vanilla server the only control is still rcon `start_ai`/`reload_ai`, which rest
 
 ---
 
-**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)
+**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Product features](ai-repo-features-README)
 
 
 <details><summary>Record metadata (16 fields)</summary>

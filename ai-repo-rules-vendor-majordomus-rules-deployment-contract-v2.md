@@ -68,6 +68,10 @@ header, their port and `generate --check`, and
 `test/cases/3820_a_deployment_renders_its_providers_files.sh` renders a provider's files
 from a fixture object.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

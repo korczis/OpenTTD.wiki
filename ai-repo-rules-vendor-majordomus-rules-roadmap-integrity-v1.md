@@ -26,6 +26,10 @@ A violation is a `FAIL` finding under the category `roadmap`, and the command th
 
 `mj_validate_roadmap` decides it, dispatched from `doctor, watch`. The behavioural cases `test/cases/49_roadmap_doctrine.sh` and `test/cases/3102_a_milestone_version_is_inferred.sh` prove it, and CI runs them.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

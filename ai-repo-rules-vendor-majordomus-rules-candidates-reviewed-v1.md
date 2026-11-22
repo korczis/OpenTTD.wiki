@@ -65,6 +65,10 @@ case `test/cases/711_candidates_are_reviewed_not_accumulated.sh` proves it — t
 age, the untracked file and the missing key are each a finding of the right level, and
 `watch` is unaffected — and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

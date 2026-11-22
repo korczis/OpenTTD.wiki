@@ -3,7 +3,7 @@
 **RESEARCH-ONLY.** The live arena is the visible counterpart of the [LAN AI battle](research-ai-battle-README).
 It has the same contestants as the battle: PrismaticAI from this repository, its `solo-max`
 variant, and four AIs from BaNaNaS. They play one game that you watch in an OpenTTD window and in
-the control panel. A Rhai service, [`arena.rhai`](https://github.com/korczis/OpenTTD/blob/59758cb128af84f60575682e41addfef6afc12d9/tools/research/mcp-panel/rhai/arena.rhai),
+the control panel. A Rhai service, [`arena.rhai`](https://github.com/korczis/OpenTTD/blob/fced6596686047f1d5017ce75b50a32ef6cfad0a/tools/research/mcp-panel/rhai/arena.rhai),
 holds the lineup as desired state. Editing the file changes the running game within seconds,
 without a restart. Nothing under `src/` changes.
 
@@ -31,6 +31,13 @@ tools/research/mcp-e2e --no-browser        # server, MCP, PrismaticAI, panel :88
 curl -s -X POST 127.0.0.1:8800/api/services/start -H 'content-type: application/json' \
   -d '{"name":"arena"}'                    # or Start on http://127.0.0.1:8800/scripts/arena
 ```
+
+To play in the arena yourself, together with PrismaticAI in its own company, add `--arm-input --coplay` to
+`mcp-e2e` ([coplay.md](research-coplay)). The lineup then fills eight companies, and you are in the first one.
+Without the battle's `fetch` cache, the panel's `POST /api/content/download {ids}` fetches the four
+BaNaNaS AIs and their libraries (ids from `GET /api/content?q=<name>`). The console's `rescan_ai` makes
+the running server list them. The files land in the panel's temporary personal directory
+(`content_download/ai/`), so copy them to `~/Documents/OpenTTD/ai/` for the next start.
 
 `mcp-e2e` builds the panel with cargo. If your `~/.cargo/config.toml` sets `-C lto` in a target's
 `rustflags`, cargo's build scripts fail with "options `-C embed-bitcode=no` and `-C lto` are
@@ -123,8 +130,8 @@ run the code from before that commit, and only company 6 runs it.
 
 | Path | What it holds |
 |---|---|
-| [`tools/research/mcp-panel/rhai/arena.rhai`](https://github.com/korczis/OpenTTD/blob/59758cb128af84f60575682e41addfef6afc12d9/tools/research/mcp-panel/rhai/arena.rhai) | the lineup and the reconciling service |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/59758cb128af84f60575682e41addfef6afc12d9/tools/research/mcp-panel/rhai/ttd.rhai) | `start_ai`, `companies`, `state`, `news`, used by the arena |
+| [`tools/research/mcp-panel/rhai/arena.rhai`](https://github.com/korczis/OpenTTD/blob/fced6596686047f1d5017ce75b50a32ef6cfad0a/tools/research/mcp-panel/rhai/arena.rhai) | the lineup and the reconciling service |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/fced6596686047f1d5017ce75b50a32ef6cfad0a/tools/research/mcp-panel/rhai/ttd.rhai) | `start_ai`, `companies`, `state`, `news`, used by the arena |
 | [`research/mechanisms/rhai-scripting.md`](research-mechanisms-rhai-scripting) | the engine, derived functions, services and hot reload |
 | [`research/ai-battle/README.md`](research-ai-battle-README) | the headless battle with the same contestants |
 
@@ -136,4 +143,4 @@ run the code from before that commit, and only company 6 runs it.
 
 ---
 
-**Linked from 6 document(s):** [Battle brain and live tuner](research-battle-brain) · [Battle post-mortem](research-battle-postmortem) · [LAN AI battle](research-ai-battle-README) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting)
+**Linked from 7 document(s):** [Battle brain and live tuner](research-battle-brain) · [Battle post-mortem](research-battle-postmortem) · [Co-play: the owner and the bot in one company](research-coplay) · [LAN AI battle](research-ai-battle-README) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting)

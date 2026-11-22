@@ -57,6 +57,10 @@ and a superseded record with no reason are each refused, the second that `verifi
 written only by the promotion act with evidence and that rejection supersedes with a reason
 — and CI runs both.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

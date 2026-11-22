@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `regression`, and the command
 
 `mj_validate_profile_requirements` decides it, dispatched from `finish`. The behavioural case `test/cases/16_profiles.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 

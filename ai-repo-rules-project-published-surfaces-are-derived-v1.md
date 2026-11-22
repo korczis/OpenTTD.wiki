@@ -35,7 +35,7 @@ ADR 0012, `tools/surfaces/README.md`, `.github/workflows/surfaces.yml`, `surface
 
 ---
 
-**Linked from 3 document(s):** [Derived, not restated](research-concepts-derived-not-restated) · [OpenTTD · LLM & agent lab](Home) · [Published surfaces](research-mechanisms-published-surfaces)
+**Linked from 4 document(s):** [Derived, not restated](research-concepts-derived-not-restated) · [OpenTTD · LLM & agent lab](Home) · [Published surfaces](research-mechanisms-published-surfaces) · [Repository rules](ai-repo-rules-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

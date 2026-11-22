@@ -15,6 +15,10 @@ A violation is a `FAIL` finding under the category `prompt`, and the command tha
 
 `mj_validate_prompts` decides it, dispatched from `doctor, watch`. The behavioural case `test/cases/24_prompt_search.sh` proves it, and CI runs that case.
 
+---
+
+**Linked from 1 document(s):** [Repository rules](ai-repo-rules-README)
+
 
 <details><summary>Record metadata (11 fields)</summary>
 
