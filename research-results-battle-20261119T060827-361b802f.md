@@ -97,4 +97,4 @@ Derived from `battle-20261119T060827-361b802f.json` by `tools/research/ai-battle
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 1 document(s):** [Research / validation layer](research-README)

@@ -24,3 +24,7 @@ Outputs, all generated:
 
 Re-run it after an engine change touching town ratings. The JSON's `sources` lists the blob id of
 every file a rule came from.
+
+---
+
+**Linked from 1 document(s):** [OpenTTD · LLM & agent lab](Home)

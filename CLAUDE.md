@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `korczis/OpenTTD` is a personal academic research fork (public on GitHub) used as a validation target for the Prismatic platform, not staged for upstream contribution. The full ground rules, the four-kinds-of-change distinction, and the layered validation model (`tools/gate.sh`, `research/`) live in [AGENTS.md](AGENTS) and apply to Claude Code exactly as to any other agent — read that first. This file only adds Claude-specific workflow notes and OpenTTD's own technical reference (build/run/test, architecture, code style) on top.
 
-One concrete example of research-mode work living in this fork: [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/01181b748596ce931002274ef5e698af2b038d33/src/prismatic_mcp) is an embedded, research-only, compile-gated MCP server (default OFF, requires `OPTION_RESEARCH_INSTRUMENTATION=ON`) — see [`research/prismatic-mcp/README.md`](research-prismatic-mcp-README) for what's actually implemented vs. staged before assuming either.
+One concrete example of research-mode work living in this fork: [`src/prismatic_mcp/`](https://github.com/korczis/OpenTTD/tree/b2c471bcc01340f297040fcd01b3faf5ee1af325/src/prismatic_mcp) is an embedded, research-only, compile-gated MCP server (default OFF, requires `OPTION_RESEARCH_INSTRUMENTATION=ON`) — see [`research/prismatic-mcp/README.md`](research-prismatic-mcp-README) for what's actually implemented vs. staged before assuming either.
 
 ## Research mode: internals, debugging, and instrumentation
 
@@ -87,7 +87,7 @@ This runs both the C++ unit tests (`src/tests/`, Catch2-based, see `src/tests/CM
 
 For this fork's own layered validation (smoke/change/full — see [AGENTS.md](AGENTS)), use `tools/gate.sh` instead of calling cmake/ctest by hand; it wraps exactly these commands with the right tier of cost for the situation.
 
-Documentation is published from the repository, never by hand: after editing Markdown or an `.ai/` record, run `tools/surfaces/surfaces sync` (regenerates the tables between `surfaces:begin`/`surfaces:end` markers) and `tools/surfaces/surfaces check` (the pre-commit hook runs it too). See [`tools/surfaces/README.md`](tools-surfaces-README).
+Documentation is published from the repository, never by hand: after editing Markdown or an `.ai/` record, run `tools/surfaces/surfaces sync` (runs every generator `surfaces.toml` declares, then regenerates the tables between `surfaces:begin`/`surfaces:end` markers) and `tools/surfaces/surfaces check` (the pre-commit hook runs it too). See [`tools/surfaces/README.md`](tools-surfaces-README).
 
 There is no separate lint step beyond compiler warnings (build is warning-heavy: `-Wall -Wextra -Wcast-qual -Wundef ...`) and the coding-style/commit-message checks enforced by CI and the git hooks described below.
 
