@@ -594,7 +594,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (301)</summary>
+<details><summary><b>.ai</b> (302)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -653,6 +653,7 @@
 - [Candidate records](ai-repo-knowledge-candidates-README)
 - [Held-start duel pairs on three seeds did not confirm air_add_waiting=10 with catchment_stops=8, which won the paired battle](ai-repo-knowledge-candidates-held-start-duel-pairs-did-not-confirm-the-air-and-catchment-defaults)
 - [MCP approvals outlive a server stop, a token rotation and a new world; only their tick TTL and use retire them](ai-repo-knowledge-candidates-mcp-approvals-survive-stop-rotation-and-a-new-world)
+- [PrismaticAI trails AAAHogEx on network breadth; raising its caps or growing its stations does not close the gap](ai-repo-knowledge-candidates-prismatic-ai-falls-behind-aaahogex-on-breadth-not-caps)
 - [openttd://vehicles reports the front vehicle's cargo capacity only, so a train led by an engine shows 0](ai-repo-knowledge-candidates-vehicles-resource-gives-the-front-vehicles-capacity-only)
 - [Curated notes](ai-repo-knowledge-curated-README)
 - [A PrismaticAI change that moves a few units of money in every game sends exact replays down other paths](ai-repo-knowledge-curated-a-bot-change-that-moves-money-in-every-game-replays-as-chaos)
