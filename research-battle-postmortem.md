@@ -175,9 +175,9 @@ prints both timings on every run. DuckDB writes go in one transaction.
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/postmortem.rs`](https://github.com/korczis/OpenTTD/blob/c2384b1539f1742ec669b86504eabd603c9eaa98/tools/research/mcp-rhai/src/postmortem.rs) | the analysis, thresholds, remedies and Markdown; pure, with unit tests |
-| [`tools/research/mcp-rhai/src/bin/battle-postmortem.rs`](https://github.com/korczis/OpenTTD/blob/c2384b1539f1742ec669b86504eabd603c9eaa98/tools/research/mcp-rhai/src/bin/battle-postmortem.rs) | reading the store or JSON, rayon, DuckDB output, `check` |
-| [`research/results/postmortem-*.json`](https://github.com/korczis/OpenTTD/tree/c2384b1539f1742ec669b86504eabd603c9eaa98/research/results) / `.md` | the records |
+| [`tools/research/mcp-rhai/src/postmortem.rs`](https://github.com/korczis/OpenTTD/blob/bfa07b471fee5d0b240adc01ae8b17e5551f35d6/tools/research/mcp-rhai/src/postmortem.rs) | the analysis, thresholds, remedies and Markdown; pure, with unit tests |
+| [`tools/research/mcp-rhai/src/bin/battle-postmortem.rs`](https://github.com/korczis/OpenTTD/blob/bfa07b471fee5d0b240adc01ae8b17e5551f35d6/tools/research/mcp-rhai/src/bin/battle-postmortem.rs) | reading the store or JSON, rayon, DuckDB output, `check` |
+| [`research/results/postmortem-*.json`](https://github.com/korczis/OpenTTD/tree/bfa07b471fee5d0b240adc01ae8b17e5551f35d6/research/results) / `.md` | the records |
 
 Tested by `cargo test --bin battle-postmortem`: a stalled bot, a hoarding bot, a winner with cash
 but no cause, an unfinished match, a replay, and an edition that is deterministic in any input
