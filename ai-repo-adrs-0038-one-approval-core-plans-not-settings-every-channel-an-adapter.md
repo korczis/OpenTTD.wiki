@@ -122,7 +122,7 @@ peers to be consulted. Each one needs a test that proves it.
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [README](Home)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [README](Home)
 
 
 <details><summary>Record metadata (9 fields)</summary>

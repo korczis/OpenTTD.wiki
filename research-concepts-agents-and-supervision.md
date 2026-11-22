@@ -43,19 +43,26 @@ Its layer is the [`.ai/`](ai-README) directory:
 
 **The game agents report to the same board.**
 
-- [`mcp-bus-blackboard`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) subscribes
+- [`mcp-bus-blackboard`](https://github.com/korczis/OpenTTD/blob/6d1eda39e1b3616b1357b39d7c778fdbd8709c18/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) subscribes
   to each control panel's event bus and posts a digest to the Majordomus board: one line per
   instance per game month, plus rare events (company founded or removed, a new world, decisions,
   `plan.*`). It is off by default and only subscribes to the panels
   ([mechanism: event bus and store](research-mechanisms-event-bus-and-store)).
 - Rhai scripts post with `board_post(claim, text)`, the Rhai side of
-  [`board.rs`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/tools/research/mcp-rhai/src/board.rs)
+  [`board.rs`](https://github.com/korczis/OpenTTD/blob/6d1eda39e1b3616b1357b39d7c778fdbd8709c18/tools/research/mcp-rhai/src/board.rs)
   ([mechanism: Rhai scripting](research-mechanisms-rhai-scripting)). The rail monitor posts problems
   as `openttd:<instance>:rail` and the steward posts its decisions as
   `openttd:<instance>:steward` ([`research/rail-steward.md`](research-rail-steward);
   [mechanism: rail steward and monitor](research-mechanisms-rail-steward-and-monitor)).
 - A coding session that reads the board therefore sees the running games, without subscribing to
   ZeroMQ.
+
+**What keeps the game agents running.** Reporting to the board is not supervision of the agents
+themselves. `mcp-e2e` restarts the clients and helpers it started whenever one exits. The panel
+restarts a Rhai service that ended with an error, or that passed the stall limit it declares,
+with a growing wait, and gives up after a run of quick failures. Neither one acts in the game.
+[Who keeps what running](research-mcp-control#who-keeps-what-running) lists what each one notices
+and what it misses.
 
 ## In the real world
 

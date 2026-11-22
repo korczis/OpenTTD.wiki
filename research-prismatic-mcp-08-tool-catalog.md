@@ -81,4 +81,4 @@ no command runs without an operator approval.
 
 ---
 
-**Linked from 4 document(s):** [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 5 document(s):** [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

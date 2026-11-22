@@ -49,7 +49,7 @@ is for its own fleet size, divided per vehicle.
 
 ---
 
-**Linked from 6 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [Knowledge](ai-repo-knowledge-README) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [README](Home)
+**Linked from 7 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Capability matrix: what every capability runs on today](research-capability-matrix) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [Knowledge](ai-repo-knowledge-README) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Portfolio under a budget](research-concepts-portfolio-under-a-budget) · [README](Home)
 
 
 <details><summary>Record metadata (13 fields)</summary>

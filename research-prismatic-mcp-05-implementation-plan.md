@@ -4,6 +4,9 @@ Honest status of every phase. `DONE` = implemented and compiled (and, where note
 `PARTIAL` = foundation in place, explicit gaps. `STAGED` = designed, not yet implemented.
 Per AGENTS.md, nothing is marked done that was not actually built and checked.
 
+The server's reads, mutations and status resource as the code has them now, cited by line with
+their end-to-end evidence, are rows of the [capability matrix](research-capability-matrix#the-surfaces-mcp-server-panel-hub-bridge).
+
 Status update (2026-11-17): phases D to H have landed in part or in full since this plan was
 written; each phase below says what exists now and cites its source. The plan's original wording
 for what is still open is kept.
@@ -109,4 +112,4 @@ mutation path ahead of its safety guarantees (ADR decision 6).
 
 ---
 
-**Linked from 3 document(s):** [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [Capability matrix: what every capability runs on today](research-capability-matrix) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README)

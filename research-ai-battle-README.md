@@ -636,4 +636,4 @@ repository.
 
 ---
 
-**Linked from 8 document(s):** [AGENTS.md](AGENTS) · [Battle brain and live tuner](research-battle-brain) · [Battle post-mortem](research-battle-postmortem) · [Live arena](research-live-arena) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [README](Home) · [Research / validation layer](research-README) · [Research Atlas](tools-research-atlas-README)
+**Linked from 9 document(s):** [AGENTS.md](AGENTS) · [Battle brain and live tuner](research-battle-brain) · [Battle post-mortem](research-battle-postmortem) · [Capability matrix: what every capability runs on today](research-capability-matrix) · [Live arena](research-live-arena) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [README](Home) · [Research / validation layer](research-README) · [Research Atlas](tools-research-atlas-README)

@@ -18,4 +18,4 @@ RESEARCH-ONLY. Mode **shadow**: the decision was never submitted; its directive 
 
 ---
 
-**Linked from 2 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [Capability matrix: what every capability runs on today](research-capability-matrix) · [Research / validation layer](research-README)

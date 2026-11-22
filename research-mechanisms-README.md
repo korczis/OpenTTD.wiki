@@ -58,4 +58,4 @@ flowchart TB
 
 ---
 
-**Linked from 3 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [A real game: a real opponent, over the real internet](research-real-game) · [Capability matrix: what every capability runs on today](research-capability-matrix) · [README](Home) · [Research / validation layer](research-README)

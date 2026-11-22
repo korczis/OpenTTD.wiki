@@ -112,4 +112,4 @@ xychart-beta
 
 ---
 
-**Linked from 2 document(s):** [Duel evidence audit and a frozen duel set](research-duel-evidence-audit) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Capability matrix: what every capability runs on today](research-capability-matrix) · [Duel evidence audit and a frozen duel set](research-duel-evidence-audit) · [Research / validation layer](research-README)

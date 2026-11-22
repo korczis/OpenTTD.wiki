@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (536)</summary>
+<details><summary><b>research</b> (537)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -60,6 +60,7 @@
 - [Battlebrain: one authority for the freight-line decision](research-battlebrain-README)
 - [Proposal to AlgoGlyph: a versioned kernel contract in flow -- kernels](research-battlebrain-algoglyph-contract-proposal)
 - [Experiment report: battlebrain-freight-margin (pre-registration, Phase 06)](research-battlebrain-experiment-freight-margin)
+- [Capability matrix: what every capability runs on today](research-capability-matrix)
 - [Concepts: what the fork demonstrates](research-concepts-README)
 - [Agents and supervision](research-concepts-agents-and-supervision)
 - [Calibration against reality](research-concepts-calibration-against-reality)

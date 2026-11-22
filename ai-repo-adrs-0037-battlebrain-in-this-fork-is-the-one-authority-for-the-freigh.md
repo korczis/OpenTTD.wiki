@@ -52,7 +52,7 @@ is the only component that may write a decision record. The contract enforces th
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [One component decides a decision type, and the boundaries around it are machine-checked](ai-repo-rules-project-decision-authority-boundaries-v1) · [README](Home)
+**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Capability matrix: what every capability runs on today](research-capability-matrix) · [One component decides a decision type, and the boundaries around it are machine-checked](ai-repo-rules-project-decision-authority-boundaries-v1) · [README](Home)
 
 
 <details><summary>Record metadata (8 fields)</summary>

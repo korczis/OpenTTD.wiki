@@ -110,4 +110,4 @@ xychart-beta
 
 ---
 
-**Linked from 1 document(s):** [Research / validation layer](research-README)
+**Linked from 2 document(s):** [Capability matrix: what every capability runs on today](research-capability-matrix) · [Research / validation layer](research-README)
