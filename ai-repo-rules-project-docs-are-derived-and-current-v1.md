@@ -103,7 +103,7 @@ class: blocking
 depends_on:
 - project.published-surfaces-are-derived@1
 - project.mcp-surfaces-are-derived@1
-- project.web-ui-is-covered-end-to-end@1
+- project.web-ui-is-covered-end-to-end@2
 - project.never-report-unrun-validation-as-pass@1
 tags:
 - docs

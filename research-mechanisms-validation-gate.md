@@ -42,7 +42,7 @@ flowchart LR
 ### Every web page, end to end
 
 Rule
-[`project.web-ui-is-covered-end-to-end`](ai-repo-rules-project-web-ui-is-covered-end-to-end-v1):
+[`project.web-ui-is-covered-end-to-end`](ai-repo-rules-project-web-ui-is-covered-end-to-end-v2):
 every page of the panel and the hub has a Playwright check that opens it in Chrome against a live
 game and proves its content, its shell, no page error and no sideways scroll at 390 px.
 `tools/research/e2e-coverage` reads the pages from `static/shell.js` `APPS` and each check's
@@ -57,13 +57,13 @@ records an experiment's build and runtime configuration is in [`../tooling.md`](
 
 | File | What it holds |
 |---|---|
-| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/gate.sh) | the four tiers, the base-set check, the PARTIAL exit |
+| [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/gate.sh) | the four tiers, the base-set check, the PARTIAL exit |
 | [`research/README.md`](research-README) | the gating model and the PASS, FAIL, PARTIAL, NOT RUN, NOT APPLICABLE taxonomy |
-| [`tools/research/e2e-coverage`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/research/e2e-coverage) | pages from the shell against checks' declarations |
-| [`tools/research/mcp-overview-check`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/research/mcp-overview-check), [`mcp-pages-check`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/research/mcp-pages-check), [`mcp-scripts-check`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/research/mcp-scripts-check), [`mcp-hub-page-check`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/research/mcp-hub-page-check), [`mcp-viz-check`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/research/mcp-viz-check) | the browser checks that declare `e2e-covers` |
-| [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/research/research) | the research CLI: init, configure, build, validate, report ([`../tooling.md`](research-tooling)) |
-| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/check-prismatic-docs.sh) | the generated contributor docs are current |
-| [`tools/knowledge/refs`](https://github.com/korczis/OpenTTD/blob/a4043ef2fbd8cbc2216776f683a9025c946ea1ac/tools/knowledge/refs) | every file and symbol the `.ai/` records cite still exists |
+| [`tools/research/e2e-coverage`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/research/e2e-coverage) | pages from the shell against checks' declarations |
+| [`tools/research/mcp-overview-check`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/research/mcp-overview-check), [`mcp-pages-check`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/research/mcp-pages-check), [`mcp-scripts-check`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/research/mcp-scripts-check), [`mcp-hub-page-check`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/research/mcp-hub-page-check), [`mcp-viz-check`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/research/mcp-viz-check) | the browser checks that declare `e2e-covers` |
+| [`tools/research/research`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/research/research) | the research CLI: init, configure, build, validate, report ([`../tooling.md`](research-tooling)) |
+| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/check-prismatic-docs.sh) | the generated contributor docs are current |
+| [`tools/knowledge/refs`](https://github.com/korczis/OpenTTD/blob/239a5c5d00284fba26dd258a30adc483c3c6fab7/tools/knowledge/refs) | every file and symbol the `.ai/` records cite still exists |
 
 ## How it is tested
 
