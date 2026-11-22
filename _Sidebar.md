@@ -605,7 +605,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (314)</summary>
+<details><summary><b>.ai</b> (315)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -759,6 +759,7 @@
 - [The main toolbar's click and menu tables and its tooltips are indexed by widget id, so a new WID_TN value must be added at the same position everywhere](ai-repo-knowledge-curated-toolbar-dispatch-tables-are-indexed-by-widget-id)
 - [Town-authority rules (ratings, gates, actions) are derived from src/ into one model; read it, do not copy numbers](ai-repo-knowledge-curated-town-authority-rules-are-derived-from-the-engine)
 - [A town's generated name is not saved; it is regenerated from townnameparts and the compiled name tables on every read](ai-repo-knowledge-curated-town-names-are-regenerated-from-the-name-tables)
+- [AlgoGlyph track-planning refuses openttd://map/terrain read on other land than openttd://map; one terraform between the two reads leaves every rail line of a plan without a price](ai-repo-knowledge-curated-track-planning-refuses-a-map-and-terrain-read-at-different-moments)
 - [On 2026-11-15 the fork moved from 317 commits behind upstream to a linear series on top of it](ai-repo-knowledge-curated-upstream-rebase-2026-11-15)
 - [The widget enums in src/widgets/widget.h are generated into the ScriptWindow API, so widgets are appended, never inserted](ai-repo-knowledge-curated-widget-enums-are-part-of-the-script-api)
 - [Mesh](ai-repo-mesh-README)
