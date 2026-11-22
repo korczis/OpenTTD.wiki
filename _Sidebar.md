@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (516)</summary>
+<details><summary><b>research</b> (517)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -69,6 +69,7 @@
 - [Human in the loop](research-concepts-human-in-the-loop)
 - [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
 - [Experiment report:](research-experiment-template)
+- [Incident 2026-11-19 to 11-22: an unowned AI battle held three machines, and master's CI broke twice](research-incident-2026-11-19-ai-battle-overload)
 - [Live arena](research-live-arena)
 - [The public C++ API through MCP and OpenAPI](research-mcp-api)
 - [The MCP catalogue in the in-game console](research-mcp-console)
@@ -580,7 +581,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (297)</summary>
+<details><summary><b>.ai</b> (298)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -738,6 +739,7 @@
 - [A battle record names everything that reproduces each match, comes from a committed edition, and the leaderboard is derived from it](ai-repo-rules-project-battle-records-are-reproducible-v1)
 - [Everything published is derived, inferred, dynamic and generic, kept current by the gates, and every diagram is Mermaid that renders](ai-repo-rules-project-docs-are-derived-and-current-v1)
 - [Game state changes only through the command system, research hooks included](ai-repo-rules-project-game-state-mutates-only-through-commands-v1)
+- [A long-running job names its owner on every machine it uses, stays within each machine's floors, and stops without its author](ai-repo-rules-project-long-runs-are-owned-bounded-and-stoppable-v1)
 - [Every MCP surface is derived from one declaration, never listed by hand](ai-repo-rules-project-mcp-surfaces-are-derived-v1)
 - [A validation step that did not run is reported as NOT RUN, and an ambiguous result is not a pass](ai-repo-rules-project-never-report-unrun-validation-as-pass-v1)
 - [A commit or a push needs an explicit instruction for this change, now](ai-repo-rules-project-no-commit-without-current-instruction-v1)
