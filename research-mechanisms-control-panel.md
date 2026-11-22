@@ -44,7 +44,7 @@ flowchart TB
 - **The shell.** Every page is only its `<main>`. The Flowbite Pro navbar, sidebar and page header
   come from one script, `static/shell.js`, whose `APPS` registry lists the panel's pages and the
   hub's. The panel's pages today: Overview, World, Interface, MCP catalogue (with a page per tool
-  and resource), Duels, Data, Scripts, Towns, API.
+  and resource), Duels, Data, Scripts, Towns, Strategy, API.
 - **Towns.** `/towns` (`static/towns.html`, `static/towns.js`, `src/panel_town.rs`) shows the
   [town-authority model](research-mechanisms-town-authority) derived from the engine sources: what a town likes and
   dislikes (every rating change with its trigger, delta, limit and source), the gates (what the
@@ -55,6 +55,15 @@ flowchart TB
   company is a selector kept in the address. Routes: `GET /api/town/model` (the generated
   `town_model.json`) and `GET /api/town/live?company=N` (an empty list and a reason without a
   game, never an error); Rhai reaches them as `api_townModel` and `api_townLive`.
+- **Strategy.** `/strategy` (`static/strategy.html`, `static/strategy.js`,
+  `src/panel_strategy.rs`) shows the background [strategist and the blackboard](research-mechanisms-strategist-and-blackboard).
+  The strategist recomputes the long-term plan once per game month and at least every
+  `PRISMATIC_STRATEGY_EVERY` seconds: the portfolio (AlgoGlyph knapsack-dp or the built-in DP),
+  AlgoGlyph transport-investment and track-planning, town warnings, BattleBrain's tuning proposals,
+  and what peers on the Majordomus mesh plan. The page also browses the blackboard, every key with
+  its writer, revision, game date and history. Routes: `GET /api/strategy`,
+  `POST /api/strategy/run`, `GET` and `POST /api/blackboard`; Rhai reaches them as `api_strategy`,
+  `api_strategyRun`, `api_blackboard`, `api_blackboardWrite` and through `strategy_lib.rhai`.
 - **Approvals.** Pending decisions get an Approve button; auto-approve is the owner's switch (see
   [Approval gate](research-mechanisms-approval-gate)).
 - **Developer console.** The `~` window runs console lines, `/mcp`, `/read`, `/rhai` and more.
@@ -67,17 +76,18 @@ The surface in full, with every route and page, is [`../mcp-control.md`](researc
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/bin/mcp-panel.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/bin/mcp-panel.rs) | the binary: command line, start-up, the modules it compiles in |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel.rs) | `Game`, the MCP client, `routes()`, `derive_routes`, OpenAPI, the bus, the registry |
-| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel_bot.rs) | the owner's bot: AIs, settings, the planned start |
-| [`tools/research/mcp-rhai/src/panel_results.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel_results.rs) | duel results, the duel form, the scoreboard routes |
-| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel_scripts.rs) | the Scripts page's library and services |
-| [`tools/research/mcp-rhai/src/panel_town.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel_town.rs) | the Towns page's routes: the derived town model and live towns with town_lib's advice |
-| [`tools/research/mcp-rhai/src/panel_decision.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel_decision.rs) | Prismatic's decision contract, pulled and applied |
-| [`tools/research/mcp-panel/static/shell.js`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-panel/static/shell.js) | the one shell and the page registry `APPS` |
-| [`tools/research/mcp-panel/static/`](https://github.com/korczis/OpenTTD/tree/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-panel/static) | the pages (`index.html`, `world.html`, `ui.html`, `tool.html`, `results.html`, `data.html`, `scripts.html`, `towns.html`) and their scripts |
-| [`tools/research/mcp-panel/input.css`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-panel/input.css) | the Tailwind source of `static/app.css` |
-| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-e2e) | starts game, panel, bot and a spectator client in one command |
+| [`tools/research/mcp-rhai/src/bin/mcp-panel.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/bin/mcp-panel.rs) | the binary: command line, start-up, the modules it compiles in |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel.rs) | `Game`, the MCP client, `routes()`, `derive_routes`, OpenAPI, the bus, the registry |
+| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_bot.rs) | the owner's bot: AIs, settings, the planned start |
+| [`tools/research/mcp-rhai/src/panel_results.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_results.rs) | duel results, the duel form, the scoreboard routes |
+| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_scripts.rs) | the Scripts page's library and services |
+| [`tools/research/mcp-rhai/src/panel_town.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_town.rs) | the Towns page's routes: the derived town model and live towns with town_lib's advice |
+| [`tools/research/mcp-rhai/src/panel_strategy.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_strategy.rs) | the strategist thread, the blackboard and their routes |
+| [`tools/research/mcp-rhai/src/panel_decision.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_decision.rs) | Prismatic's decision contract, pulled and applied |
+| [`tools/research/mcp-panel/static/shell.js`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-panel/static/shell.js) | the one shell and the page registry `APPS` |
+| [`tools/research/mcp-panel/static/`](https://github.com/korczis/OpenTTD/tree/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-panel/static) | the pages (`index.html`, `world.html`, `ui.html`, `tool.html`, `results.html`, `data.html`, `scripts.html`, `towns.html`, `strategy.html`) and their scripts |
+| [`tools/research/mcp-panel/input.css`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-panel/input.css) | the Tailwind source of `static/app.css` |
+| [`tools/research/mcp-e2e`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-e2e) | starts game, panel, bot and a spectator client in one command |
 
 ## How it is tested
 
@@ -85,13 +95,13 @@ The surface in full, with every route and page, is [`../mcp-control.md`](researc
   OpenAPI is derived from the table and the live catalogue, bodies are checked against their
   schema, the bus numbers and filters events, a registry record is `mcp-instance/v1`, a script
   runs in process) and those of `panel_bot.rs`, `panel_results.rs`,
-  `panel_scripts.rs`, `panel_decision.rs`, `panel_town.rs`.
+  `panel_scripts.rs`, `panel_decision.rs`, `panel_town.rs`, `panel_strategy.rs`.
 - `node --test tools/research/mcp-panel/test/*.test.mjs`: the shell, every page's pure parts and
   `e2e-coverage.test.mjs`. `tools/gate.sh change` runs them when the panel's pages change.
 - Against a running panel: `tools/research/mcp-panel-check` (derived OpenAPI, routes, Swagger UI,
   events, bus and store), `tools/research/mcp-route-check` (every operation of `/openapi.json`),
   and the browser checks `mcp-overview-check`, `mcp-pages-check`, `mcp-scripts-check`,
-  `mcp-towns-check`.
+  `mcp-towns-check`, `mcp-strategy-check`.
 - `tools/research/mcp-view-check` and `mcp-cluster-panels-check` cover the GUI client proxy and
   several panels at once.
 
@@ -109,4 +119,4 @@ The surface in full, with every route and page, is [`../mcp-control.md`](researc
 
 ---
 
-**Linked from 13 document(s):** [Approval gate](research-mechanisms-approval-gate) · [Derived, not restated](research-concepts-derived-not-restated) · [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [Event bus and store](research-mechanisms-event-bus-and-store) · [Hub](research-mechanisms-hub) · [Human in the loop](research-concepts-human-in-the-loop) · [Live arena](research-live-arena) · [Mechanisms](research-mechanisms-README) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine) · [Validation gate](research-mechanisms-validation-gate)
+**Linked from 14 document(s):** [Approval gate](research-mechanisms-approval-gate) · [Derived, not restated](research-concepts-derived-not-restated) · [End to end, or it does not exist](research-concepts-end-to-end-or-it-does-not-exist) · [Event bus and store](research-mechanisms-event-bus-and-store) · [Hub](research-mechanisms-hub) · [Human in the loop](research-concepts-human-in-the-loop) · [Live arena](research-live-arena) · [Mechanisms](research-mechanisms-README) · [Real-world scenario](research-mechanisms-real-world-scenario) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [Strategist and blackboard](research-mechanisms-strategist-and-blackboard) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine) · [Validation gate](research-mechanisms-validation-gate)

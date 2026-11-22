@@ -186,10 +186,10 @@ Derived from the tables above:
 
 | Part | Path |
 |---|---|
-| Generator | [`tools/research/town-model/derive.py`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/town-model/derive.py) |
-| Model | [`tools/research/town-model/town_model.json`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/town-model/town_model.json) |
-| Rhai | [`town_model.rhai`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-panel/rhai/town_model.rhai), [`town_lib.rhai`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-panel/rhai/town_lib.rhai) |
-| Bot | [`town_model.nut`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/prismatic-ai/PrismaticAI/town_model.nut) |
+| Generator | [`tools/research/town-model/derive.py`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/town-model/derive.py) |
+| Model | [`tools/research/town-model/town_model.json`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/town-model/town_model.json) |
+| Rhai | [`town_model.rhai`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-panel/rhai/town_model.rhai), [`town_lib.rhai`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-panel/rhai/town_lib.rhai) |
+| Bot | [`town_model.nut`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/prismatic-ai/PrismaticAI/town_model.nut) |
 
 ## How it is tested
 
@@ -204,4 +204,4 @@ Derived from the tables above:
 
 ---
 
-**Linked from 5 document(s):** [Control panel](research-mechanisms-control-panel) · [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [README](Home) · [Research / validation layer](research-README) · [Town model](tools-research-town-model-README)
+**Linked from 6 document(s):** [Control panel](research-mechanisms-control-panel) · [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [README](Home) · [Research / validation layer](research-README) · [Strategist and blackboard](research-mechanisms-strategist-and-blackboard) · [Town model](tools-research-town-model-README)

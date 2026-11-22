@@ -107,7 +107,7 @@ flowchart LR
   retries a dead panel forever); a Majordomus server that stops answering is retried with a
   growing wait, looked up again, and given up on after `--give-up` seconds (exit 4); `--idle-exit`,
   `--exit-with-parent` and `--pidfile` cover the rest
-  ([`daemon.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/daemon.rs)).
+  ([`daemon.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/daemon.rs)).
 - **The hub** publishes the events it raises itself through the same sinks into a bus and store of
   its own ([Hub](research-mechanisms-hub)).
 
@@ -120,17 +120,17 @@ the Majordomus blackboard"). The feature record is
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/panel_events.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel_events.rs) | `KINDS`, the `plan` payload, the external-kind check |
-| [`tools/research/mcp-rhai/src/panel_store.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/panel_store.rs) | the panel's tap and its read routes |
-| [`tools/research/mcp-rhai/src/bus_sinks.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/bus_sinks.rs) | the ZeroMQ and DuckDB sinks, the read-only guard, named queries with bound parameters |
+| [`tools/research/mcp-rhai/src/panel_events.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_events.rs) | `KINDS`, the `plan` payload, the external-kind check |
+| [`tools/research/mcp-rhai/src/panel_store.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/panel_store.rs) | the panel's tap and its read routes |
+| [`tools/research/mcp-rhai/src/bus_sinks.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/bus_sinks.rs) | the ZeroMQ and DuckDB sinks, the read-only guard, named queries with bound parameters |
 | [`tools/research/mcp-rhai/sql/`](tools-research-mcp-rhai-sql-README) | the store's tables, views, named queries and row inserts, and battle-postmortem's statements, one file each |
-| [`tools/research/mcp-rhai/src/store_sql.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/store_sql.rs) | the embedded files and `Named`, a query with the values bound to it |
-| [`tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs) | a SUB client that prints envelopes |
-| [`tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) | the digest to the Majordomus board |
-| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/board.rs) | the board client it shares with Rhai's `board_post` |
-| [`tools/research/mcp-rhai/src/daemon.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/src/daemon.rs) | the pidfile, the watch (parent, working directory, registry), the idle clock and the backoff the bridge and the hub share |
-| [`tools/research/mcp-rhai/build.rs`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-rhai/build.rs) | finds libduckdb, stamps the git revision, embeds `sql/` |
-| [`tools/research/mcp-panel/static/data.html`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-panel/static/data.html), [`data.js`](https://github.com/korczis/OpenTTD/blob/5e16061157cedc3ab2d8093ca77e17894d4c6213/tools/research/mcp-panel/static/data.js) | the Data page: a query, its rows, a chart |
+| [`tools/research/mcp-rhai/src/store_sql.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/store_sql.rs) | the embedded files and `Named`, a query with the values bound to it |
+| [`tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/bin/mcp-bus-tail.rs) | a SUB client that prints envelopes |
+| [`tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/bin/mcp-bus-blackboard.rs) | the digest to the Majordomus board |
+| [`tools/research/mcp-rhai/src/board.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/board.rs) | the board client it shares with Rhai's `board_post` |
+| [`tools/research/mcp-rhai/src/daemon.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/src/daemon.rs) | the pidfile, the watch (parent, working directory, registry), the idle clock and the backoff the bridge and the hub share |
+| [`tools/research/mcp-rhai/build.rs`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-rhai/build.rs) | finds libduckdb, stamps the git revision, embeds `sql/` |
+| [`tools/research/mcp-panel/static/data.html`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-panel/static/data.html), [`data.js`](https://github.com/korczis/OpenTTD/blob/6a4e09ff95dd0de9bc0b08ef59b26cd5fa45866f/tools/research/mcp-panel/static/data.js) | the Data page: a query, its rows, a chart |
 
 ## How it is tested
 
@@ -163,4 +163,4 @@ the Majordomus blackboard"). The feature record is
 
 ---
 
-**Linked from 10 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Calibration against reality](research-concepts-calibration-against-reality) · [Control panel](research-mechanisms-control-panel) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Hub](research-mechanisms-hub) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [Mechanisms](research-mechanisms-README) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Research / validation layer](research-README)
+**Linked from 11 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Calibration against reality](research-concepts-calibration-against-reality) · [Control panel](research-mechanisms-control-panel) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Hub](research-mechanisms-hub) · [Majordomus supervision](research-mechanisms-majordomus-supervision) · [Mechanisms](research-mechanisms-README) · [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) · [Research / validation layer](research-README) · [Strategist and blackboard](research-mechanisms-strategist-and-blackboard)

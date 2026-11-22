@@ -69,7 +69,7 @@ Majordomus.
 
 ---
 
-**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Event bus and store](research-mechanisms-event-bus-and-store) · [README](Home)
+**Linked from 4 document(s):** [Architecture decisions](ai-repo-adrs-README) · [Event bus and store](research-mechanisms-event-bus-and-store) · [README](Home) · [Strategist and blackboard](research-mechanisms-strategist-and-blackboard)
 
 
 <details><summary>Record metadata (9 fields)</summary>

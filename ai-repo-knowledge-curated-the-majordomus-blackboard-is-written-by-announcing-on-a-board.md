@@ -48,7 +48,7 @@ Re-verified against Majordomus v1.1.0 (prismatic-majordomus tag v1.1.0 = 5bc2ddb
 
 ---
 
-**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [README](Home)
+**Linked from 3 document(s):** [Knowledge](ai-repo-knowledge-README) · [README](Home) · [Strategist and blackboard](research-mechanisms-strategist-and-blackboard)
 
 
 <details><summary>Record metadata (14 fields)</summary>
