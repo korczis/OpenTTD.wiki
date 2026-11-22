@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (511)</summary>
+<details><summary><b>research</b> (512)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -90,6 +90,7 @@
 - [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)
 - [Real-world scenario](research-mechanisms-real-world-scenario)
 - [Rhai scripting](research-mechanisms-rhai-scripting)
+- [Town authority model](research-mechanisms-town-authority)
 - [Validation gate](research-mechanisms-validation-gate)
 - [A loopback R&D game across a revision mismatch](research-net-compat)
 - [NoirGFX: the SIG NIHL noir base graphics set](research-noirgfx-README)
@@ -565,16 +566,17 @@
 
 </details>
 
-<details><summary><b>tools</b> (4)</summary>
+<details><summary><b>tools</b> (5)</summary>
 
 - [tools/knowledge — source references in the AI layer](tools-knowledge-README)
 - [noirgfx](tools-research-noirgfx-README)
 - [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README)
+- [Town model](tools-research-town-model-README)
 - [Published surfaces (README)](tools-surfaces-README)
 
 </details>
 
-<details><summary><b>.ai</b> (296)</summary>
+<details><summary><b>.ai</b> (297)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -716,6 +718,7 @@
 - [The panel's bus carries game, company, decision, console, news, panel and plan events from one declared table; the hub's own audit and derived game events go to the hub's bus and store](ai-repo-knowledge-curated-the-panel-bus-carries-these-event-kinds)
 - [The planner predicts more profit per vehicle than the running lines earn](ai-repo-knowledge-curated-the-planner-overpredicts-what-a-line-earns)
 - [The main toolbar's click and menu tables and its tooltips are indexed by widget id, so a new WID_TN value must be added at the same position everywhere](ai-repo-knowledge-curated-toolbar-dispatch-tables-are-indexed-by-widget-id)
+- [Town-authority rules (ratings, gates, actions) are derived from src/ into one model; read it, do not copy numbers](ai-repo-knowledge-curated-town-authority-rules-are-derived-from-the-engine)
 - [On 2026-11-15 the fork moved from 317 commits behind upstream to a linear series on top of it](ai-repo-knowledge-curated-upstream-rebase-2026-11-15)
 - [Mesh](ai-repo-mesh-README)
 - [Profiles](ai-repo-profiles-README)
