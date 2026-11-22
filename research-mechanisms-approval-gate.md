@@ -69,17 +69,17 @@ The full contract, with every field, is
 
 | File | What it holds |
 |---|---|
-| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
-| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine |
-| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `decisions` |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
+| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/7691d787c336541191d233499907d1cc89f291f6/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
+| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/7691d787c336541191d233499907d1cc89f291f6/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine |
+| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/7691d787c336541191d233499907d1cc89f291f6/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `decisions` |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/7691d787c336541191d233499907d1cc89f291f6/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/7691d787c336541191d233499907d1cc89f291f6/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
 
 ## How it is tested
 
 - Catch2 case "The approval state machine binds to canonical args, executes once, refuses replay
   and changed args" and "ArgDigest is deterministic and argument-binding" in
-  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/3b49dd4d406f270ccc1d281d111d84f98def55a7/src/tests/test_prismatic_mcp.cpp), run by
+  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/7691d787c336541191d233499907d1cc89f291f6/src/tests/test_prismatic_mcp.cpp), run by
   `tools/gate.sh research`.
 - `tools/research/mcp-live-check` approves and denies real mutations over HTTP.
 - `cargo test` in `tools/research/mcp-rhai` covers `is_approval_line` and that
