@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (528)</summary>
+<details><summary><b>research</b> (530)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -57,6 +57,7 @@
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
 - [Battle brain and live tuner](research-battle-brain)
 - [Battle post-mortem](research-battle-postmortem)
+- [Battlebrain: one authority for the freight-line decision](research-battlebrain-README)
 - [Concepts: what the fork demonstrates](research-concepts-README)
 - [Agents and supervision](research-concepts-agents-and-supervision)
 - [Calibration against reality](research-concepts-calibration-against-reality)
@@ -494,6 +495,7 @@
 - [battle-20261122T041253-fc6acf8c](research-results-battle-20261122T041253-fc6acf8c)
 - [battle-20261122T042734-dfcf62a2](research-results-battle-20261122T042734-dfcf62a2)
 - [battle-20261122T045411-a80cc94a](research-results-battle-20261122T045411-a80cc94a)
+- [battlebrain-shadow-20261122T084607Z-coplay-8800](research-results-battlebrain-shadow-20261122T084607Z-coplay-8800)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
@@ -592,7 +594,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (300)</summary>
+<details><summary><b>.ai</b> (301)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -631,6 +633,7 @@
 - [Planning decisions read recorded history from the store and publish each choice as a structured event](ai-repo-adrs-0034-planning-decisions-read-recorded-history-and-emit-structured)
 - [Company AIs are ranked in headless null-driver matches on every reachable LAN machine, and the ranking is a derived record](ai-repo-adrs-0035-company-ais-are-ranked-in-headless-null-driver-matches-on-ever)
 - [PrismaticAI's settings are tuned by a deterministic genetic algorithm over the LAN battle, and a tuned setting reaches a default only through held-start duels](ai-repo-adrs-0036-prismatic-ai-settings-are-tuned-by-a-deterministic-genetic-algorith)
+- [Battlebrain in this fork is the one authority for the freight-line decision; planner and AlgoGlyph only produce candidates, the executor only applies](ai-repo-adrs-0037-battlebrain-in-this-fork-is-the-one-authority-for-the-freigh)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)

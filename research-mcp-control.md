@@ -719,7 +719,7 @@ Prismatic or another AI.
 
 | Surface | What it does |
 |---|---|
-| `openttd.view.news.list`, `GET /api/news?limit=N`, Rhai `api_news(#{limit: 5})` | the news this client has shown, newest first: text, type (`company_info`, `arrival_company`, `subsidies`, ...), style, date |
+| `openttd.view.news.list`, `GET /api/news?limit=N`, Rhai `api_news(#{limit: 5})` | the news this client has shown, newest first: text, type (`company_info`, `arrival_company`, `subsidies`, ...), style, date; for an advice item `advice` (`vehicle_lost`, `train_stuck`, `vehicle_unprofitable`, `vehicle_old`, `order`, ...); and `refs`, the objects the item names as the news window resolves them (`{vehicle, unit, owner}`, `{station}`, `{tile, x, y}`, `{industry}`, `{town}`, `{engine}`). The panel publishes each item as `news.shown`, so these fields reach the bus, the store's `news` and `advice` views and Rhai `events()` |
 | `openttd.view.news.show`, `POST /api/news {text, style?, tile / x,y / town / vehicle}` | a news message in the owner's window. With a target it gets a viewport there (style `thin`); `normal` is a newspaper and `small` an information window. It is local to that client: GUI state, not game state, never sent to the server |
 | `openttd.view.news.close`, `POST /api/news/close` | close the news window |
 | event `news.shown` (`/api/events?kinds=news`, SSE) | every new item, from the game or from a caller |
@@ -1360,7 +1360,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/a3675c5ac296d0f7dfdfe507d6a5821d35bd5631/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/22849cf7b836a41e97394fcff2ddea9a0ffc4559/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 

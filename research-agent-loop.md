@@ -157,4 +157,4 @@ Each closes one row above without a new tracking record:
 
 ---
 
-**Linked from 2 document(s):** [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
+**Linked from 3 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [OpenTTD · LLM & agent lab](Home) · [Research / validation layer](research-README)
