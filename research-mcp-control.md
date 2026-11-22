@@ -601,7 +601,14 @@ absent.
 - `rhai/narrator.rhai` follows the event feed and reports in the running game, as chat from the
   server (`owner-bot`): every route the bot opens or fails to open, its knobs, companies founded or
   renamed, every MCP decision, pause and resume, and a summary at every new month with each
-  company's trains, road vehicles, aircraft and ships, value and money. Run it beside the
+  company's trains, road vehicles, aircraft and ships, value and money. Only the owner's company
+  is the owner's bot: `ai.log` lines (and their newspapers) of other companies, other PrismaticAI
+  instances in an arena included, are not relayed. The company is `$NARRATOR_COMPANY` when set,
+  else the first running company of the panel's AI (`/api/status` `ai`, `/api/bots` `running`),
+  the one `mcp-e2e --coplay` joins. When it starts and at every game quarter it also says how many
+  of the bot's requests wait for an Approve in the panel (`/api/status` `pending` for that
+  company) and when the oldest was made: an approval-gated plan (for example `replan.rhai`'s
+  settings) otherwise waits unseen while auto-approve is off. Run it beside the
   game: `mcp-rhai tools/research/mcp-panel/rhai/narrator.rhai`.
 - The panel window shows the same events as toasts, live from `/api/events/stream`, and an
   approval that waits for you stays on screen.
@@ -1368,7 +1375,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/a0176c38135109af5549916445cda2f58cd4caf0/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/ac8bc71d0627ae8e0c668c39f05c72bb9261b663/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
