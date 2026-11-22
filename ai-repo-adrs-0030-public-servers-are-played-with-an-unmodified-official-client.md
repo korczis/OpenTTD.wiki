@@ -27,6 +27,8 @@ servers on the same version."
 
 ## Decision
 
+> Accepted by the owner on 2026-11-22 ("vse prijimam", then "vse xplicitne schvaluji, udelej to za me"). Majordomus extracted this record from the implementation (its provenance `derived_from`); the owner adopted it as their decision, so its origin is now `authored`.
+
 1. **Public servers: an unmodified official client.** Built from the upstream release tag (15.3, and
    16.0-beta5 for beta servers) in a detached worktree with no fork commit, so its revision is the
    tag and it passes the version check by being exactly what the server expects. It runs with its own
@@ -67,13 +69,13 @@ id: adr-0030
 kind: adr
 title: Public servers are played with an unmodified official client; fork features
   run only on the owner's own servers, on a client built on the same release
-status: proposed
+status: accepted
 date: 2026-11-16
 tags:
 - network
 - security
 provenance:
-  origin: extracted
+  origin: authored
   derived_from:
   - file:src/network/core/network_game_info.cpp
   - file:cmake/scripts/FindVersion.cmake
