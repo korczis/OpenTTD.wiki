@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (487)</summary>
+<details><summary><b>research</b> (493)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -462,6 +462,12 @@
 - [battle-20261121T225729-c55320eb](research-results-battle-20261121T225729-c55320eb)
 - [battle-20261121T230908-1425f2c3](research-results-battle-20261121T230908-1425f2c3)
 - [battle-20261121T231937-99064377](research-results-battle-20261121T231937-99064377)
+- [battle-20261121T233047-c5a3b6b4](research-results-battle-20261121T233047-c5a3b6b4)
+- [battle-20261121T234143-6236d8dd](research-results-battle-20261121T234143-6236d8dd)
+- [battle-20261121T235330-e0b35beb](research-results-battle-20261121T235330-e0b35beb)
+- [battle-20261122T000611-0357dbbe](research-results-battle-20261122T000611-0357dbbe)
+- [battle-20261122T001844-c4259c33](research-results-battle-20261122T001844-c4259c33)
+- [battle-20261122T003042-08697b91](research-results-battle-20261122T003042-08697b91)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
@@ -550,7 +556,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (295)</summary>
+<details><summary><b>.ai</b> (296)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -673,6 +679,7 @@
 - [A default build and its 98/98 tests say nothing about research code; verify with the option ON](ai-repo-knowledge-curated-gated-code-is-invisible-to-a-default-build)
 - [Under set -o pipefail, producer | grep -q reports a match as a failure](ai-repo-knowledge-curated-grep-q-under-pipefail-is-a-false-negative)
 - [-g loads a heightmap, savegame or scenario headlessly; -G is the map-generation random seed](ai-repo-knowledge-curated-heightmap-flag-is-lowercase-g)
+- [Levelling an airport site clears its tree tiles, each costs town rating, and a guard against it lost in replays](ai-repo-knowledge-curated-levelling-an-airport-site-clears-trees-and-costs-town-rating)
 - [A link's capacity in the game's link graph is the capacity of the trips run over it, not of the vehicles assigned to it](ai-repo-knowledge-curated-link-graph-capacity-counts-trips-not-vehicles)
 - [On macOS a missing base graphics set hangs every headless run instead of failing it](ai-repo-knowledge-curated-macos-missing-baseset-hangs-headless-runs)
 - [Every MCP tool is exposed, but about 2% are ever called, and a call counts as covered before its arguments are checked](ai-repo-knowledge-curated-mcp-exercise-coverage-is-two-percent)
