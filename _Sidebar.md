@@ -604,7 +604,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (313)</summary>
+<details><summary><b>.ai</b> (314)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -645,6 +645,7 @@
 - [PrismaticAI's settings are tuned by a deterministic genetic algorithm over the LAN battle, and a tuned setting reaches a default only through held-start duels](ai-repo-adrs-0036-prismatic-ai-settings-are-tuned-by-a-deterministic-genetic-algorith)
 - [Battlebrain in this fork is the one authority for the freight-line decision; planner and AlgoGlyph only produce candidates, the executor only applies](ai-repo-adrs-0037-battlebrain-in-this-fork-is-the-one-authority-for-the-freigh)
 - [One approval core on the game server: a plan is approved as a whole and executes on approval, and every channel (web, console, game command, chat) is an adapter to it](ai-repo-adrs-0038-one-approval-core-plans-not-settings-every-channel-an-adapter)
+- [AlgoGlyph is a git submodule pinned at one commit, and its Rust kernels run in-process as native-rust catalogue entries](ai-repo-adrs-0039-algoglyph-is-a-git-submodule-pinned-at-one-commit-and-its-ru)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)

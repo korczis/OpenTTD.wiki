@@ -6,10 +6,10 @@ each line paying afterwards. The parts:
 - the bot (PrismaticAI, [`tools/research/prismatic-ai/`](tools-research-prismatic-ai-README))
   builds the line;
 - the Rhai steward
-  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
+  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
   line should run;
 - the Rhai monitor
-  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
+  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
   wrong to the Majordomus board;
 - the panel's Scripts page edits and runs these scripts, and reloads a running script when its
   file changes.
@@ -65,6 +65,7 @@ flowchart LR
 | Two platforms and a two-tile throat (`rail_platforms`, default 2) | `BuildRailStationAt`, `TerminusGeometry`, `BuildThroat` | The second platform bends onto the main row at `M` as a diagonal, never at 90 degrees. The site check covers platforms and throat together: flat, buildable, and an exit that leads on |
 | Straight through each throat's first line tile (`L0`) and into the far one | `FindRailPath` `from_straight` / `to_straight`, `ExitLeadsOn(…, straight)` | The second platform joins the line by a sideways move (M2 to M). A corner on `L0` toward its side would be a 90-degree turn on the second platform's route only, invisible from the main one (found by Codex's independent review, 2026-11-18) |
 | A path signal on each platform's exit (`T1m`, `T1s`) | `BuildThroat` | A train leaves only when it can reserve its whole way into a free platform at the other end (a dead end counts as a safe position, `pbs.cpp` `IsSafeWaitingPosition`). It never waits on the single track, so up to `trains_max` = the smaller end's platforms share it with no passing loop |
+| A search's node budget follows its distance | `FindRailPath` (`RAIL_NODES_PER_TILE` 200 a tile, at least 2000, at most 150000; track B twice track A's nodes) | A search that cannot reach its goal tries every tile it can reach first: 202 to 331 game days each on seeds 930967890, 1814625749 and 4242, one a re-plan between tiles ten apart, and on the fitness seed the planned bot's money sat idle for fifteen months. The 42 searches that found their line there used at most 148 nodes a tile (median 66). Each search now logs its nodes and game days |
 | The laid line is walked | `VerifyRailLine` (`AIRail.AreTilesConnected`) | A gap shows up as a warning with its tile, never as a lost train. A missing piece is laid once more |
 | The depot behind a platform's dead end | `BuildRailDepotBehind` | Trains reach it through their own platform and leave inside the signals. As a fallback, beside a straight piece only (`BuildRailDepotBeside`) |
 | Platform length and wagons from demand | `PlatformPlan` | `wagons = ceil(supply × trip_days / 30 / trains / capacity)`, where the trip is both ways at the locomotive's speed (0.036 tiles a day per km/h) plus a week at the stations. The platform holds the locomotive and the wagons at half a tile each, capped by `vehicle.max_train_length` and `station.station_spread`. `BuildTrain` checks the real length (`AIVehicle.GetLength`) |
@@ -151,9 +152,9 @@ Every agent session sees the post in `majordomus_blackboard` and `majordomus_pee
 ## The Scripts page: an editor, services and hot reload
 
 The panel serves `/scripts` and `/scripts/<name>`
-([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/static/scripts.html),
-[`scripts.js`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-panel/static/scripts.js),
-[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
+([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/tools/research/mcp-panel/static/scripts.html),
+[`scripts.js`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/tools/research/mcp-panel/static/scripts.js),
+[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
 the panel's one shell.
 
 - **Library.** Every `.rhai` file of `$MCP_RHAI_PATH` (default `tools/research/mcp-panel/rhai`),

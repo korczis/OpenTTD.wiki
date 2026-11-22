@@ -885,10 +885,12 @@ exits 11 while one is stale; `tools/surfaces/surfaces sync` and `check` run them
 - **Portfolio.** From the best option of every passenger and freight candidate, the planner picks
   the set of investments with the highest total score that fits the budget, a 0/1 knapsack with
   money in thousands. When `MCP_ALGOGLYPH_DIR` names a checkout of AlgoGlyph's flow runner,
-  AlgoGlyph's `knapsack-dp` kernel solves it. `mcp-e2e` takes `~/dev/algoglyph-wt/main` (a checkout of
-  origin/main) or `~/dev/algoglyph` (AlgoGlyph's main carries every planner kernel since 1b8e009), else the newest stacked worktree under
-  `~/dev/algoglyph-wt/feature/`. Either way it takes a checkout only when its flow CLI lists
-  `knapsack-dp`, `track-planning`, `transport-investment` and `action-plan`. On 2026-11-17 main and
+  AlgoGlyph's `knapsack-dp` kernel solves it. `mcp-e2e` sets it to the installed checkout that is
+  cleanly at the pinned commit of the submodule `tools/research/vendor/algoglyph`
+  (`tools/research/algoglyph-pin runner`; ADR 0039): the submodule, else `~/dev/algoglyph-wt/main`
+  or `~/dev/algoglyph`. A checkout at any other commit is passed over. The pin record lists the
+  kernels the stack needs (`knapsack-dp`, `track-planning`, `transport-investment`, `action-plan`),
+  and `algoglyph-pin bump` refuses a commit without them. On 2026-11-17 main and
   `exact-prices` gave identical answers on all four kernels. Otherwise the same dynamic programme
   runs built in, and a unit test pins it to AlgoGlyph's answer on a known case. The answer names
   the solver, the kernel (id, plate, work) and its input. `/world` shows the portfolio and its
@@ -1416,7 +1418,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/03a8b1682c45adaa94c84cbf0f40058dc8d4462d/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/7b0c0b3f4ffcbcccb9479ef8fdd2ab8a4f96214e/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
