@@ -592,7 +592,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (299)</summary>
+<details><summary><b>.ai</b> (300)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -749,6 +749,7 @@
 - [A bot or planner default changes on measurement only after held-start duel pairs on three seeds](ai-repo-rules-project-a-tuning-claim-needs-held-start-pairs-v1)
 - [A battle record names everything that reproduces each match, comes from a committed edition, and the leaderboard is derived from it](ai-repo-rules-project-battle-records-are-reproducible-v1)
 - [Everything published is derived, inferred, dynamic and generic, kept current by the gates, and every diagram is Mermaid that renders](ai-repo-rules-project-docs-are-derived-and-current-v1)
+- [Extend and integrate what exists before adding a parallel piece](ai-repo-rules-project-extend-and-integrate-before-adding-v1)
 - [Game state changes only through the command system, research hooks included](ai-repo-rules-project-game-state-mutates-only-through-commands-v1)
 - [A long-running job names its owner on every machine it uses, stays within each machine's floors, and stops without its author](ai-repo-rules-project-long-runs-are-owned-bounded-and-stoppable-v1)
 - [Every MCP surface is derived from one declaration, never listed by hand](ai-repo-rules-project-mcp-surfaces-are-derived-v1)
