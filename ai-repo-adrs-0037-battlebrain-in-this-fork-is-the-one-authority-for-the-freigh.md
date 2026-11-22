@@ -52,7 +52,7 @@ is the only component that may write a decision record. The contract enforces th
 
 ---
 
-**Linked from 2 document(s):** [Architecture decisions](ai-repo-adrs-README) · [OpenTTD · LLM & agent lab](Home)
+**Linked from 3 document(s):** [Architecture decisions](ai-repo-adrs-README) · [One component decides a decision type, and the boundaries around it are machine-checked](ai-repo-rules-project-decision-authority-boundaries-v1) · [OpenTTD · LLM & agent lab](Home)
 
 
 <details><summary>Record metadata (8 fields)</summary>

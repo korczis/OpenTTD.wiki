@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (533)</summary>
+<details><summary><b>research</b> (534)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -58,6 +58,7 @@
 - [Battle brain and live tuner](research-battle-brain)
 - [Battle post-mortem](research-battle-postmortem)
 - [Battlebrain: one authority for the freight-line decision](research-battlebrain-README)
+- [Proposal to AlgoGlyph: a versioned kernel contract in flow -- kernels](research-battlebrain-algoglyph-contract-proposal)
 - [Concepts: what the fork demonstrates](research-concepts-README)
 - [Agents and supervision](research-concepts-agents-and-supervision)
 - [Calibration against reality](research-concepts-calibration-against-reality)
@@ -587,10 +588,11 @@
 
 </details>
 
-<details><summary><b>tools</b> (6)</summary>
+<details><summary><b>tools</b> (7)</summary>
 
 - [tools/knowledge — source references in the AI layer](tools-knowledge-README)
 - [plan-github](tools-plan-github-README)
+- [The store's SQL](tools-research-mcp-rhai-sql-README)
 - [noirgfx](tools-research-noirgfx-README)
 - [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README)
 - [Town model](tools-research-town-model-README)
@@ -598,7 +600,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (303)</summary>
+<details><summary><b>.ai</b> (304)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -757,6 +759,7 @@
 - [Project rules](ai-repo-rules-project-README)
 - [A bot or planner default changes on measurement only after held-start duel pairs on three seeds](ai-repo-rules-project-a-tuning-claim-needs-held-start-pairs-v1)
 - [A battle record names everything that reproduces each match, comes from a committed edition, and the leaderboard is derived from it](ai-repo-rules-project-battle-records-are-reproducible-v1)
+- [One component decides a decision type, and the boundaries around it are machine-checked](ai-repo-rules-project-decision-authority-boundaries-v1)
 - [Everything published is derived, inferred, dynamic and generic, kept current by the gates, and every diagram is Mermaid that renders](ai-repo-rules-project-docs-are-derived-and-current-v1)
 - [Extend and integrate what exists before adding a parallel piece](ai-repo-rules-project-extend-and-integrate-before-adding-v1)
 - [Game state changes only through the command system, research hooks included](ai-repo-rules-project-game-state-mutates-only-through-commands-v1)
