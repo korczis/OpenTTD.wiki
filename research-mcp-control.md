@@ -820,6 +820,14 @@ month it records each company's value, money, loan and vehicles from the console
 command, and it writes `research/results/ab-<time>-seed<N>.{json,md}`. A result is a run that
 completed, not a claim.
 
+Each page carries charts derived from its JSON alone, between `<!-- ab-charts:begin -->` and
+`<!-- ab-charts:end -->`: company value per game month (A as bars, B as a line), A's lead over B per
+month (below zero while B is ahead), and the fleet per month for both. Each month's mark opens that
+month's row of A's table (the lead's opens B's row). `tools/research/mcp-ab --render` rewrites the
+region on every tracked page without starting a game, and `tools/research/mcp-ab --render --check`
+exits 11 while one is stale; `tools/surfaces/surfaces sync` and `check` run them (generator
+`ab-charts` in `surfaces.toml`), so a change of the charts reaches every page in one commit.
+
 ## Planner v4: freight, and a portfolio chosen by AlgoGlyph
 
 - **Freight pairs.** Every producing industry in `openttd://world/graph` (with last month's
@@ -1360,7 +1368,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/3ea22e4ed654ac14b93867b2b3b5b36277c8e094/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/b8ced61303bbe66d30080733b2fbb76d56a84640/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
