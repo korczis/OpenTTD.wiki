@@ -28,7 +28,7 @@ This is upstream OpenTTD's design, not the fork's. The fork records it and build
   This is why an approved MCP decision is an ordinary command
   ([mechanism: MCP server in the engine](research-mechanisms-mcp-server-in-the-engine),
   [mechanism: approval gate](research-mechanisms-approval-gate)).
-- **Measured, once.** [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/tools/research/determinism-ab) runs
+- **Measured, once.** [`tools/research/determinism-ab`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/determinism-ab) runs
   one map seed three times on a headless server: idle, an idle control, and a run with constant
   read-only MCP reads. It compares the engine's per-day `sync:` lines and the `cmd:` lines of
   `commands-out.log`. The recorded result

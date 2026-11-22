@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (517)</summary>
+<details><summary><b>research</b> (527)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -68,6 +68,7 @@
 - [Evidence and validation status](research-concepts-evidence-and-validation-status)
 - [Human in the loop](research-concepts-human-in-the-loop)
 - [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
+- [Duel evidence audit and a frozen duel set](research-duel-evidence-audit)
 - [Experiment report:](research-experiment-template)
 - [Incident 2026-11-19 to 11-22: an unowned AI battle held three machines, and master's CI broke twice](research-incident-2026-11-19-ai-battle-overload)
 - [Live arena](research-live-arena)
@@ -556,6 +557,9 @@
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261118T123138-seed4242)](research-results-duel-20261118T123138-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143645-seed20208)](research-results-duel-20261118T143645-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261118T143728-seed20208)](research-results-duel-20261118T143728-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 20208, 36 months) (duel-20261119T085457-seed20208)](research-results-duel-20261119T085457-seed20208)
+- [Duel in one game: planned bot vs unplanned (seed 31337, 36 months) (duel-20261119T085551-seed31337)](research-results-duel-20261119T085551-seed31337)
+- [Duel in one game: planned bot vs unplanned (seed 4242, 36 months) (duel-20261119T085602-seed4242)](research-results-duel-20261119T085602-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261119T103653-seed4242)](research-results-duel-20261119T103653-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261119T103654-seed4242)](research-results-duel-20261119T103654-seed4242)
 - [Duel in one game: planned bot vs unplanned (seed 4242, 120 months) (duel-20261119T124718-seed4242)](research-results-duel-20261119T124718-seed4242)
@@ -564,6 +568,12 @@
 - [Duel in one game: planned bot vs unplanned (seed 31337, 120 months) (duel-20261119T145045-seed31337)](research-results-duel-20261119T145045-seed31337)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261119T165450-seed20208)](research-results-duel-20261119T165450-seed20208)
 - [Duel in one game: planned bot vs unplanned (seed 20208, 120 months) (duel-20261119T165451-seed20208)](research-results-duel-20261119T165451-seed20208)
+- [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 20208, 36 months) (duel-20261120T022428-seed20208)](research-results-duel-20261120T022428-seed20208)
+- [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 31337, 36 months) (duel-20261120T030925-seed31337)](research-results-duel-20261120T030925-seed31337)
+- [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 4242, 36 months) (duel-20261120T035343-seed4242)](research-results-duel-20261120T035343-seed4242)
+- [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 20208, 36 months) (duel-20261120T045851-seed20208)](research-results-duel-20261120T045851-seed20208)
+- [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 31337, 36 months) (duel-20261120T054204-seed31337)](research-results-duel-20261120T054204-seed31337)
+- [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 4242, 36 months) (duel-20261120T062525-seed4242)](research-results-duel-20261120T062525-seed4242)
 - [Battle post-mortem: edition 155d18ea50071e72](research-results-postmortem-155d18ea50071e72)
 - [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
 - [Research-mode tooling](research-tooling)

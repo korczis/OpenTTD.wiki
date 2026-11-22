@@ -39,8 +39,11 @@ flowchart TB
   by paged queries, and the record names the store file, instance, run and every query. Without a
   store it falls back to the panel's bounded HTTP lists and says why (`fallback`).
 - **Rival spread.** Each verdict carries `rival_spread`: the spread of the unplanned rival's final
-  value over recorded duels of the same seed, length, opponent and start. A planned difference
-  smaller than it says nothing.
+  value over recorded duels of the same seed, length, opponent, start and rival settings. A planned
+  difference smaller than it says nothing. The record keeps B's live settings (`rival`, from
+  `GET /api/bots`), because the opponent's name does not say which rival ran: since `df1e05e7d8`
+  `PrismaticAI` with its defaults grows on autopilot. A record without them groups only with others
+  without them.
 - **From the panel.** `POST /api/duel` starts one in the background (one at a time),
   `GET /api/results` and `GET /api/result?name=` read the records, and the Duels page `/results`
   shows them. `GET /api/scoreboard` and `POST /api/scoreboard` read and regenerate the README
@@ -63,12 +66,12 @@ rival spread. Duels in the panel are described in [`../mcp-control.md`](research
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/tools/research/mcp-duel) | the duel driver: stack, held start, store reads, record, verdict |
-| [`tools/research/readme-scoreboard`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/tools/research/readme-scoreboard) | the README scoreboard from the records |
-| [`research/results/`](https://github.com/korczis/OpenTTD/tree/4efed41a82e335ac602321bc7c79526ce1fca5cc/research/results) | every duel and A/B record, JSON and Markdown |
-| [`tools/research/mcp-rhai/src/panel_results.rs`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/tools/research/mcp-rhai/src/panel_results.rs) | the panel's duel, results and scoreboard routes |
-| [`tools/research/mcp-panel/static/results.html`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/tools/research/mcp-panel/static/results.html), [`results.js`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/tools/research/mcp-panel/static/results.js) | the Duels page |
-| [`tools/research/mcp-ab`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/tools/research/mcp-ab) | the earlier two-game A/B driver |
+| [`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/mcp-duel) | the duel driver: stack, held start, store reads, record, verdict |
+| [`tools/research/readme-scoreboard`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/readme-scoreboard) | the README scoreboard from the records |
+| [`research/results/`](https://github.com/korczis/OpenTTD/tree/3b0c7d192aaaa01b048442d9024de238191967c4/research/results) | every duel and A/B record, JSON and Markdown |
+| [`tools/research/mcp-rhai/src/panel_results.rs`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/mcp-rhai/src/panel_results.rs) | the panel's duel, results and scoreboard routes |
+| [`tools/research/mcp-panel/static/results.html`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/mcp-panel/static/results.html), [`results.js`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/mcp-panel/static/results.js) | the Duels page |
+| [`tools/research/mcp-ab`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/tools/research/mcp-ab) | the earlier two-game A/B driver |
 | [`.ai/repo/workflows/a-decision-reads-the-store.md`](ai-repo-workflows-a-decision-reads-the-store) | the procedure for a decision that reads the store |
 
 ## How it is tested
@@ -77,7 +80,7 @@ rival spread. Duels in the panel are described in [`../mcp-control.md`](research
   query route runs DuckDB on the store's own schema (skipped without a `duckdb` CLI). `tools/gate.sh
   change` runs it through `unittest discover`.
 - `tools/research/readme-scoreboard --check` runs in `tools/gate.sh change` and in the pre-commit
-  hook (`scoreboard-on-commit` in [`.ai/repo/policy.yaml`](https://github.com/korczis/OpenTTD/blob/4efed41a82e335ac602321bc7c79526ce1fca5cc/.ai/repo/policy.yaml)).
+  hook (`scoreboard-on-commit` in [`.ai/repo/policy.yaml`](https://github.com/korczis/OpenTTD/blob/3b0c7d192aaaa01b048442d9024de238191967c4/.ai/repo/policy.yaml)).
 - `cargo test` in `tools/research/mcp-rhai`: the `panel_results.rs` tests.
 - `node --test`: `results.test.mjs`; `tools/research/mcp-overview-check` drives `/results` and
   `/result/<name>` in a browser.
