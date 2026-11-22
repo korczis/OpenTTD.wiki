@@ -47,6 +47,14 @@ flowchart TB
   closes a line to match, removing only what the line owns: its track (a level crossing keeps its
   road), its own platforms (`AIRail.RemoveRailStationTileRectangle`, never a whole joined station)
   and its throats and depot. The bot never decides there; it reconciles.
+- **Events are read, and vehicles that cannot earn are dealt with** (`events.nut`). Each heartbeat
+  drains the game's events. A lost vehicle's line is checked with the builders' own checks
+  (`VerifyRailLine` lays a missing piece again, `RailWalk` follows the track from one station to
+  the other, `RepairDepot` joins or rebuilds the depot); a train whose line cannot be repaired is
+  sold and the line gets no new train until a monthly walk finds it whole; a line whose trains get
+  lost on a track that does join its stations takes no new train either. A losing vehicle on a
+  broken route is sold; on a whole one the fleet's two-year rule and the steward judge it. Once a
+  month a vehicle stopped in a depot with no orders gets a line's orders or is sold.
 - **Every build step checks the game's answer.** A step that fails is logged and skipped; the
   API's return values are the source of truth (header of `main.nut`).
 
@@ -58,21 +66,22 @@ reasoning is in [`../rail-steward.md`](research-rail-steward).
 
 | File | What it holds |
 |---|---|
-| [`PrismaticAI/info.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/info.nut) | name, API version, every setting |
-| [`PrismaticAI/main.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/main.nut) | the heartbeat and the starter route |
-| [`PrismaticAI/rail.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/rail.nut) | termini, the A* line search, laying, the walk check, depots, trains |
-| [`PrismaticAI/lines.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/lines.nut) | line slots, the record, `ReconcileLines` |
-| [`PrismaticAI/fleet.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/fleet.nut) | road and air capacity from waiting cargo and the link graph |
-| [`PrismaticAI/roadstop.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/roadstop.nut), [`intercity.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/intercity.nut), [`air.nut`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/PrismaticAI/air.nut) | bus stops and depots, intercity roads, airports |
-| [`install`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/prismatic-ai/install) | links the bot into the personal `ai/` folder; `--check` verifies it |
-| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/tools/research/mcp-rhai/src/panel_bot.rs) | the panel side: planned start, settings, running bots |
+| [`PrismaticAI/info.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/info.nut) | name, API version, every setting |
+| [`PrismaticAI/main.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/main.nut) | the heartbeat and the starter route |
+| [`PrismaticAI/rail.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/rail.nut) | termini, the A* line search, laying, the walk check, depots, trains |
+| [`PrismaticAI/lines.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/lines.nut) | line slots, the record, `ReconcileLines` |
+| [`PrismaticAI/events.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/events.nut) | the game's events: lost and unprofitable vehicles, line repair, vehicles with no orders |
+| [`PrismaticAI/fleet.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/fleet.nut) | road and air capacity from waiting cargo and the link graph |
+| [`PrismaticAI/roadstop.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/roadstop.nut), [`intercity.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/intercity.nut), [`air.nut`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/PrismaticAI/air.nut) | bus stops and depots, intercity roads, airports |
+| [`install`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/prismatic-ai/install) | links the bot into the personal `ai/` folder; `--check` verifies it |
+| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/c185427564f9c6982aa59a804b526468d0835355/tools/research/mcp-rhai/src/panel_bot.rs) | the panel side: planned start, settings, running bots |
 
 ## How it is tested
 
 - There are no unit tests of the Squirrel code. It is exercised by games.
 - `tools/research/mcp-duel --months 12 --seed 4242` plays a game with the bot against an
   unplanned copy of itself or another AI ([Duels](research-mechanisms-duels)); the records are under
-  [`research/results/`](https://github.com/korczis/OpenTTD/tree/194552a5fa011bfc1c221f3e4c4e77979cb6e69c/research/results).
+  [`research/results/`](https://github.com/korczis/OpenTTD/tree/c185427564f9c6982aa59a804b526468d0835355/research/results).
 - `cargo test` in `tools/research/mcp-rhai` runs the Rhai side that reads the bot's records
   (`rail_*` tests on fixtures in `main.rs`).
 - `tools/research/prismatic-ai/install --check` exits 0 when the game loads this checkout's bot.

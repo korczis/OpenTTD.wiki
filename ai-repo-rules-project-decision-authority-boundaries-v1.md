@@ -11,7 +11,13 @@ shrinks by being edited.
 
 The tests are in `tools/research/mcp-rhai/src/authority_boundaries.rs`, compiled into the
 `battlebrain` binary's tests. `tools/gate.sh change` runs them (offline) and checks the default
-binary it just built (B8).
+binary it just built (B8). CI runs them too: the job "Research Rust tests"
+(`.github/workflows/research-rust.yml`) runs `cargo test --release` for `battlebrain`, `mcp-plan`,
+`mcp-intent` and `mcp-panel` on every pull request and push to master, so the B1-B8 tests, the
+contract and executor tests and the knapsack checks fail a pull request, not only a local gate.
+The job skips the build when no path the tests compile or read changed. B8's gate steps on a built
+game binary (`default_build_free_of_research`, `tools/gate.sh research`) stay local: CI does not
+build the game.
 
 # Required behaviour
 
@@ -34,7 +40,10 @@ binary it just built (B8).
   `decision` record that `panel_mesh.rs` mirrors from `plan.directive` is a journal entry of what
   the executor did. It is not executable and carries no decision block, and B1 checks that.
 - **B2.** Who may name a freight slot (`fr_*`):
-  - the authority's live directive, and the contract's `FREIGHT_SETTINGS`;
+  - the authority's live directive, and the contract's `FREIGHT_SETTINGS` and
+    `freight_slot_prefix` (the one spelling of a slot name; a call to it names a slot);
+  - the executor `panel_decision.rs`, which names a slot only to refuse a directive without a
+    decision block that sets one (`fr_needs_decision`, I0117);
   - PrismaticAI's `info.nut`, `main.nut` and `rail.nut`, which declare and read the bot's own
     settings;
   - two **legacy paths, which are gaps until the cutover**: `panel_bot.rs` `settings_from_plan`
@@ -57,8 +66,9 @@ same change.
 What is not machine-checked, and why:
 
 - **B2 in a running game.** The executor still applies a directive that carries no decision
-  block, as before I0096. So the legacy path in `panel_bot.rs` can hand the bot freight lines
-  that no battlebrain decision chose. The test stops a new path; only the cutover (Phase 04)
+  block, as before I0096, unless it sets a freight slot (`fr_needs_decision`, I0117). The legacy
+  path in `panel_bot.rs` does not pass the executor: it can still hand the bot freight lines
+  at `start_ai` that no battlebrain decision chose. The test stops a new path; only the cutover (Phase 04)
   removes the old ones.
 - **B2 for decision types outside the slice.** Other components that consume kernel outputs
   (the Rhai rail steward's `knapsack-dp` in `tools/research/mcp-panel/rhai/rail_lib.rhai`,
@@ -81,6 +91,11 @@ What is not machine-checked, and why:
 cargo test --release --offline --manifest-path tools/research/mcp-rhai/Cargo.toml --bin battlebrain --bin mcp-plan
 tools/gate.sh change
 ```
+
+In CI: the "Research Rust tests" check of `.github/workflows/research-rust.yml` on the pull
+request (`gh pr checks <n> -R korczis/OpenTTD`). It blocks a merge once it is a required check of
+`master` (`.ai/repo/workflows/delivery.md`); until the owner adds it, a red run is visible on the
+pull request but does not stop auto-merge.
 
 # Related
 

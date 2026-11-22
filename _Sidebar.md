@@ -600,7 +600,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (304)</summary>
+<details><summary><b>.ai</b> (312)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -658,9 +658,17 @@
 - [Supervised AI layer derived from the fork's history](ai-repo-features-supervised-ai-layer)
 - [Knowledge](ai-repo-knowledge-README)
 - [Candidate records](ai-repo-knowledge-candidates-README)
+- [Resource reads of a running game span ticks; a planner capture is at one tick only through openttd.resources.read_many](ai-repo-knowledge-candidates-a-planner-capture-is-coherent-only-through-read-many)
+- [AlgoGlyph's track-planning kernel answers found, unreachable or budget, never ok; only found prices a line](ai-repo-knowledge-candidates-algoglyph-track-planning-answers-found-unreachable-or-budget)
+- [One openttd.ai.set_settings approval covers several AI settings and expires at its expires_tick; any other approval lives 100000 ticks (~3.7 game years)](ai-repo-knowledge-candidates-an-ai-set-settings-approval-expires-at-the-actions-own-stale-date)
+- [Majordomus refuses an accepted ADR whose origin is extracted; the person adopting it makes it origin authored with an acceptance note](ai-repo-knowledge-candidates-an-extracted-adr-is-accepted-by-the-person-who-adopts-it)
 - [Held-start duel pairs on three seeds did not confirm air_add_waiting=10 with catchment_stops=8, which won the paired battle](ai-repo-knowledge-candidates-held-start-duel-pairs-did-not-confirm-the-air-and-catchment-defaults)
+- [majordomus start finds an issue only once its file is staged, and refuses one whose YAML has a multi-line plain scalar with '- ' lines](ai-repo-knowledge-candidates-majordomus-start-binds-an-issue-only-from-the-git-index)
 - [MCP approvals outlive a server stop, a token rotation and a new world; only their tick TTL and use retire them](ai-repo-knowledge-candidates-mcp-approvals-survive-stop-rotation-and-a-new-world)
+- [Planner v4 chooses its portfolio against difficulty.max_loan, not what the company can spend now; on the co-play game its pick was over budget or unpriced in two of three shadow runs](ai-repo-knowledge-candidates-planner-v4-budgets-against-max-loan-not-money-now)
+- [Planner v4 names industries by world-graph id ("industry:41"), not by number; battlebrain_contract::graph_number is the one normalisation](ai-repo-knowledge-candidates-planner-v4-ids-are-world-graph-ids-read-through-graph-number)
 - [PrismaticAI trails AAAHogEx on network breadth; raising its caps or growing its stations does not close the gap](ai-repo-knowledge-candidates-prismatic-ai-falls-behind-aaahogex-on-breadth-not-caps)
+- [Rhai's default expression and call depth limits are half as deep in a debug build, so a deep script can parse in release and fail in debug](ai-repo-knowledge-candidates-rhai-expression-depth-is-halved-in-a-debug-build)
 - [openttd://vehicles reports the front vehicle's cargo capacity only, so a train led by an engine shows 0](ai-repo-knowledge-candidates-vehicles-resource-gives-the-front-vehicles-capacity-only)
 - [Curated notes](ai-repo-knowledge-curated-README)
 - [A PrismaticAI change that moves a few units of money in every game sends exact replays down other paths](ai-repo-knowledge-curated-a-bot-change-that-moves-money-in-every-game-replays-as-chaos)
