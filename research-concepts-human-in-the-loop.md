@@ -17,20 +17,24 @@ that would change the game goes through a two-phase approval
    `approval_id`.
 2. **The approval binds to the exact arguments.** The server stores the tool and its serialized
    arguments (`canonical_args` in
-   [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/5cd3f984648e43a286281052f1ad912409547dfa/src/prismatic_mcp/prismatic_mcp_server.cpp)
-   and [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/5cd3f984648e43a286281052f1ad912409547dfa/src/prismatic_mcp/prismatic_mcp.h)). The pure
+   [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/69ef98c3988b895b7793a781ee59bbb4f9c6eb9e/src/prismatic_mcp/prismatic_mcp_server.cpp)
+   and [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/69ef98c3988b895b7793a781ee59bbb4f9c6eb9e/src/prismatic_mcp/prismatic_mcp.h)). The pure
    classifier `ClassifySubmit` in
-   [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/5cd3f984648e43a286281052f1ad912409547dfa/src/prismatic_mcp/prismatic_mcp_detail.h)
-   executes a submission only when an approved, unexpired, unconsumed approval holds the same
-   arguments. An approval is used once (state `Consumed`), and it expires after a fixed number of
-   ticks (`APPROVAL_TTL_TICKS`).
+   [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/69ef98c3988b895b7793a781ee59bbb4f9c6eb9e/src/prismatic_mcp/prismatic_mcp_detail.h)
+   decides whether a submission matches a pending approval for the same arguments. An approval
+   is used once (state `Consumed`), and it expires after a fixed number of ticks
+   (`APPROVAL_TTL_TICKS`).
 3. **The owner approves.** In the game's `~` console (`prismatic_mcp approve <id>` or
    `deny <id>`), or with the Approve button of the control panel
    ([mechanism: control panel](research-mechanisms-control-panel)). The header states that there is
    deliberately no bulk approval in this build.
-4. **The same call is resubmitted.** The panel keeps each pending call with its arguments and,
-   after the approval, sends the identical call again
-   (`approve` in [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/5cd3f984648e43a286281052f1ad912409547dfa/tools/research/mcp-rhai/src/panel.rs)).
+4. **The approval executes it.** The game server carries the approved call out at once, on its
+   main thread through the command system, whichever channel approved it (the console, the
+   panel's `POST /api/approve`, a client's chat `!approve <id>`). Nothing resubmits the call: a
+   second submission of it asks for a fresh approval
+   ([ADR 0038](ai-repo-adrs-0038-one-approval-core-plans-not-settings-every-channel-an-adapter)).
+   The outcome is read back from `openttd://approvals` (the approval `consumed`) and
+   `openttd://decisions` (the decision with that `approval_id`).
 5. **The effect is checked.** Each decision gets a provenance record: decision, approval,
    command, then a verdict. `VERIFIED_FAILURE` means a command failed. `VERIFIED_SUCCESS` means
    it succeeded and, where the tool defines a check, the intended effect was observed in the game
@@ -51,7 +55,7 @@ The same pattern appears in other places:
 - The Rhai rail steward hands each line target to the bot through `openttd.ai.set_setting`, so
   every target waits for approval
   ([`research/rail-steward.md`](research-rail-steward), step 5).
-- The ask relay ([`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/5cd3f984648e43a286281052f1ad912409547dfa/tools/research/mcp-panel/rhai/ask_relay.rhai)) carries
+- The ask relay ([`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/69ef98c3988b895b7793a781ee59bbb4f9c6eb9e/tools/research/mcp-panel/rhai/ask_relay.rhai)) carries
   out a sentence typed in the game by sending the planner's settings to the bot. Its header says it
   approves nothing; the answer names the approvals now waiting.
 - The person-like player asks a yes/no question in the game's own dialog before it starts and
@@ -99,7 +103,7 @@ flowchart TD
 - Approvals cost nothing in the game. A person may approve more carefully when real money is at
   stake, or less carefully when approvals are frequent. The game does not measure either.
 - The gate binds to arguments, not to the game state the owner saw. If the state changes between
-  the approval and the resubmission, within the approval's lifetime, the same call still runs.
+  the request and the approval, within the approval's lifetime, the same call still runs.
 - When auto-approve is on, the gate still records every decision, but nobody looks at it before
   it runs.
 - There is a recorded exception. The Prismatic bridge's decision path sets settings through the
