@@ -464,6 +464,14 @@ the caller declares; nothing checks it, the loopback API authenticates no one), 
 "auto-approve"}` for the panel's switch, where no person approved, or `{channel: "outside the
 panel"}` for one approved elsewhere, as in the game's console.
 
+With `$MAJORDOMUS_URL` (this checkout's Majordomus server, loopback) and `$MAJORDOMUS_SESSION` set,
+the panel also mirrors each `plan.directive` as a typed `decision` record of the Majordomus mesh and
+each `plan.directive_outcome` as an `outcome` record that cites it (src/panel_mesh.rs, I4665): task
+`openttd:panel-<port>:directive-<seq>`, the panel event as a tool source (so the record is
+`evidenced`), a retry key per event. It is research-only, opt-in and off the game's path: the write runs
+on its own thread, and whether it was written is a `panel.mesh` line; a refusal or an unreachable
+server never fails a directive. The bus and the store stay the record of truth.
+
 `POST /api/decision/pull {url, key}` with an idempotency `key` (1-128 letters, digits and `_ . : -`)
 runs once per key (research/agent-loop.md step 3): its first completed answer is kept for a day,
 and a repeat answers it again with `replayed: true`, applying nothing and publishing no second
@@ -1352,7 +1360,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/940fddb4e8fadba0bfdc8634a3de0c9818f4a6b2/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/01181b748596ce931002274ef5e698af2b038d33/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
