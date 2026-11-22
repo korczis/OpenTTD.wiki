@@ -3,7 +3,7 @@
 RESEARCH-ONLY. This is a handoff, not a change. It was written in the OpenTTD research fork for
 the AlgoGlyph maintainers, and nothing in `~/dev/algoglyph` was edited for it. AlgoGlyph is used
 from outside only. The observations below come from a read of algoglyph `1b8e009`, the commit of
-[`catalogue.json`](https://github.com/korczis/OpenTTD/blob/6ae9064c594bfaf8f49637050b9b8442819b0f6a/tools/research/schema/fixtures/battlebrain/catalogue.json).
+[`catalogue.json`](https://github.com/korczis/OpenTTD/blob/a5fd9a1938713636f931ff8477172b428147cb17/tools/research/schema/fixtures/battlebrain/catalogue.json).
 
 ## Why
 
