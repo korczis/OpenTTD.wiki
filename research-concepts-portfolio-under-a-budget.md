@@ -12,17 +12,17 @@ The fork solves it in two places, with the same solver
 
 **What to build (the planner).**
 
-- The planner in [`tools/research/mcp-rhai/src/plan.rs`](https://github.com/korczis/OpenTTD/blob/386b0bf3b5b9fcabfdde3fc62a1f9d55e86af225/tools/research/mcp-rhai/src/plan.rs)
+- The planner in [`tools/research/mcp-rhai/src/plan.rs`](https://github.com/korczis/OpenTTD/blob/c2d7d5f2c3b445b396d20853ae134c652afa84a0/tools/research/mcp-rhai/src/plan.rs)
   derives candidate routes from the running game: town pairs with their passenger supply, and (in
   `cargo.rs`) freight pairs with each cargo's production and payment rate, using the vehicles the
   game offers now. Each candidate gets a score: income minus running costs over a payback period,
   minus the cost of building it. Construction costs follow the game's current prices
   (`plan::with_prices`).
-- `portfolio` in [`tools/research/mcp-rhai/src/cargo.rs`](https://github.com/korczis/OpenTTD/blob/386b0bf3b5b9fcabfdde3fc62a1f9d55e86af225/tools/research/mcp-rhai/src/cargo.rs)
+- `portfolio` in [`tools/research/mcp-rhai/src/cargo.rs`](https://github.com/korczis/OpenTTD/blob/c2d7d5f2c3b445b396d20853ae134c652afa84a0/tools/research/mcp-rhai/src/cargo.rs)
   turns the candidates into a knapsack: weights are investments in thousands, values are scores,
   capacity is the budget. It counts a producer's cargo once: only the best candidate of each
   cargo and producer enters, and the others are listed as `shadowed`.
-- [`tools/research/mcp-rhai/src/invest.rs`](https://github.com/korczis/OpenTTD/blob/386b0bf3b5b9fcabfdde3fc62a1f9d55e86af225/tools/research/mcp-rhai/src/invest.rs) hands the
+- [`tools/research/mcp-rhai/src/invest.rs`](https://github.com/korczis/OpenTTD/blob/c2d7d5f2c3b445b396d20853ae134c652afa84a0/tools/research/mcp-rhai/src/invest.rs) hands the
   same facts to AlgoGlyph's `transport-investment` kernel, which can also consider two-leg routes
   through a hub. Its routes then go through the same portfolio knapsack.
 - [`research/mcp-control.md`](research-mcp-control), "Planner v4", describes the result on the
@@ -33,17 +33,17 @@ The fork solves it in two places, with the same solver
 
 **What to pay for next (the rail steward).**
 
-- `choose` in [`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/386b0bf3b5b9fcabfdde3fc62a1f9d55e86af225/tools/research/mcp-panel/rhai/rail_lib.rhai) takes the
+- `choose` in [`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/c2d7d5f2c3b445b396d20853ae134c652afa84a0/tools/research/mcp-panel/rhai/rail_lib.rhai) takes the
   steward's targets. Closing and shrinking are always chosen, because they free money. The rest
   goes into a knapsack over the money above the bot's `cash_reserve`: cost is what the game asks
   now for the wagons or the train, gain is the line's own profit per unit of capacity times the
   capacity added.
 
 **The solver.** AlgoGlyph is a separate algorithms project, reached through its flow CLI.
-[`hub_algoglyph.rs`](https://github.com/korczis/OpenTTD/blob/386b0bf3b5b9fcabfdde3fc62a1f9d55e86af225/tools/research/mcp-rhai/src/hub_algoglyph.rs) makes its kernels hub
+[`hub_algoglyph.rs`](https://github.com/korczis/OpenTTD/blob/c2d7d5f2c3b445b396d20853ae134c652afa84a0/tools/research/mcp-rhai/src/hub_algoglyph.rs) makes its kernels hub
 methods (`algoglyph.kernels`, `algoglyph.kernel`, `algoglyph.track_plan`), and Rhai scripts call
 a kernel with `kernel(id, input)` (registered in
-[`tools/research/mcp-rhai/src/main.rs`](https://github.com/korczis/OpenTTD/blob/386b0bf3b5b9fcabfdde3fc62a1f9d55e86af225/tools/research/mcp-rhai/src/main.rs)). Both callers
+[`tools/research/mcp-rhai/src/main.rs`](https://github.com/korczis/OpenTTD/blob/c2d7d5f2c3b445b396d20853ae134c652afa84a0/tools/research/mcp-rhai/src/main.rs)). Both callers
 have a fallback, and both say which solver ran:
 
 - the planner runs a built-in dynamic programme, pinned by a unit test to AlgoGlyph's answer on a
