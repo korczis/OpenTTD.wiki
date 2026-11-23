@@ -54,13 +54,13 @@ The generator's full reference is [`tools/surfaces/README.md`](tools-surfaces-RE
 
 | File | What it holds |
 |---|---|
-| [`tools/surfaces/surfaces`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/surfaces/surfaces) | entry point; creates the virtual environment and runs the generator |
-| [`tools/surfaces/surfaces.py`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/surfaces/surfaces.py) | discovery, rendering, regions, check |
-| [`tools/surfaces/assets/`](https://github.com/korczis/OpenTTD/tree/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/surfaces/assets) | the site's stylesheet source and client script |
-| [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/surfaces.toml) | the declared choices, the counted facts and the generators `sync` and `check` run |
-| [`.github/workflows/surfaces.yml`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/.github/workflows/surfaces.yml) | check, site and wiki on every push; deploy from the default branch |
-| [`.ai/repo/policy.yaml`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/.ai/repo/policy.yaml) | `surfaces-on-commit` and `scoreboard-on-commit` in `enforcement` |
-| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/check-prismatic-docs.sh) | the contributor docs match their catalogue |
+| [`tools/surfaces/surfaces`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/surfaces/surfaces) | entry point; creates the virtual environment and runs the generator |
+| [`tools/surfaces/surfaces.py`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/surfaces/surfaces.py) | discovery, rendering, regions, check |
+| [`tools/surfaces/assets/`](https://github.com/korczis/OpenTTD/tree/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/surfaces/assets) | the site's stylesheet source and client script |
+| [`surfaces.toml`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/surfaces.toml) | the declared choices, the counted facts and the generators `sync` and `check` run |
+| [`.github/workflows/surfaces.yml`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/.github/workflows/surfaces.yml) | check, site and wiki on every push; deploy from the default branch |
+| [`.ai/repo/policy.yaml`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/.ai/repo/policy.yaml) | `surfaces-on-commit` and `scoreboard-on-commit` in `enforcement` |
+| [`tools/check-prismatic-docs.sh`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/check-prismatic-docs.sh) | the contributor docs match their catalogue |
 
 ## How it is tested
 

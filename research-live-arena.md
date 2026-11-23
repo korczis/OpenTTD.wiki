@@ -2,10 +2,10 @@
 
 **RESEARCH-ONLY.** The live arena is the visible counterpart of the [LAN AI battle](research-ai-battle-README).
 It plays the battle's contestants, read from the battle's own configuration
-([`battle.json`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/research/ai-battle/battle.json) `contestants`) and never copied, plus the
+([`battle.json`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/research/ai-battle/battle.json) `contestants`) and never copied, plus the
 arena's own local entries (the `solo-max` and `self-steward` PrismaticAI variants). They play one
 game that you watch in an OpenTTD window and in the control panel. A Rhai service,
-[`arena.rhai`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/research/mcp-panel/rhai/arena.rhai), reconciles the game toward that lineup
+[`arena.rhai`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/research/mcp-panel/rhai/arena.rhai), reconciles the game toward that lineup
 as desired state. Editing `battle.json` or the file's `LOCAL` changes the running game within
 seconds, without a restart. Nothing under `src/` changes.
 
@@ -142,10 +142,10 @@ run the code from before that commit, and only company 6 runs it.
 
 | Path | What it holds |
 |---|---|
-| [`tools/research/mcp-panel/rhai/arena.rhai`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/research/mcp-panel/rhai/arena.rhai) | the local entries and the reconciling service |
-| [`tools/research/ai-battle/battle.json`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/research/ai-battle/battle.json) | the battle's contestants, the arena's lineup |
-| [`tools/research/mcp-rhai/src/panel_battle.rs`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/research/mcp-rhai/src/panel_battle.rs) | `GET /api/battle/contestants`, and the test that runs one round of `arena.rhai` against stubs |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/514e3154ec63a35c2f2e4e99d750551b39b76c8a/tools/research/mcp-panel/rhai/ttd.rhai) | `start_ai`, `companies`, `state`, `news`, used by the arena |
+| [`tools/research/mcp-panel/rhai/arena.rhai`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/research/mcp-panel/rhai/arena.rhai) | the local entries and the reconciling service |
+| [`tools/research/ai-battle/battle.json`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/research/ai-battle/battle.json) | the battle's contestants, the arena's lineup |
+| [`tools/research/mcp-rhai/src/panel_battle.rs`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/research/mcp-rhai/src/panel_battle.rs) | `GET /api/battle/contestants`, and the test that runs one round of `arena.rhai` against stubs |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/4e9360f2479f3b4d11d275ef017b887077335cfa/tools/research/mcp-panel/rhai/ttd.rhai) | `start_ai`, `companies`, `state`, `news`, used by the arena |
 | [`research/mechanisms/rhai-scripting.md`](research-mechanisms-rhai-scripting) | the engine, derived functions, services and hot reload |
 | [`research/ai-battle/README.md`](research-ai-battle-README) | the headless battle with the same contestants |
 
