@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (540)</summary>
+<details><summary><b>research</b> (542)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -506,6 +506,7 @@
 - [battlebrain-shadow-20261122T084607Z-coplay-8800](research-results-battlebrain-shadow-20261122T084607Z-coplay-8800)
 - [battlebrain-shadow-20261122T104111Z-coplay-8800-freight-margin-2](research-results-battlebrain-shadow-20261122T104111Z-coplay-8800-freight-margin-2)
 - [battlebrain-shadow-20261122T105052Z-coplay-8800-freight-margin-2](research-results-battlebrain-shadow-20261122T105052Z-coplay-8800-freight-margin-2)
+- [Rust benchmarks bench-20261122T231401-7d2c5d33](research-results-bench-20261122T231401-7d2c5d33)
 - [A long duel in one game: planned bot vs unplanned bot (seed 4242, 1950-01 to 1970-11)](research-results-duel-20261116-long-seed4242)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 24 months)](research-results-duel-20261116T052833-seed20208)
 - [Duel in one game: planned vs unplanned bot (seed 20208, 36 months) (duel-20261116T074419-seed20208)](research-results-duel-20261116T074419-seed20208)
@@ -589,6 +590,7 @@
 - [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 4242, 36 months) (duel-20261120T062525-seed4242)](research-results-duel-20261120T062525-seed4242)
 - [Battle post-mortem: edition 155d18ea50071e72](research-results-postmortem-155d18ea50071e72)
 - [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
+- [Rust performance benchmarks](research-rust-bench)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 

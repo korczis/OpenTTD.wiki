@@ -255,6 +255,14 @@ The profile turns on both gates (`OPTION_RESEARCH_INSTRUMENTATION=ON` and
 `OPTION_PRISMATIC_MCP_SERVER=ON`) with the probed compiler, and the manifest under the experiment
 dir captures the exact CMake options, compiler and flags used.
 
+## Rust performance benchmarks
+
+The Rust host's hot paths (planner, line pricing, Rhai, the DuckDB store) are benchmarked with
+criterion, and each run is a `rust-bench/v1` record under `research/results/`:
+`tools/research/rust-bench run` records one, `check` compares a fresh run with this host's newest
+committed record (the `full` gate tier runs it), `render` derives each record's page. See
+[`rust-bench.md`](research-rust-bench).
+
 ---
 
 **Linked from 6 document(s):** [19 — Continuation Runbook](research-prismatic-mcp-19-continuation-runbook) · [AGENTS.md](AGENTS) · [Prismatic × OpenTTD Embedded MCP Server (research-only)](research-prismatic-mcp-README) · [README](Home) · [Research / validation layer](research-README) · [Validation gate](research-mechanisms-validation-gate)

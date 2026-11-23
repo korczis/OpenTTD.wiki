@@ -32,7 +32,7 @@ Beyond loopback the hub takes the panel's access flags and policy (`--bind`, `--
 `--token`; [mcp-control.md](research-mcp-control#who-may-use-it-locally-on-the-lan-on-the-web-adr-0038)).
 
 The hub never outlives what it serves
-([`daemon.rs`](https://github.com/korczis/OpenTTD/blob/3ed759fd1eb0ce4cc42ba386e3ae24fbca569cfb/tools/research/mcp-rhai/src/daemon.rs)): it stops with exit status 4 when its
+([`daemon.rs`](https://github.com/korczis/OpenTTD/blob/a2b90ed0b367ab0a496e64d7d41aadd62bca6fd4/tools/research/mcp-rhai/src/daemon.rs)): it stops with exit status 4 when its
 working directory, its registry or its pages (each one that existed at start) are deleted, when no
 `--panel` has answered for `--panel-deadline` seconds (default 600, 0 never), and with
 `--exit-with-parent` when the process that started it is gone. `--pidfile` refuses a second copy
@@ -209,7 +209,7 @@ owner of the entrance tile are not judged.
 
 These rules are one implementation, `tools/research/mcp-rhai/src/build_rules.rs`, which the hub and
 the Rhai built-in `build_audit` share. The panel service
-[`build_audit.rhai`](https://github.com/korczis/OpenTTD/blob/3ed759fd1eb0ce4cc42ba386e3ae24fbca569cfb/tools/research/mcp-panel/rhai/build_audit.rhai) runs them once a game month
+[`build_audit.rhai`](https://github.com/korczis/OpenTTD/blob/a2b90ed0b367ab0a496e64d7d41aadd62bca6fd4/tools/research/mcp-panel/rhai/build_audit.rhai) runs them once a game month
 on its own panel, with no hub needed, adds the drive-through against bay share of each company's
 road stops, and keeps the result per company in the shared key `audit.<company>` and the store's
 view `build_audit` ([Rhai scripting](research-mechanisms-rhai-scripting)).
