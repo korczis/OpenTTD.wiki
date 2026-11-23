@@ -607,7 +607,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (315)</summary>
+<details><summary><b>.ai</b> (316)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -783,6 +783,7 @@
 - [A long-running job names its owner on every machine it uses, stays within each machine's floors, and stops without its author](ai-repo-rules-project-long-runs-are-owned-bounded-and-stoppable-v1)
 - [Every MCP surface is derived from one declaration, never listed by hand](ai-repo-rules-project-mcp-surfaces-are-derived-v1)
 - [A validation step that did not run is reported as NOT RUN, and an ambiguous result is not a pass](ai-repo-rules-project-never-report-unrun-validation-as-pass-v1)
+- [Every line a change adds or modifies is run by a test, file by file and line by line](ai-repo-rules-project-new-code-is-covered-v1)
 - [Every line a change adds or modifies is run by a test, and a Python line no test runs fails the gate](ai-repo-rules-project-new-code-tested-v1)
 - [A commit or a push needs an explicit instruction for this change, now](ai-repo-rules-project-no-commit-without-current-instruction-v1)
 - [Nothing from this fork reaches upstream OpenTTD](ai-repo-rules-project-no-upstream-interaction-v1)
