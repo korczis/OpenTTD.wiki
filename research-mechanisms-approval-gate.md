@@ -102,7 +102,10 @@ queue:
   deadline off). With no argument the command prints the policy in force. `approve` is consent given
   in advance, so it is refused where `approve` is refused: an armed console (`PRISMATIC_MCP_INPUT=1`)
   and the panel's `POST /api/console` (`is_approval_line`). The owner types it at the server's own
-  console.
+  console. A dedicated server has no console of its own, so its operator gives the policy when
+  starting it: `PRISMATIC_MCP_APPROVAL_DEADLINE=<days>[:keep|approve]` in the environment, read once
+  at start (`detail::ParseDeadlinePolicyText`), or `mcp-e2e --approval-deadline 30:approve`. A
+  malformed value keeps the default, and the log says so.
 - **Where you see it:** `openttd://approvals` gives each approval its `deadline_tick` and
   `settled_by`, and the queue its `deadline` (`ticks`, `days`, `verdict`). `prismatic_mcp approvals`
   prints `deadline_tick=` on a pending row and `settled_by=` on a settled one, and the log says
@@ -114,17 +117,17 @@ queue:
 
 | File | What it holds |
 |---|---|
-| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
-| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine, the deadline's `DeadlineDue` and `ParseDeadlinePolicy` |
-| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `approval_deadline`, `decisions` |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
+| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
+| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine, the deadline's `DeadlineDue` and `ParseDeadlinePolicy` |
+| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `approval_deadline`, `decisions` |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
 
 ## How it is tested
 
 - Catch2 case "The approval state machine binds to canonical args, executes once, refuses replay
   and changed args" and "ArgDigest is deterministic and argument-binding" in
-  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/src/tests/test_prismatic_mcp.cpp), run by
+  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/src/tests/test_prismatic_mcp.cpp), run by
   `tools/gate.sh research`. The deadline has two cases of its own: "An unanswered approval is
   settled at its deadline with the operator's standing verdict, keep by default" and "The deadline
   policy is parsed from the console's game days and verdict, and a malformed line changes nothing".
@@ -145,4 +148,4 @@ queue:
 
 ---
 
-**Linked from 10 document(s):** [Control panel](research-mechanisms-control-panel) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Human in the loop](research-concepts-human-in-the-loop) · [Mechanisms](research-mechanisms-README) · [PrismaticAI](research-mechanisms-prismatic-ai) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 11 document(s):** [Co-play: the owner and the bot in one company](research-coplay) · [Control panel](research-mechanisms-control-panel) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Human in the loop](research-concepts-human-in-the-loop) · [Mechanisms](research-mechanisms-README) · [PrismaticAI](research-mechanisms-prismatic-ai) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)

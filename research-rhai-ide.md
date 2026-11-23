@@ -6,8 +6,8 @@ only place a part is claimed: a part without a passing check there is not built.
 
 ## What exists before this milestone
 
-The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/tools/research/mcp-panel/static/scripts.js),
-[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/tools/research/mcp-rhai/src/panel_scripts.rs)) already has:
+The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/tools/research/mcp-panel/static/scripts.js),
+[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/tools/research/mcp-rhai/src/panel_scripts.rs)) already has:
 
 - a library of every script with its header comment, imports and importers;
 - a hand-written editor with its own tokenizer, line numbers, an outline and a live parse check;
@@ -15,7 +15,7 @@ The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/O
   reloads when its file or a library it imports changes.
 
 Scripts run in the panel's own process, in the engine `mcp-rhai` builds
-([`src/main.rs`](https://github.com/korczis/OpenTTD/blob/093dcc436c3c52e04ec6a61a6b5f5675b65d08ee/tools/research/mcp-rhai/src/main.rs) `host`), with one function per MCP tool,
+([`src/main.rs`](https://github.com/korczis/OpenTTD/blob/9f87f24fb4438eb85e8c06b302f6eca4f7675974/tools/research/mcp-rhai/src/main.rs) `host`), with one function per MCP tool,
 console command and OpenAPI operation derived at start ([mechanism](research-mechanisms-rhai-scripting)).
 
 ## What the milestone adds
