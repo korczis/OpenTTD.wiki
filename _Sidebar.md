@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (546)</summary>
+<details><summary><b>research</b> (554)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -155,6 +155,14 @@
 - [ablation-20261119T094213-seed1251879686](research-results-ablation-20261119T094213-seed1251879686)
 - [ablation-20261119T131147-seed1807087905](research-results-ablation-20261119T131147-seed1807087905)
 - [ablation-20261119T140023-seed725554694](research-results-ablation-20261119T140023-seed725554694)
+- [ablation-20261124T165730-seed15805](research-results-ablation-20261124T165730-seed15805)
+- [ablation-20261124T170132-seed2927](research-results-ablation-20261124T170132-seed2927)
+- [ablation-20261124T170455-seed31337](research-results-ablation-20261124T170455-seed31337)
+- [ablation-20261124T170702-seed4242](research-results-ablation-20261124T170702-seed4242)
+- [ablation-20261124T173942-seed15805](research-results-ablation-20261124T173942-seed15805)
+- [ablation-20261124T181319-seed2927](research-results-ablation-20261124T181319-seed2927)
+- [ablation-20261124T181712-seed31337](research-results-ablation-20261124T181712-seed31337)
+- [ablation-20261124T182047-seed4242](research-results-ablation-20261124T182047-seed4242)
 - [battle-20261119T053541-155d18ea](research-results-battle-20261119T053541-155d18ea)
 - [battle-20261119T054742-91a72662](research-results-battle-20261119T054742-91a72662)
 - [battle-20261119T060827-361b802f](research-results-battle-20261119T060827-361b802f)
