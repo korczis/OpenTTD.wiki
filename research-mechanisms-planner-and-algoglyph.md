@@ -88,11 +88,11 @@ flowchart TB
   query: nouns from the game's own language files, orderings nearest, most productive, most
   profitable; `POST /api/intent`, the console's `plan` verb.
 - **How AlgoGlyph is reached** (`hub_algoglyph.rs`; I0227, ADR 0039). AlgoGlyph is the git
-  submodule [`tools/research/vendor/algoglyph`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/vendor/algoglyph), pinned at one
-  commit. Its record [`algoglyph.pin.json`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/vendor/algoglyph.pin.json) holds the
+  submodule [`tools/research/vendor/algoglyph`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/vendor/algoglyph), pinned at one
+  commit. Its record [`algoglyph.pin.json`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/vendor/algoglyph.pin.json) holds the
   commit, the kernels the stack needs and the runner's catalogue there. The pin is the only
   AlgoGlyph version the fork trusts, and
-  [`tools/research/algoglyph-pin`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/algoglyph-pin) installs it (`install`),
+  [`tools/research/algoglyph-pin`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/algoglyph-pin) installs it (`install`),
   checks it (`check`) and moves it (`bump [REF]`, which stages the gitlink and the record). The
   planner's kernels run through the flow CLI (`npm run flow -- kernel <id> -`). The checkout is
   `$MCP_ALGOGLYPH_DIR` when it is set. Otherwise it is the first installed checkout cleanly at the
@@ -118,7 +118,7 @@ the AlgoGlyph hub methods in [`../mcp-hub.md`](research-mcp-hub) ("AlgoGlyph: th
 ## Replanning while the game runs
 
 The planner runs when the bot starts, and once a game month after that. The monthly run is the
-panel service [`replan.rhai`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-panel/rhai/replan.rhai) (Scripts page, or
+panel service [`replan.rhai`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-panel/rhai/replan.rhai) (Scripts page, or
 `POST /api/services/start {"name":"replan"}`). Each round makes one plan and then goes through
 every running company of its AI (`AI`). Each company gets the steps below with its own entry of
 `bot_settings.companies`. A company the plan has no entry for is skipped with a line that says so.
@@ -176,19 +176,19 @@ The record-based lower bound is what discounts it.
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/plan.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/plan.rs) | passenger candidates, the payment model, defaults |
-| [`tools/research/mcp-rhai/src/cargo.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/cargo.rs) | freight candidates and the portfolio knapsack |
-| [`tools/research/mcp-rhai/src/linecost.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/linecost.rs) | rail line cost from track-planning |
-| [`tools/research/mcp-rhai/src/yards.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/yards.rs) | transfer yards proven on the map |
-| [`tools/research/mcp-rhai/src/sites.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/sites.rs) | where a rail station and its depot can go |
-| [`tools/research/mcp-rhai/src/invest.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/invest.rs) | transport-investment over the live game |
-| [`tools/research/mcp-rhai/src/calibrate.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/calibrate.rs) | real against predicted profit, the stored readings |
-| [`tools/research/mcp-rhai/src/intent.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/intent.rs) | sentences to queries |
-| [`tools/research/mcp-rhai/src/graph.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/graph.rs) | the road network as a graph |
-| [`tools/research/mcp-rhai/src/hub_algoglyph.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/hub_algoglyph.rs), [`flow_serve.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/flow_serve.rs), [`kernel_feed.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/kernel_feed.rs) | how kernels are called and fed |
-| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/panel_bot.rs) | the planned bot start: portfolio to settings, one plan per company of the AI |
-| [`tools/research/mcp-rhai/src/plan_pipeline.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/plan_pipeline.rs) | one planner run, shared by `mcp-plan` and the panel's strategist |
-| [`tools/research/mcp-rhai/src/bin/mcp-plan.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/bin/mcp-plan.rs), [`mcp-intent.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/bin/mcp-intent.rs), [`mcp-kernel-feed.rs`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/research/mcp-rhai/src/bin/mcp-kernel-feed.rs) | the command-line front ends |
+| [`tools/research/mcp-rhai/src/plan.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/plan.rs) | passenger candidates, the payment model, defaults |
+| [`tools/research/mcp-rhai/src/cargo.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/cargo.rs) | freight candidates and the portfolio knapsack |
+| [`tools/research/mcp-rhai/src/linecost.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/linecost.rs) | rail line cost from track-planning |
+| [`tools/research/mcp-rhai/src/yards.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/yards.rs) | transfer yards proven on the map |
+| [`tools/research/mcp-rhai/src/sites.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/sites.rs) | where a rail station and its depot can go |
+| [`tools/research/mcp-rhai/src/invest.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/invest.rs) | transport-investment over the live game |
+| [`tools/research/mcp-rhai/src/calibrate.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/calibrate.rs) | real against predicted profit, the stored readings |
+| [`tools/research/mcp-rhai/src/intent.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/intent.rs) | sentences to queries |
+| [`tools/research/mcp-rhai/src/graph.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/graph.rs) | the road network as a graph |
+| [`tools/research/mcp-rhai/src/hub_algoglyph.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/hub_algoglyph.rs), [`flow_serve.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/flow_serve.rs), [`kernel_feed.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/kernel_feed.rs) | how kernels are called and fed |
+| [`tools/research/mcp-rhai/src/panel_bot.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/panel_bot.rs) | the planned bot start: portfolio to settings, one plan per company of the AI |
+| [`tools/research/mcp-rhai/src/plan_pipeline.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/plan_pipeline.rs) | one planner run, shared by `mcp-plan` and the panel's strategist |
+| [`tools/research/mcp-rhai/src/bin/mcp-plan.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/bin/mcp-plan.rs), [`mcp-intent.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/bin/mcp-intent.rs), [`mcp-kernel-feed.rs`](https://github.com/korczis/OpenTTD/blob/3bd56f5a3f38f0d80d05f4705518aa5c1a0f5b13/tools/research/mcp-rhai/src/bin/mcp-kernel-feed.rs) | the command-line front ends |
 
 ## How it is tested
 
