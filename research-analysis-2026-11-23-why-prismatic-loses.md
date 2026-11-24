@@ -535,4 +535,4 @@ not be:
 
 ---
 
-**Linked from 4 document(s):** [Incident 2026-11-23: finished rail lines without a train, and nothing that saw them](research-incident-2026-11-23-trainless-lines) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 5 document(s):** [Incident 2026-11-23: finished rail lines without a train, and nothing that saw them](research-incident-2026-11-23-trainless-lines) · [Open findings](research-open-findings) · [Rail lines that pay: geometry, a steward and a monitor](research-rail-steward) · [README](Home) · [Research / validation layer](research-README)
