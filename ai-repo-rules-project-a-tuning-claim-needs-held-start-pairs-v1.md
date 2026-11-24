@@ -26,7 +26,7 @@ start, or a difference inside the rival's spread, and the claim is reported as i
 
 ---
 
-**Linked from 7 document(s):** [Calibration against reality](research-concepts-calibration-against-reality) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [README](Home) · [Repository rules](ai-repo-rules-README) · [Research Atlas](tools-research-atlas-README)
+**Linked from 8 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [Calibration against reality](research-concepts-calibration-against-reality) · [Digital twin testbed](research-concepts-digital-twin-testbed) · [Duels](research-mechanisms-duels) · [Evidence and validation status](research-concepts-evidence-and-validation-status) · [README](Home) · [Repository rules](ai-repo-rules-README) · [Research Atlas](tools-research-atlas-README)
 
 
 <details><summary>Record metadata (10 fields)</summary>

@@ -49,11 +49,12 @@
 
 </details>
 
-<details><summary><b>research</b> (544)</summary>
+<details><summary><b>research</b> (545)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
 - [LAN AI battle](research-ai-battle-README)
+- [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
 - [Battle brain and live tuner](research-battle-brain)
 - [Battle post-mortem](research-battle-postmortem)

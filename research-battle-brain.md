@@ -326,4 +326,4 @@ genetic algorithm), [Rhai scripting](research-mechanisms-rhai-scripting), [Live 
 
 ---
 
-**Linked from 5 document(s):** [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
+**Linked from 6 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [PrismaticAI: the owner's company AI](tools-research-prismatic-ai-README) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)

@@ -192,4 +192,4 @@ record brings from its `rival.settings`); verdicts without them form their own u
 
 ---
 
-**Linked from 3 document(s):** [README](Home) · [Research / validation layer](research-README) · [Research Atlas](tools-research-atlas-README)
+**Linked from 4 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [README](Home) · [Research / validation layer](research-README) · [Research Atlas](tools-research-atlas-README)

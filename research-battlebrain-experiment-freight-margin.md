@@ -309,4 +309,4 @@ complete. The offline regression gate C1 is `PASS`.
 
 ---
 
-**Linked from 3 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [Open findings](research-open-findings) · [Research / validation layer](research-README)
+**Linked from 4 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [Open findings](research-open-findings) · [Research / validation layer](research-README)

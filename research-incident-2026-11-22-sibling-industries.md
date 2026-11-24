@@ -141,4 +141,4 @@ lineups summed 7.87M with the wait and 9.36M without.
 
 ---
 
-**Linked from 4 document(s):** [LAN AI battle](research-ai-battle-README) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 5 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [LAN AI battle](research-ai-battle-README) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)

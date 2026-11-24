@@ -49,7 +49,7 @@ Replayed A/Bs (`battle.py ablate --match`, real lineups, default PrismaticAI):
 
 ---
 
-**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [Open findings](research-open-findings)
+**Linked from 3 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [Knowledge](ai-repo-knowledge-README) · [Open findings](research-open-findings)
 
 
 <details><summary>Record metadata (12 fields)</summary>
