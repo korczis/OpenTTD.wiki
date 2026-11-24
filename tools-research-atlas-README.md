@@ -5,7 +5,7 @@ architecture, drawn three ways: the [Research Atlas](https://korczis.github.io/O
 page of the site, the "Evidence before claims" region of the [README](Home#evidence-before-claims),
 and the README's hero illustration. Nothing in it is typed by hand: every number comes from
 `research/results/*.json`, every graph from a Mermaid diagram the README already carries, every
-colour from [NoirGFX's palette](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/tools/research/noirgfx/style.toml).
+colour from [NoirGFX's palette](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/tools/research/noirgfx/style.toml).
 
 ```bash
 tools/research/atlas/atlas data             # the research-atlas/v1 contract, on stdout
@@ -20,7 +20,7 @@ first use. Exit codes follow Majordomus: 0 ok, 2 usage, 10 findings, 11 drift.
 
 | Surface | How it reads the projection | Gate |
 |---|---|---|
-| Site page `atlas.html` | `surfaces.toml` `[[pages.items]] atlas`: `surfaces site` runs `atlas data`, publishes it as `data/atlas.json`, renders its cards as HTML and loads [`atlas.js`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/tools/research/atlas/atlas.js) | [`tools/surfaces/pages-check`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/tools/surfaces/pages-check) drives the page in Chrome and runs [`atlas.e2e.mjs`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/tools/research/atlas/atlas.e2e.mjs) |
+| Site page `atlas.html` | `surfaces.toml` `[[pages.items]] atlas`: `surfaces site` runs `atlas data`, publishes it as `data/atlas.json`, renders its cards as HTML and loads [`atlas.js`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/tools/research/atlas/atlas.js) | [`tools/surfaces/pages-check`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/tools/surfaces/pages-check) drives the page in Chrome and runs [`atlas.e2e.mjs`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/tools/research/atlas/atlas.e2e.mjs) |
 | README region `atlas:begin`/`atlas:end` | `surfaces.toml` generator `atlas`: `surfaces sync` runs `atlas render` | `surfaces check` runs `atlas render --check` (commit hook, `tools/gate.sh change`, CI) |
 | `docs/atlas/hero-*.svg` | the same generator | the same check |
 
@@ -62,7 +62,7 @@ written by `battle.py report`; nothing is re-scored here.
 
 **Graphs.** Every ```` ```mermaid ```` flowchart in a tracked Markdown document that carries the comment
 `%% atlas: <id> | <title>`. The diagram stays the one source: GitHub draws it, the site draws it,
-and the atlas reads the same nodes and edges ([`src/flowchart.rs`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/tools/research/atlas/src/flowchart.rs)):
+and the atlas reads the same nodes and edges ([`src/flowchart.rs`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/tools/research/atlas/src/flowchart.rs)):
 
 | Mermaid | Meaning in the atlas |
 |---|---|
@@ -84,7 +84,7 @@ source → validation, each a tracked path.
 
 ## The page
 
-[`atlas.js`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/tools/research/atlas/atlas.js) draws five views from `data/atlas.json` through the site's client layer
+[`atlas.js`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/tools/research/atlas/atlas.js) draws five views from `data/atlas.json` through the site's client layer
 (`window.surfaces` in `tools/surfaces/assets/app.js`: URL state, the chart registry, maximize and
 Escape, the theme, ECharts from the site's own copy):
 

@@ -17,10 +17,10 @@ that would change the game goes through a two-phase approval
    `approval_id`.
 2. **The approval binds to the exact arguments.** The server stores the tool and its serialized
    arguments (`canonical_args` in
-   [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/src/prismatic_mcp/prismatic_mcp_server.cpp)
-   and [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/src/prismatic_mcp/prismatic_mcp.h)). The pure
+   [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/src/prismatic_mcp/prismatic_mcp_server.cpp)
+   and [`src/prismatic_mcp/prismatic_mcp.h`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/src/prismatic_mcp/prismatic_mcp.h)). The pure
    classifier `ClassifySubmit` in
-   [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/src/prismatic_mcp/prismatic_mcp_detail.h)
+   [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/src/prismatic_mcp/prismatic_mcp_detail.h)
    decides whether a submission matches a pending approval for the same arguments. An approval
    is used once (state `Consumed`), and it expires after a fixed number of ticks
    (`APPROVAL_TTL_TICKS`).
@@ -55,7 +55,7 @@ The same pattern appears in other places:
 - The Rhai rail steward hands each line target to the bot through `openttd.ai.set_setting`, so
   every target waits for approval
   ([`research/rail-steward.md`](research-rail-steward), step 5).
-- The ask relay ([`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/1fd84fa0b92fde5180df6a04f656c23389ced23c/tools/research/mcp-panel/rhai/ask_relay.rhai)) carries
+- The ask relay ([`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/tools/research/mcp-panel/rhai/ask_relay.rhai)) carries
   out a sentence typed in the game by sending the planner's settings to the bot. Its header says it
   approves nothing; the answer names the approvals now waiting.
 - The person-like player asks a yes/no question in the game's own dialog before it starts and
