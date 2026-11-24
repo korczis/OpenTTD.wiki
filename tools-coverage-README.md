@@ -26,8 +26,8 @@ python3 -B -m unittest discover -s tools/coverage -p 'test_*.py'   # its own tes
 3. **The tests.** Every `test_*.py` git knows of. The gate runs one
    `python3 -m unittest discover` per directory that holds one, and skips a directory an
    ancestor's discovery already reaches. A failing suite fails the gate.
-4. **Tracing.** [`hook/`](https://github.com/korczis/OpenTTD/tree/53cd7b467ddca4c8d870c75bebe784e0b314fb1d/tools/coverage/hook) goes first on `PYTHONPATH`, with `CHANGED_LINES_DATA` set.
-   Its `sitecustomize.py` starts [`_changed_lines_trace.py`](https://github.com/korczis/OpenTTD/blob/53cd7b467ddca4c8d870c75bebe784e0b314fb1d/tools/coverage/hook/_changed_lines_trace.py) in
+4. **Tracing.** [`hook/`](https://github.com/korczis/OpenTTD/tree/d8a7536944331617ca548b7869693362afe9a77c/tools/coverage/hook) goes first on `PYTHONPATH`, with `CHANGED_LINES_DATA` set.
+   Its `sitecustomize.py` starts [`_changed_lines_trace.py`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/coverage/hook/_changed_lines_trace.py) in
    every Python process, so a tool a test runs as a subprocess is traced too. The tracer uses
    `sys.monitoring` on 3.12+, which reports each line once at little cost, and falls back to
    `sys.settrace` on older interpreters. At exit each process writes the files it ran, with
@@ -39,7 +39,7 @@ python3 -B -m unittest discover -s tools/coverage -p 'test_*.py'   # its own tes
 
 ## Exemptions
 
-[`exemptions.toml`](https://github.com/korczis/OpenTTD/blob/53cd7b467ddca4c8d870c75bebe784e0b314fb1d/tools/coverage/exemptions.toml) holds `[[exempt]]` entries. Each has a `path` glob and a
+[`exemptions.toml`](https://github.com/korczis/OpenTTD/blob/d8a7536944331617ca548b7869693362afe9a77c/tools/coverage/exemptions.toml) holds `[[exempt]]` entries. Each has a `path` glob and a
 `reason`, and optionally a `function` (a dotted qualname) or a `match` (a substring). The
 gate prints every entry with its reason and hit count on every run. An entry without a reason,
 with an unknown key, or that matches nothing fails the gate. Exempt a line no test can run,
