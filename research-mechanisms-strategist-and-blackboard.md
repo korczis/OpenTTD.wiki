@@ -199,12 +199,12 @@ it must be loopback.
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/panel_strategy.rs`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-rhai/src/panel_strategy.rs) | the blackboard, the strategist thread, a cycle, the mesh steps, the four routes |
-| [`tools/research/mcp-rhai/src/plan_pipeline.rs`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-rhai/src/plan_pipeline.rs) | one planner run, shared by `mcp-plan` and the strategist |
-| [`tools/research/mcp-rhai/src/cargo.rs`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-rhai/src/cargo.rs), [`flow_serve.rs`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-rhai/src/flow_serve.rs) | `use_checkout`; `prefer`, `retry`, `shutdown` of the one serve |
-| [`tools/research/mcp-rhai/src/panel_events.rs`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-rhai/src/panel_events.rs) | the `plan.strategy` and `blackboard.write` kinds |
-| [`tools/research/mcp-panel/rhai/strategy_lib.rhai`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-panel/rhai/strategy_lib.rhai) | the scripts' helpers: `strategy`, `run_now`, `get`, `entries`, `history`, `put`, `peers`; pure `lines`, `warnings`, `headline`, `is_reserved` |
-| [`tools/research/mcp-panel/static/strategy.html`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-panel/static/strategy.html), [`strategy.js`](https://github.com/korczis/OpenTTD/blob/fba1fd412c590c56fe47bf87b19def78c582640c/tools/research/mcp-panel/static/strategy.js) | the Strategy page |
+| [`tools/research/mcp-rhai/src/panel_strategy.rs`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-rhai/src/panel_strategy.rs) | the blackboard, the strategist thread, a cycle, the mesh steps, the four routes |
+| [`tools/research/mcp-rhai/src/plan_pipeline.rs`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-rhai/src/plan_pipeline.rs) | one planner run, shared by `mcp-plan` and the strategist |
+| [`tools/research/mcp-rhai/src/cargo.rs`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-rhai/src/cargo.rs), [`flow_serve.rs`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-rhai/src/flow_serve.rs) | `use_checkout`; `prefer`, `retry`, `shutdown` of the one serve |
+| [`tools/research/mcp-rhai/src/panel_events.rs`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-rhai/src/panel_events.rs) | the `plan.strategy` and `blackboard.write` kinds |
+| [`tools/research/mcp-panel/rhai/strategy_lib.rhai`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-panel/rhai/strategy_lib.rhai) | the scripts' helpers: `strategy`, `run_now`, `get`, `entries`, `history`, `put`, `peers`; pure `lines`, `warnings`, `headline`, `is_reserved` |
+| [`tools/research/mcp-panel/static/strategy.html`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-panel/static/strategy.html), [`strategy.js`](https://github.com/korczis/OpenTTD/blob/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/tools/research/mcp-panel/static/strategy.js) | the Strategy page |
 
 Routes, also in `/openapi.json` and to Rhai as `api_<operationId>`:
 

@@ -181,7 +181,7 @@ There is no single source for OpenTTD development docs. It's a complex project w
 
 A good entry point is [Development](https://wiki.openttd.org/en/Development/) on the OpenTTD wiki; this provides links to wiki documentation and other sources.
 
-The GitHub repo also includes some non-comprehensive documentation in [/docs](https://github.com/korczis/OpenTTD/tree/fba1fd412c590c56fe47bf87b19def78c582640c/docs).
+The GitHub repo also includes some non-comprehensive documentation in [/docs](https://github.com/korczis/OpenTTD/tree/9b1e08a4ca5a61c7816c4bf4a12a98967b58518a/docs).
 These include:
 - When to [change other languages and when not to](docs-eints).
 - The [savegame format](docs-savegame_format).
