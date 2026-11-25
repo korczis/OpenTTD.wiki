@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (583)</summary>
+<details><summary><b>research</b> (584)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -108,6 +108,7 @@
 - [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)
 - [Real-world scenario](research-mechanisms-real-world-scenario)
 - [Rhai scripting](research-mechanisms-rhai-scripting)
+- [Service self-evaluation](research-mechanisms-service-self-evaluation)
 - [Strategist and blackboard](research-mechanisms-strategist-and-blackboard)
 - [Town authority model](research-mechanisms-town-authority)
 - [Validation gate](research-mechanisms-validation-gate)
