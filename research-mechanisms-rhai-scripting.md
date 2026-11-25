@@ -57,20 +57,21 @@ The scripts in the library today:
 
 | Script | What it does |
 |---|---|
-| [`ttd.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/ttd.rhai) | high-level commands: state, new game, start an AI, gated pause, report, watch |
-| [`demo.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/demo.rhai), [`full_game.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/full_game.rhai) | a game driven from a new world to a final report |
-| [`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/rail_lib.rhai), [`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/rail_steward.rhai), [`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/rail_monitor.rhai) | rail lines as data, the steward, the monitor ([Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)) |
-| [`advice_lib.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/advice_lib.rhai) | the game's advice news (`news.shown` with `advice`) as data: grouped by advice and vehicle, joined with the vehicle's line, tallied per company; `rail_monitor.rhai` reacts to them with `advice.<company>` on the shared blackboard, a mesh `observation` and a chat line for the owner, and issues no command ([The game's advice](research-rail-steward#the-games-advice)) |
-| [`director_lib.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/director_lib.rhai), [`director.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/director.rhai) | moves the owner's camera to where the bot works |
-| [`narrator.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/narrator.rhai) | reports the bot's actions as in-game chat |
-| [`prismatic_tune.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/prismatic_tune.rhai) | keeps the live PrismaticAI on the battle GA's best measured settings, each change approval-gated ([Battle brain and live tuner](research-battle-brain)) |
-| [`arena.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/arena.rhai) | keeps the LAN battle's contestants playing in the live game; editing its lineup changes the game live ([Live arena](research-live-arena)) |
-| [`steward.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/steward.rhai) | the bot asks the owner yes/no questions in the game |
-| [`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/ask_relay.rhai), [`build_plan.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/build_plan.rhai) | answers "Ask the planner..." requests; carries out a planned sentence |
-| [`build_audit.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/build_audit.rhai) | once a game month judges every company's construction (depots without an exit, duplicate depots and stations, drive-through against bay stops) and keeps it in the shared key `audit.<company>` and the store's view `build_audit`; one chat line for a new defect of the owner's company ([Hub](research-mcp-hub#no-duplicate-buildings)) |
-| [`replan.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/replan.rhai) | re-plans the running bot every game month: trend, competition, the planner's portfolio, a modelled switch, approval-gated changes ([Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph#replanning-while-the-game-runs)) |
-| [`watchdog.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/watchdog.rhai) | finds a company that has built or bought nothing for longer than a threshold tuned from the game's own data, and says what holds it ([The progress watchdog](#the-progress-watchdog)) |
-| [`capital_watch.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/capital_watch.rhai) | once a game month measures every company's reinvestment, idle capital and fleet growth against its leader, and keeps it in the shared key `capital.<company>`; read-only ([The capital watch](#the-capital-watch)) |
+| [`ttd.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/ttd.rhai) | high-level commands: state, new game, start an AI, gated pause, report, watch |
+| [`demo.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/demo.rhai), [`full_game.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/full_game.rhai) | a game driven from a new world to a final report |
+| [`rail_lib.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/rail_lib.rhai), [`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/rail_steward.rhai), [`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/rail_monitor.rhai) | rail lines as data, the steward, the monitor ([Rail steward and monitor](research-mechanisms-rail-steward-and-monitor)) |
+| [`advice_lib.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/advice_lib.rhai) | the game's advice news (`news.shown` with `advice`) as data: grouped by advice and vehicle, joined with the vehicle's line, tallied per company; `rail_monitor.rhai` reacts to them with `advice.<company>` on the shared blackboard, a mesh `observation` and a chat line for the owner, and issues no command ([The game's advice](research-rail-steward#the-games-advice)) |
+| [`director_lib.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/director_lib.rhai), [`director.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/director.rhai) | moves the owner's camera to where the bot works |
+| [`narrator.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/narrator.rhai) | reports the bot's actions as in-game chat |
+| [`prismatic_tune.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/prismatic_tune.rhai) | keeps the live PrismaticAI on the battle GA's best measured settings, each change approval-gated ([Battle brain and live tuner](research-battle-brain)) |
+| [`arena.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/arena.rhai) | keeps the LAN battle's contestants playing in the live game; editing its lineup changes the game live ([Live arena](research-live-arena)) |
+| [`steward.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/steward.rhai) | the bot asks the owner yes/no questions in the game |
+| [`ask_relay.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/ask_relay.rhai), [`build_plan.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/build_plan.rhai) | answers "Ask the planner..." requests; carries out a planned sentence |
+| [`build_audit.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/build_audit.rhai) | once a game month judges every company's construction (depots without an exit, duplicate depots and stations, drive-through against bay stops) and keeps it in the shared key `audit.<company>` and the store's view `build_audit`; one chat line for a new defect of the owner's company ([Hub](research-mcp-hub#no-duplicate-buildings)) |
+| [`replan.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/replan.rhai) | re-plans the running bot every game month: trend, competition, the planner's portfolio, a modelled switch, approval-gated changes ([Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph#replanning-while-the-game-runs)) |
+| [`watchdog.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/watchdog.rhai) | finds a company that has built or bought nothing for longer than a threshold tuned from the game's own data, and says what holds it ([The progress watchdog](#the-progress-watchdog)) |
+| [`gap_watch.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/gap_watch.rhai) | once a game month judges every PrismaticAI company against the leader (share of its value, idle cash, unused credit, plans that do not land, collateral damage) from replan's and watchdog's keys, the store and the bus; tells the owner, and, only with the owner's switch, files one owner-only `openttd.ai.set_settings` ([The leader-gap watch](#the-leader-gap-watch)) |
+| [`capital_watch.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/capital_watch.rhai) | once a game month measures every company's reinvestment, idle capital and fleet growth against its leader, and keeps it in the shared key `capital.<company>`; read-only ([The capital watch](#the-capital-watch)) |
 
 Usage and the built-in list in full: [`../mcp-control.md`](research-mcp-control) ("Rhai"), and the
 Scripts page in [`../rail-steward.md`](research-rail-steward) ("The Scripts page").
@@ -79,7 +80,7 @@ Scripts page in [`../rail-steward.md`](research-rail-steward) ("The Scripts page
 
 No company should go for long without building or buying anything while nobody knows why. In the
 owner's game of 2026-11-22, company 1 kept 32 vehicles from 1952-07 to 1953-08 while twenty approvals
-waited. [`watchdog.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/watchdog.rhai) runs as a panel service
+waited. [`watchdog.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/watchdog.rhai) runs as a panel service
 (`POST /api/services/start {"name":"watchdog"}`) and looks every 20 s:
 
 - **Progress** is a change in a company's vehicles by type or in its stations
@@ -104,6 +105,48 @@ waited. [`watchdog.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805
   ([Approval gate](research-mechanisms-approval-gate)), never here. The file's first line, `// stall: 180`, tells the
   panel's supervisor how long the service may stay quiet before it is restarted.
 
+### The leader-gap watch
+
+replan and watchdog measure, and nothing reacted to what they found: in the owner's game of
+2026-11-22, our share of the leader's value fell, the bot repaid its whole loan while the leader kept
+290k borrowed, and our aircraft were capped at two routes while the leader earned most of its lead
+with aircraft ([control-loops audit](research-control-loops-audit)).
+[`gap_watch.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/gap_watch.rhai) closes that loop as a panel
+service (`POST /api/services/start {"name":"gap_watch"}`). It re-runs no analysis another service
+does:
+
+- **It reads** `replan.<company>` (our value, the competitors' values, the leader per transport
+  type), `watchdog.<company>` (the stall), the store's named query `company_samples` (each month's
+  value, money, loan and vehicles of us and of the leader), and the panel bus after a cursor
+  (`game.month` events mark the months, since `/api/events` envelopes carry no game date; the
+  bot's own lines about refused, failed or removed builds, levelling paid for nothing, loan repaid,
+  producers held by others; the approvals filed for the company and the decisions executed). It
+  reads no game resource on its own cadence; `openttd://approvals` only when it files a proposal.
+- **Once a game month** it sets flags, each with its reason: `losing_ground`, `idle_capital` (cash
+  above the reserve), `unused_credit` (loan below the highest seen while the leader borrows),
+  `stalled`, `plans_not_landing`, `collateral`, `replan_silent` and `unknown` (missing inputs are
+  never "on track"). The share-drop threshold is the shared key `derived.gap_watch.share_drop`
+  when it holds a value in 0..1, else `SHARE_DROP` (0.05) as the cold start;
+  `gap.<company>.thresholds` names the one used. It keeps how many months in a row each flag
+  held, and after a restart it
+  skips the months the replayed bus shows that it judged already.
+- **It acts through the existing channels only:** the blackboard key `gap.<company>` (on the bus
+  and in the store); one console line and one news item when a flag has held two months or the
+  level rises; and, only when the panel runs with `GAP_WATCH_PROPOSE=1` (the owner's switch), one
+  `openttd.ai.set_settings` approval carrying every lever. That tool is owner-only: its approval is
+  typed at the game's console. The deadline policy that settles it is read from
+  `openttd://approvals`, never assumed.
+- **A lever** restores a setting the bot declares toward its declared default (`invest_borrow` to
+  1), within its declared range, after its flag held three months, and only where the competition
+  shows the leader ahead in that transport type and ours earning. `air_grow_money` moves only from
+  0, and air levers wait while levelling was paid for nothing. It never names a freight-line slot
+  (rule `project.decision-authority-boundaries`, B2).
+- **Bounded and stoppable:** one proposal pending at most, none while another `set_settings` for
+  the company or a `set_setting` on a lever waits, three months between proposals, none again after
+  the same one went unapplied twice. The shared keys `gap_watch.pause` and `gap_watch.stop` pause
+  or end it for anyone; `gap_watch.owner` says who runs it; `// stall: 300` and one printed line a
+  look keep the supervisor from restarting it.
+
 ### The capital watch
 
 The post-mortem of [why PrismaticAI loses](research-analysis-2026-11-23-why-prismatic-loses) found
@@ -111,7 +154,7 @@ that the decisive live signal was capital not put to work. In game 12609 Prismat
 62 %, 44 % and then 12 % of what it earned, while AAAHogEx reinvested 98-100 %. In game 10487
 company 1 sat on 165M+ with 42 vehicles for 160 game years. The watchdog sees inactivity only, and
 nothing measured reinvestment.
-[`capital_watch.rhai`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai/capital_watch.rhai) runs as a panel
+[`capital_watch.rhai`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai/capital_watch.rhai) runs as a panel
 service (`POST /api/services/start {"name":"capital_watch"}`). It looks every 20 s and judges once
 a game month, from the engine's game date. It judges **every** company, so each one is compared
 with its leader on the same terms.
@@ -124,7 +167,7 @@ with its leader on the same terms.
 - **Implied capex** is the operating cash flow minus the net kept: net (money minus loan) at the
   end of the quarter's last month, minus net at the end of the quarter before. The net comes from
   the store's `company_month` view through the named query
-  [`capital_months`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-rhai/sql/queries/capital_months.sql). A loan taken
+  [`capital_months`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-rhai/sql/queries/capital_months.sql). A loan taken
   or repaid moves money and loan alike, so it is not spending. This is the method of the
   post-mortem. It is a residual, not a booked figure: vehicle sales make it negative, and it is
   kept as it is.
@@ -165,11 +208,11 @@ with its leader on the same terms.
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-rhai/src/main.rs`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-rhai/src/main.rs) | the `mcp-rhai` binary and the engine `host`: built-ins, `derive`, `derive_hub` |
-| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-rhai/src/panel_scripts.rs) | the library, parse check, save, services, hot reload |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-rhai/src/panel.rs) | `/api/rhai`, `spawn_script`, the script routes in `routes()` |
-| [`tools/research/mcp-panel/rhai/`](https://github.com/korczis/OpenTTD/tree/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/rhai) | the script library |
-| [`tools/research/mcp-panel/static/scripts.html`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/static/scripts.html), [`scripts.js`](https://github.com/korczis/OpenTTD/blob/18ee307d3ba805bf2b38ea492d2402153fe0dfd5/tools/research/mcp-panel/static/scripts.js) | the Scripts page: editor, highlighting, outline, services |
+| [`tools/research/mcp-rhai/src/main.rs`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-rhai/src/main.rs) | the `mcp-rhai` binary and the engine `host`: built-ins, `derive`, `derive_hub` |
+| [`tools/research/mcp-rhai/src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-rhai/src/panel_scripts.rs) | the library, parse check, save, services, hot reload |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-rhai/src/panel.rs) | `/api/rhai`, `spawn_script`, the script routes in `routes()` |
+| [`tools/research/mcp-panel/rhai/`](https://github.com/korczis/OpenTTD/tree/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/rhai) | the script library |
+| [`tools/research/mcp-panel/static/scripts.html`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/static/scripts.html), [`scripts.js`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-panel/static/scripts.js) | the Scripts page: editor, highlighting, outline, services |
 
 ## How it is tested
 
@@ -177,7 +220,9 @@ with its leader on the same terms.
   `advice_lib.rhai` and `director_lib.rhai` on fixtures (`rail_*`, `advice_*`, the director), run
   `build_audit.rhai` against fakes of the panel's reads, shared memory and chat (`build_audit_*`),
   run `watchdog.rhai` against a scripted panel (a stall found, said once with its reasons, the
-  threshold tuned) and its pure functions (`watchdog_*`); `capital_watch_tests.rs` runs
+  threshold tuned) and its pure functions (`watchdog_*`), run `gap_watch.rhai` against a scripted
+  panel month by month (`gap_watch_tests.rs`: flags, one bounded proposal and its outcome, the
+  switch, pause, stop, unknown inputs, a replayed bus, no approval path); `capital_watch_tests.rs` runs
   `capital_watch.rhai` against a scripted panel with no tool, setting or chat function: game
   12609's reinvestment collapse, flagged from its second quarter under the floor and said once a
   quarter; game 10487's hoard; derived and out-of-range thresholds; a restart; the store off; and
@@ -197,4 +242,4 @@ with its leader on the same terms.
 
 ---
 
-**Linked from 14 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Battle brain and live tuner](research-battle-brain) · [Co-play: the owner and the bot in one company](research-coplay) · [Control panel](research-mechanisms-control-panel) · [Derived, not restated](research-concepts-derived-not-restated) · [Hub](research-mechanisms-hub) · [Live arena](research-live-arena) · [Mechanisms](research-mechanisms-README) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [README](Home) · [Research / validation layer](research-README) · [Strategist and blackboard](research-mechanisms-strategist-and-blackboard) · [The MCP hub: every instance, every operation, every event over one WebSocket](research-mcp-hub) · [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
+**Linked from 15 document(s):** [Agents and supervision](research-concepts-agents-and-supervision) · [Battle brain and live tuner](research-battle-brain) · [Co-play: the owner and the bot in one company](research-coplay) · [Control loops audit: why nothing reacted while we fell behind](research-control-loops-audit) · [Control panel](research-mechanisms-control-panel) · [Derived, not restated](research-concepts-derived-not-restated) · [Hub](research-mechanisms-hub) · [Live arena](research-live-arena) · [Mechanisms](research-mechanisms-README) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [README](Home) · [Research / validation layer](research-README) · [Strategist and blackboard](research-mechanisms-strategist-and-blackboard) · [The MCP hub: every instance, every operation, every event over one WebSocket](research-mcp-hub) · [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
