@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (582)</summary>
+<details><summary><b>research</b> (583)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -628,6 +628,7 @@
 - [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 31337, 36 months) (duel-20261120T054204-seed31337)](research-results-duel-20261120T054204-seed31337)
 - [Duel in one game: planned bot vs PrismaticAI autopilot=0 (seed 4242, 36 months) (duel-20261120T062525-seed4242)](research-results-duel-20261120T062525-seed4242)
 - [Battle post-mortem: edition 155d18ea50071e72](research-results-postmortem-155d18ea50071e72)
+- [Review 2026-11-25: how the merged PrismaticAI fixes interact](research-review-2026-11-25-prismatic-fix-integration)
 - [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
 - [Rust performance benchmarks](research-rust-bench)
 - [PrismaticAI strategy state](research-strategy-README)
