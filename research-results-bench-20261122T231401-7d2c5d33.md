@@ -1,7 +1,7 @@
 <!-- do not edit, derived by tools/research/rust-bench (render) from bench-20261122T231401-7d2c5d33.json -->
 # Rust benchmarks bench-20261122T231401-7d2c5d33
 
-Do not edit, derived by `tools/research/rust-bench` from [bench-20261122T231401-7d2c5d33.json](https://github.com/korczis/OpenTTD/blob/e7b7e82209fabbb897e568018aed83dee30eb9a2/research/results/bench-20261122T231401-7d2c5d33.json) (schema `rust-bench/v1`, [research/rust-bench.md](research-rust-bench)).
+Do not edit, derived by `tools/research/rust-bench` from [bench-20261122T231401-7d2c5d33.json](https://github.com/korczis/OpenTTD/blob/42e3d37ae747c97da5bf8445050378e28bc4cb02/research/results/bench-20261122T231401-7d2c5d33.json) (schema `rust-bench/v1`, [research/rust-bench.md](research-rust-bench)).
 
 | Run | |
 |---|---|
