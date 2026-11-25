@@ -24,7 +24,7 @@ through game commands ([Deterministic lockstep](research-concepts-deterministic-
 
 **Duels are the controlled experiment**
 ([mechanism: duels](research-mechanisms-duels)).
-[`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-duel) runs one game on one map with two
+[`tools/research/mcp-duel`](https://github.com/korczis/OpenTTD/blob/7c0d47fc6b33b9e469254d0d6bab3ae2807c3057/tools/research/mcp-duel) runs one game on one map with two
 companies competing for the same towns and industries:
 
 - company A is the owner's bot, PrismaticAI, started from the planner's portfolio
@@ -37,10 +37,10 @@ companies competing for the same towns and industries:
 - by default the game is held paused until both companies exist (`PRISMATIC_START_PAUSED=2`), so
   two runs of one seed start from the same state.
 
-Each duel writes a record to [`research/results/`](https://github.com/korczis/OpenTTD/tree/9e0d8c429b1b273b6852657d686cdabdcd3da67b/research/results): a Markdown page and a JSON file
+Each duel writes a record to [`research/results/`](https://github.com/korczis/OpenTTD/tree/7c0d47fc6b33b9e469254d0d6bab3ae2807c3057/research/results): a Markdown page and a JSON file
 with the plan, the months and both bots' logs, read from the panel's event store
 ([mechanism: event bus and store](research-mechanisms-event-bus-and-store)). The earlier
-[`tools/research/mcp-ab`](https://github.com/korczis/OpenTTD/blob/9e0d8c429b1b273b6852657d686cdabdcd3da67b/tools/research/mcp-ab) ran two separate games from one seed
+[`tools/research/mcp-ab`](https://github.com/korczis/OpenTTD/blob/7c0d47fc6b33b9e469254d0d6bab3ae2807c3057/tools/research/mcp-ab) ran two separate games from one seed
 instead. The panel's `/results` page lists and charts every duel
 ([`research/mcp-control.md`](research-mcp-control), "Duels on a click").
 
