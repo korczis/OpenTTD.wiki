@@ -118,17 +118,17 @@ queue:
 
 | File | What it holds |
 |---|---|
-| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
-| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine, the deadline's `DeadlineDue` and `ParseDeadlinePolicy` |
-| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `approval_deadline`, `decisions` |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
+| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/2dbd575447d3d24c884e2fa88ec9346f98b49e8a/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
+| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/2dbd575447d3d24c884e2fa88ec9346f98b49e8a/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine, the deadline's `DeadlineDue` and `ParseDeadlinePolicy` |
+| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/2dbd575447d3d24c884e2fa88ec9346f98b49e8a/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `approval_deadline`, `decisions` |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/2dbd575447d3d24c884e2fa88ec9346f98b49e8a/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/2dbd575447d3d24c884e2fa88ec9346f98b49e8a/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
 
 ## How it is tested
 
 - Catch2 case "The approval state machine binds to canonical args, executes once, refuses replay
   and changed args" and "ArgDigest is deterministic and argument-binding" in
-  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/src/tests/test_prismatic_mcp.cpp), run by
+  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/2dbd575447d3d24c884e2fa88ec9346f98b49e8a/src/tests/test_prismatic_mcp.cpp), run by
   `tools/gate.sh research`. The deadline has two cases of its own: "An unanswered approval is
   settled at its deadline with the operator's standing verdict, keep by default" and "The deadline
   policy is parsed from the console's game days and verdict, and a malformed line changes nothing".
