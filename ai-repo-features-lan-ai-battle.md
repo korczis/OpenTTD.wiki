@@ -37,6 +37,22 @@ result is not a held-start duel and does not justify changing a default (rule
 without a binary is listed and skipped. It compares nothing across editions or match parameters.
 The dashboard is not a page of the panel shell.
 
+## Maturity
+
+`stable`, graded 2026-11-25 against [the levels](ai-repo-features-README#maturity-levels).
+
+- **shipped**: `tools/research/ai-battle/battle.py:1434:cmd_prepare`,
+  `tools/research/ai-battle/battle.py:3225:cmd_report`,
+  `tools/research/ai-battle/battle.py:3383:cmd_check` and
+  `tools/research/ai-battle/battle.py:3541:cmd_fitness`; the records
+  `research/results/battle-20261119T053541-155d18ea.json` and the others of `research/results/`.
+- **tested**: `tools/research/test_ai_battle.py`, among its cases `cmd_fitness` end to end against
+  a fake game binary (`tools/research/test_ai_battle.py:303:cmd_fitness`).
+- **gated**: `tools/gate.sh change` runs `battle.py check` (`tools/gate.sh:638:check`) and every
+  `test_*.py` under line tracing (`tools/gate.sh:681:changed`), and so does CI
+  (`.github/workflows/surfaces.yml:89:changed`).
+- **documented**: `research/ai-battle/README.md`.
+
 ---
 
 **Linked from 2 document(s):** [Product features](ai-repo-features-README) · [README](Home)
@@ -58,7 +74,7 @@ summary: tools/research/ai-battle/battle.py discovers arenas on the local /24, e
   matches onto every arena without end, replays some on another arena to measure cross-machine
   determinism, and writes research/results/battle-*.json from which the README leaderboard
   is derived.
-status: draft
+status: stable
 weight: 45
 areas:
 - agent-integration

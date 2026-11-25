@@ -11,12 +11,25 @@ mismatched build directory, and keeps the system compiler whenever it supports
 It does not make the stdin start-up race deterministic, and the `research-asan` profile is
 configure-only.
 
+## Maturity
+
+`draft`, graded 2026-11-25 against [the levels](ai-repo-features-README#maturity-levels); demoted from `stable`, and no
+longer featured, because its tests run only by hand.
+
+- **shipped**: `tools/research/research:194:cmd_init`, `tools/research/research:433:cmd_validate`
+  and `tools/research/research:481:cmd_report`.
+- **tested**: `tools/research/test/research_test.sh` (assertion suite, `tools/research/test/research_test.sh:16:assert_eq`).
+- **missing**: `gated`. No gate tier or CI job runs `tools/research/test/research_test.sh`; it is
+  run by hand (`.ai/repo/workflows/upstream-sync.md:73:research_test`). A step of
+  `tools/gate.sh:627:cmd_change` that runs it would promote it.
+- **documented**: `research/tooling.md`.
+
 ---
 
 **Linked from 2 document(s):** [Product features](ai-repo-features-README) · [README](Home)
 
 
-<details><summary>Record metadata (17 fields)</summary>
+<details><summary>Record metadata (16 fields)</summary>
 
 ```yaml
 schema: feature/v1
@@ -29,9 +42,8 @@ headline: An experiment records its own build profile, toolchain, commands and r
 summary: tools/research/research drives init, configure, build, run, validate, report
   and clean over four build profiles (research-debug, baseline-release, research-asan,
   research-mcp) and a versioned JSON manifest.
-status: stable
+status: draft
 weight: 30
-featured: true
 areas:
 - observability
 - validation

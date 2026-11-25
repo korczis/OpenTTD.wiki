@@ -672,7 +672,7 @@
 - [Deployments](ai-repo-deployments-README)
 - [Product features](ai-repo-features-README)
 - [Cross-match post-mortem of the LAN AI battle](ai-repo-features-battle-postmortem)
-- [Embedded loopback MCP server with approved, digest-bound mutation](ai-repo-features-embedded-mcp-server)
+- [Embedded loopback MCP server with approved, argument-bound mutation](ai-repo-features-embedded-mcp-server)
 - [Every panel event on a ZeroMQ socket and in a DuckDB store per instance](ai-repo-features-event-bus-and-store)
 - [LAN AI battle between company AIs on every reachable machine](ai-repo-features-lan-ai-battle)
 - [Layered validation gate with a fail-closed report taxonomy](ai-repo-features-layered-validation-gate)
