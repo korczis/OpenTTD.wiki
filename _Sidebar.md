@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (558)</summary>
+<details><summary><b>research</b> (571)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -158,6 +158,18 @@
 - [ablation-20261119T094213-seed1251879686](research-results-ablation-20261119T094213-seed1251879686)
 - [ablation-20261119T131147-seed1807087905](research-results-ablation-20261119T131147-seed1807087905)
 - [ablation-20261119T140023-seed725554694](research-results-ablation-20261119T140023-seed725554694)
+- [ablation-20261123T000649-seed15805-master](research-results-ablation-20261123T000649-seed15805-master)
+- [ablation-20261123T000649-seed2927-master](research-results-ablation-20261123T000649-seed2927-master)
+- [ablation-20261123T000931-seed31337-master](research-results-ablation-20261123T000931-seed31337-master)
+- [ablation-20261123T000931-seed4242-master](research-results-ablation-20261123T000931-seed4242-master)
+- [ablation-20261123T010437-seed15805-now](research-results-ablation-20261123T010437-seed15805-now)
+- [ablation-20261123T010437-seed15805-pr245](research-results-ablation-20261123T010437-seed15805-pr245)
+- [ablation-20261123T010437-seed2927-now](research-results-ablation-20261123T010437-seed2927-now)
+- [ablation-20261123T010437-seed2927-pr245](research-results-ablation-20261123T010437-seed2927-pr245)
+- [ablation-20261123T010626-seed31337-now](research-results-ablation-20261123T010626-seed31337-now)
+- [ablation-20261123T010626-seed31337-pr245](research-results-ablation-20261123T010626-seed31337-pr245)
+- [ablation-20261123T010626-seed4242-now](research-results-ablation-20261123T010626-seed4242-now)
+- [ablation-20261123T010626-seed4242-pr245](research-results-ablation-20261123T010626-seed4242-pr245)
 - [ablation-20261124T165730-seed15805](research-results-ablation-20261124T165730-seed15805)
 - [ablation-20261124T170132-seed2927](research-results-ablation-20261124T170132-seed2927)
 - [ablation-20261124T170455-seed31337](research-results-ablation-20261124T170455-seed31337)
@@ -607,6 +619,7 @@
 - [Battle post-mortem: edition 155d18ea50071e72](research-results-postmortem-155d18ea50071e72)
 - [The Rhai IDE: edit, run, debug and inspect scripts in the panel](research-rhai-ide)
 - [Rust performance benchmarks](research-rust-bench)
+- [PrismaticAI strategy state](research-strategy-README)
 - [Research-mode tooling](research-tooling)
 - [Playing on official public servers: the vanilla client](research-vanilla-client)
 
@@ -626,7 +639,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (318)</summary>
+<details><summary><b>.ai</b> (319)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -773,6 +786,7 @@
 - [Under the null sound driver no mixer channel is ever freed, so after eight effects every StartSound returns early](ai-repo-knowledge-curated-the-null-sound-driver-never-frees-a-mixer-channel)
 - [Under -v null, work queued with VideoDriver::QueueOnMainThread never runs, so an MCP screenshot writes no file](ai-repo-knowledge-curated-the-null-video-driver-never-drains-the-main-thread-queue)
 - [The owner auto-answers the bot's questions with openttd.view.ask.auto, so no 'Your bot asks' dialog interrupts play](ai-repo-knowledge-curated-the-owner-can-auto-answer-the-bots-questions)
+- [The owner's answers of 2026-11-25: Majordomus learns this session's four lessons generically, and the live game on :8800 is left as it is](ai-repo-knowledge-curated-the-owners-answers-of-2026-11-25-on-majordomus-and-the-live-game)
 - [The panel's bus carries game, company, decision, console, news, panel and plan events from one declared table; the hub's own audit and derived game events go to the hub's bus and store](ai-repo-knowledge-curated-the-panel-bus-carries-these-event-kinds)
 - [The planner predicts more profit per vehicle than the running lines earn](ai-repo-knowledge-curated-the-planner-overpredicts-what-a-line-earns)
 - [Selecting an engine in the purchase window with a cargo filter builds, refits and sells a real vehicle on the local client](ai-repo-knowledge-curated-the-purchase-window-cost-query-builds-a-real-vehicle)

@@ -269,4 +269,4 @@ track stopped the Flardingham line at tile 37716, or why line 1 runs one train w
 
 ---
 
-**Linked from 5 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [LAN AI battle](research-ai-battle-README) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 6 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [LAN AI battle](research-ai-battle-README) · [Open findings](research-open-findings) · [PrismaticAI strategy state](research-strategy-README) · [README](Home) · [Research / validation layer](research-README)

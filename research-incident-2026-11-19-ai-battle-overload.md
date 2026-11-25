@@ -96,4 +96,4 @@ its next run carries the guards.
 
 ---
 
-**Linked from 4 document(s):** [A long-running job names its owner on every machine it uses, stays within each machine's floors, and stops without its author](ai-repo-rules-project-long-runs-are-owned-bounded-and-stoppable-v1) · [LAN AI battle](research-ai-battle-README) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 5 document(s):** [A long-running job names its owner on every machine it uses, stays within each machine's floors, and stops without its author](ai-repo-rules-project-long-runs-are-owned-bounded-and-stoppable-v1) · [LAN AI battle](research-ai-battle-README) · [PrismaticAI strategy state](research-strategy-README) · [README](Home) · [Research / validation layer](research-README)

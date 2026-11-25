@@ -6,16 +6,16 @@ vehicles lose money, or whose planner's plan never reaches the bot. In the owner
 15805 PrismaticAI kept 25 to 32 vehicles from 1951 to 1964 while AAAHogEx went from 15 to 615, and
 the planner adopted a plan the bot never ran in 41 rounds from 1953 to 1961. Nothing flagged
 either (owner order 2026-11-23: "this should have been detected automatically"). The detector is
-[`tools/research/ai-battle/regimes.py`](https://github.com/korczis/OpenTTD/blob/951da130bcacb05e7bebcdfbc3468489c1fcc1b4/tools/research/ai-battle/regimes.py); its tests are
-[`tools/research/test_regimes.py`](https://github.com/korczis/OpenTTD/blob/951da130bcacb05e7bebcdfbc3468489c1fcc1b4/tools/research/test_regimes.py) and
+[`tools/research/ai-battle/regimes.py`](https://github.com/korczis/OpenTTD/blob/63ae0a01d4b31d86ede94609ddf7aa5606b3eb4c/tools/research/ai-battle/regimes.py); its tests are
+[`tools/research/test_regimes.py`](https://github.com/korczis/OpenTTD/blob/63ae0a01d4b31d86ede94609ddf7aa5606b3eb4c/tools/research/test_regimes.py) and
 `test_a_healthy_prismatic_that_stops_expanding_fails_with_a_named_regime` in
-[`tools/research/test_ai_battle.py`](https://github.com/korczis/OpenTTD/blob/951da130bcacb05e7bebcdfbc3468489c1fcc1b4/tools/research/test_ai_battle.py).
+[`tools/research/test_ai_battle.py`](https://github.com/korczis/OpenTTD/blob/63ae0a01d4b31d86ede94609ddf7aa5606b3eb4c/tools/research/test_ai_battle.py).
 
 ## The regimes
 
 Every threshold is relative to the rivals in the same game, or to the planner's own cycle. The few
 constants are data, one source for every reader:
-[`tools/research/ai-battle/regimes.json`](https://github.com/korczis/OpenTTD/blob/951da130bcacb05e7bebcdfbc3468489c1fcc1b4/tools/research/ai-battle/regimes.json) (`rules`, each
+[`tools/research/ai-battle/regimes.json`](https://github.com/korczis/OpenTTD/blob/63ae0a01d4b31d86ede94609ddf7aa5606b3eb4c/tools/research/ai-battle/regimes.json) (`rules`, each
 with its reason under `why`). `regimes.py` loads them as `regimes.RULES`, `battle.json`
 `fitness.regimes` overrides any of them for the headless check, a Rust crate can embed the file,
 and the live judge's `--post` writes it to the blackboard key `regime.rules`, where a Rhai service

@@ -445,4 +445,4 @@ The project rule `project.published-surfaces-are-derived` states the contract.
 
 ---
 
-**Linked from 7 document(s):** [AGENTS.md](AGENTS) · [Battle post-mortem](research-battle-postmortem) · [CLAUDE.md](CLAUDE) · [Derived, not restated](research-concepts-derived-not-restated) · [Open findings](research-open-findings) · [Published surfaces](research-mechanisms-published-surfaces) · [README](Home)
+**Linked from 8 document(s):** [AGENTS.md](AGENTS) · [Battle post-mortem](research-battle-postmortem) · [CLAUDE.md](CLAUDE) · [Derived, not restated](research-concepts-derived-not-restated) · [Open findings](research-open-findings) · [PrismaticAI strategy state](research-strategy-README) · [Published surfaces](research-mechanisms-published-surfaces) · [README](Home)
