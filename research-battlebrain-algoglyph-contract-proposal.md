@@ -3,7 +3,7 @@
 RESEARCH-ONLY. This is a handoff, not a change. It was written in the OpenTTD research fork for
 the AlgoGlyph maintainers, and nothing in `~/dev/algoglyph` was edited for it. AlgoGlyph is used
 from outside only. The observations below come from a read of algoglyph `1b8e009`, the commit of
-[`catalogue.json`](https://github.com/korczis/OpenTTD/blob/eed5cb5fc51439b56924840ff6a6a5fef8753a4f/tools/research/schema/fixtures/battlebrain/catalogue.json).
+[`catalogue.json`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/tools/research/schema/fixtures/battlebrain/catalogue.json).
 
 ## Why
 
@@ -128,7 +128,7 @@ command of `flow -- serve`). Existing fields stay as they are, so current caller
 
 `algoglyph-contracts` (`tools/research/mcp-rhai/src/algoglyph_contracts.rs`) reads the AlgoGlyph
 source at the catalogue's commit and writes one `algoglyph-kernel-contract/v1` per kernel to
-[`tools/research/schema/derived/algoglyph-contracts.json`](https://github.com/korczis/OpenTTD/blob/eed5cb5fc51439b56924840ff6a6a5fef8753a4f/tools/research/schema/derived/algoglyph-contracts.json).
+[`tools/research/schema/derived/algoglyph-contracts.json`](https://github.com/korczis/OpenTTD/blob/99e98b8adc9f7b646a19ca75651a2acc3890afba/tools/research/schema/derived/algoglyph-contracts.json).
 Every field names the line or test it comes from, and `absent` lists what no source states
 ([README](research-battlebrain-README#derived-kernel-contracts-i0228)). The matcher reads engine, input keys and
 types, and output keys from it first. Field by field:
