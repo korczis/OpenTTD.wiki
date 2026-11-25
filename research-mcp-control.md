@@ -547,7 +547,11 @@ the panel's mirror above, and the Rhai scripts and services that call `mesh_reco
 json --repo <checkout>` names for the checkout `mcp-e2e` runs from. `$MAJORDOMUS_SESSION` is
 `task-<id>` of the task `majordomus context --json` reports active there: `majordomus start` claims
 the task's scope under that mesh session, on that server. Majordomus admits a write only inside the
-writing session's live claims. Without a server or an active task, the variable stays unset and
+writing session's live claims. A record whose scope lies outside them (replan's names
+`PrismaticAI/info.nut`, which the launching task seldom claims) is refused `out_of_scope` once:
+the client then claims that scope for the session in advisory mode (`POST /api/v1/mesh/claims`,
+overlaps reported, never refused) and writes once more. A second refusal, a refused claim, or a
+record with no scope reaches the script as it came (prismatic-majordomus I4740). Without a server or an active task, the variable stays unset and
 `mcp-e2e` prints `mesh records off:` with the reason. The Rhai scripts then answer `mesh:
 configuration: ...` as before. A value the caller sets wins. An empty value keeps the stack off the
 mesh. `tools/research/mcp-e2e --env` prints the three variables a run would get
@@ -1532,7 +1536,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/545883f842ac03e5412c5cb4bc64a0749c1d99b6/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/0ecfe9762dcbe5118c69ff61109528914e073b9d/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
