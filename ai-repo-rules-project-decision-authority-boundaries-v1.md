@@ -105,7 +105,7 @@ ADR 0037, ADR 0004, `research/battlebrain/README.md`, I0095, I0096, I0097.
 
 ---
 
-**Linked from 3 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [README](Home) · [Repository rules](ai-repo-rules-README)
+**Linked from 4 document(s):** [Battlebrain: one authority for the freight-line decision](research-battlebrain-README) · [README](Home) · [Repository rules](ai-repo-rules-README) · [Rhai scripting](research-mechanisms-rhai-scripting)
 
 
 <details><summary>Record metadata (10 fields)</summary>
