@@ -17,7 +17,7 @@ themselves stay hand-written.
 pie showData title Decisions by status
     %% links: README.md?col=Status&filter=accepted#index | README.md?col=Status&filter=proposed#index | README.md?col=Status&filter=superseded#index
     "accepted" : 36
-    "proposed" : 2
+    "proposed" : 3
     "superseded" : 1
 ```
 <!-- surfaces:end ai-adrs -->
@@ -64,6 +64,7 @@ pie showData title Decisions by status
 | [adr-0038](ai-repo-adrs-0038-one-approval-core-plans-not-settings-every-channel-an-adapter) | accepted | One approval core on the game server: a plan is approved as a whole and executes on approval, and every channel (web, console, game command, chat) is an adapter to it |
 | [adr-0039](ai-repo-adrs-0039-algoglyph-is-a-git-submodule-pinned-at-one-commit-and-its-ru) | proposed | AlgoGlyph is a git submodule pinned at one commit, and its Rust kernels run in-process as native-rust catalogue entries |
 | [adr-0041](ai-repo-adrs-0041-bulk-consent-and-standing-approval-rules) | proposed | The owner's bulk consent and standing approval rules: approve or deny all over a filter, and always-allow or always-deny rules of a tool glob and a JSON matcher, applied in the one approval core |
+| [adr-0042](ai-repo-adrs-0042-a-strategy-review-cycle-runs-on-the-game-s-month-quarter-and) | proposed | A strategy review cycle runs on the game's month, quarter and week, judges every company against the leader from recorded data, and turns a lasting gap into a replan request, an approval-gated plan, labelled learning rows and an owner digest |
 <!-- surfaces:end ai-adrs -->
 
 ---

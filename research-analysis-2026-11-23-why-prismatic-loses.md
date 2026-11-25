@@ -535,4 +535,4 @@ not be:
 
 ---
 
-**Linked from 7 document(s):** [Incident 2026-11-23: finished rail lines without a train, and nothing that saw them](research-incident-2026-11-23-trainless-lines) · [Open findings](research-open-findings) · [PrismaticAI strategy state](research-strategy-README) · [Rail lines that pay: geometry, a steward and a monitor](research-rail-steward) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting)
+**Linked from 8 document(s):** [Incident 2026-11-23: finished rail lines without a train, and nothing that saw them](research-incident-2026-11-23-trainless-lines) · [Open findings](research-open-findings) · [PrismaticAI strategy state](research-strategy-README) · [Rail lines that pay: geometry, a steward and a monitor](research-rail-steward) · [README](Home) · [Replay 2026-11-25: live saves before and after the PrismaticAI fixes](research-replay-2026-11-25-after-fixes) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting)

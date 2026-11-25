@@ -49,11 +49,12 @@
 
 </details>
 
-<details><summary><b>research</b> (571)</summary>
+<details><summary><b>research</b> (573)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
 - [LAN AI battle](research-ai-battle-README)
+- [AAAHogEx source-code audit against PrismaticAI](research-ai-battle-aaahogex-source-audit)
 - [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses)
 - [Experiment report: baseset-prerequisite-macos](research-baseset-prerequisite-macos)
 - [Battle brain and live tuner](research-battle-brain)
@@ -138,6 +139,7 @@
 - [Rail lines that pay: geometry, a steward and a monitor](research-rail-steward)
 - [A real game: a real opponent, over the real internet](research-real-game)
 - [Real-world scenarios: a place as an OpenTTD map](research-real-world-scenario)
+- [Replay 2026-11-25: live saves before and after the PrismaticAI fixes](research-replay-2026-11-25-after-fixes)
 - [A/B: the planner's air pair vs no planner (seed 22311, 12 months)](research-results-ab-20261116T014214-seed22311)
 - [A/B: the planner's air pair vs no planner (seed 27377, 12 months)](research-results-ab-20261116T021622-seed27377)
 - [A/B: the planner's air pair vs no planner (seed 12189, 12 months)](research-results-ab-20261116T032858-seed12189)
@@ -639,7 +641,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (319)</summary>
+<details><summary><b>.ai</b> (320)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -682,6 +684,7 @@
 - [One approval core on the game server: a plan is approved as a whole and executes on approval, and every channel (web, console, game command, chat) is an adapter to it](ai-repo-adrs-0038-one-approval-core-plans-not-settings-every-channel-an-adapter)
 - [AlgoGlyph is a git submodule pinned at one commit, and its Rust kernels run in-process as native-rust catalogue entries](ai-repo-adrs-0039-algoglyph-is-a-git-submodule-pinned-at-one-commit-and-its-ru)
 - [The owner's bulk consent and standing approval rules: approve or deny all over a filter, and always-allow or always-deny rules of a tool glob and a JSON matcher, applied in the one approval core](ai-repo-adrs-0041-bulk-consent-and-standing-approval-rules)
+- [A strategy review cycle runs on the game's month, quarter and week, judges every company against the leader from recorded data, and turns a lasting gap into a replan request, an approval-gated plan, labelled learning rows and an owner digest](ai-repo-adrs-0042-a-strategy-review-cycle-runs-on-the-game-s-month-quarter-and)
 - [Architecture decisions](ai-repo-adrs-README)
 - [Applications](ai-repo-applications-README)
 - [Governing a personal research fork of a large upstream codebase](ai-repo-applications-govern-a-research-fork-of-a-large-codebase)
