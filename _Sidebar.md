@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (556)</summary>
+<details><summary><b>research</b> (558)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -74,10 +74,12 @@
 - [Evidence and validation status](research-concepts-evidence-and-validation-status)
 - [Human in the loop](research-concepts-human-in-the-loop)
 - [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
+- [Config evolution: from a lost game to a tested settings proposal](research-config-evolution-loop)
 - [Co-play: the owner and the bot in one company](research-coplay)
 - [Design note: the owner's companies settle their approvals by a countdown](research-design-approval-countdown-owner-companies)
 - [Duel evidence audit and a frozen duel set](research-duel-evidence-audit)
 - [Experiment report:](research-experiment-template)
+- [Failure regimes](research-failure-regimes)
 - [PrismaticAI's growth funnel: where a line stops before it pays](research-growth-funnel)
 - [Incident 2026-11-19 to 11-22: an unowned AI battle held three machines, and master's CI broke twice](research-incident-2026-11-19-ai-battle-overload)
 - [Incident 2026-11-22: four PrismaticAI companies of one map built on the same mines](research-incident-2026-11-22-sibling-industries)
