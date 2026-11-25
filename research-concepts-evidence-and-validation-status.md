@@ -28,7 +28,7 @@ is blocking: name the tier and its exit status, never present a debug or instrum
 release behaviour, and withdraw a claim that has no command behind it.
 
 **The gate** ([mechanism: validation gate](research-mechanisms-validation-gate)) follows the same
-taxonomy in its exit codes. [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/42e3d37ae747c97da5bf8445050378e28bc4cb02/tools/gate.sh) has the tiers `smoke`,
+taxonomy in its exit codes. [`tools/gate.sh`](https://github.com/korczis/OpenTTD/blob/b14b9ab71619ac8182fb3fad1d974ba247086d88/tools/gate.sh) has the tiers `smoke`,
 `change`, `research` and `full`. When the regression cases cannot run because no base graphics set
 is found, the tier reports them as NOT RUN and exits 3 (PARTIAL), not 0
 ([`research/baseset-prerequisite-macos.md`](research-baseset-prerequisite-macos)).
