@@ -45,7 +45,7 @@ The owner's request is quoted verbatim in the record with its session id.
 
 ---
 
-**Linked from 2 document(s):** [Knowledge](ai-repo-knowledge-README) · [README](Home)
+**Linked from 4 document(s):** [Auto-approve of MCP decisions is switched on only by the owner, never inferred by an agent](ai-repo-knowledge-curated-auto-approve-is-the-owners-switch) · [Design note: the owner's companies settle their approvals by a countdown](research-design-approval-countdown-owner-companies) · [Knowledge](ai-repo-knowledge-README) · [README](Home)
 
 
 <details><summary>Record metadata (14 fields)</summary>

@@ -269,4 +269,4 @@ one. A train that gets lost there is sold within `LOST_SELL_DAYS` and the line i
 
 ---
 
-**Linked from 5 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [LAN AI battle](research-ai-battle-README) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)
+**Linked from 7 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [Auto-approve of MCP decisions is switched on only by the owner, never inferred by an agent](ai-repo-knowledge-curated-auto-approve-is-the-owners-switch) · [Design note: the owner's companies settle their approvals by a countdown](research-design-approval-countdown-owner-companies) · [LAN AI battle](research-ai-battle-README) · [Open findings](research-open-findings) · [README](Home) · [Research / validation layer](research-README)

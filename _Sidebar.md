@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (554)</summary>
+<details><summary><b>research</b> (555)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -75,6 +75,7 @@
 - [Human in the loop](research-concepts-human-in-the-loop)
 - [Portfolio under a budget](research-concepts-portfolio-under-a-budget)
 - [Co-play: the owner and the bot in one company](research-coplay)
+- [Design note: the owner's companies settle their approvals by a countdown](research-design-approval-countdown-owner-companies)
 - [Duel evidence audit and a frozen duel set](research-duel-evidence-audit)
 - [Experiment report:](research-experiment-template)
 - [PrismaticAI's growth funnel: where a line stops before it pays](research-growth-funnel)
@@ -622,7 +623,7 @@
 
 </details>
 
-<details><summary><b>.ai</b> (316)</summary>
+<details><summary><b>.ai</b> (317)</summary>
 
 - [Repository AI context](ai-README)
 - [Tracked repository context](ai-repo-README)
@@ -759,6 +760,7 @@
 - [A road depot or bay stop faces its front tile but is not connected to it; drive-through stops run along the road's axis](ai-repo-knowledge-curated-road-stops-and-depots-need-their-entrance-road)
 - [AIs and the Game Script run only on the server, and the Game Script keeps ticking while the game is paused](ai-repo-knowledge-curated-scripts-run-only-on-the-server-and-the-game-script-runs-while-paused)
 - [A TextEffectID stored in a game object is per-client view state; game logic must never branch on it](ai-repo-knowledge-curated-text-effect-ids-are-client-local)
+- [The AI-battle arena runs the repository's current BattleReferee, so its matches log what the fitness rules judge (owner, 2026-11-25)](ai-repo-knowledge-curated-the-arena-follows-the-repositorys-referee)
 - [PrismaticAI's rail pathfinder: land, level crossings, bridges and tunnels, each taken only as the game allows it](ai-repo-knowledge-curated-the-bots-rail-pathfinder-lays-plain-track-only)
 - [-c makes the file's folder the working-dir search path, the config directory and the personal directory](ai-repo-knowledge-curated-the-config-flag-moves-the-personal-directory)
 - [Multiplayer desync detection compares only random.state(0) at sync frames; a divergence that never feeds Random() goes unseen](ai-repo-knowledge-curated-the-desync-check-compares-only-the-game-random-state)
