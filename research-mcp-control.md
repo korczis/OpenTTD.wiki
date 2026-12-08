@@ -816,7 +816,12 @@ game's commands and their approval (rule `game-state-mutates-only-through-comman
 - **`mcp-e2e` supervises its own children** with a shell loop each: the GUI or windowless client,
   the director, the narrator, `steward.rhai` and the ask relay. Whichever exits while the panel
   runs is started again after 3 s, without a limit. A child that hangs without exiting is not
-  noticed.
+  noticed. The `mcp-rhai` helpers run through `tools/research/lib/rhai-helper.sh`: their loop
+  also ends with the script that started it, and each helper stops itself (exit 4) when its
+  supervisor is gone (`--exit-with-parent`) or the panel's `/api/status` has not answered for 20 s
+  (`--give-up`), holding `$TMP/<name>.pid` so a second copy is refused (exit 5) and the cleanup
+  finds it. `tools/research/mcp-rhai-helper-check` kills the panel with SIGKILL and finds no
+  helper left within 30 s (found 2026-11-23: helpers ran 6.5 h under pid 1 after their stack).
 - **The panel supervises its services** (`src/panel_scripts.rs` `supervise`) on the watcher
   thread that also hot-reloads them, once a second. A service that ends with an error (a
   non-zero exit, or none) is started again on its file's current text after a wait that doubles
@@ -1536,7 +1541,7 @@ bot as "no freight route built".
 ## Prismatic decides the bot: the bridge's decision contract in the panel
 
 The panel speaks both halves of the bridge's decision contract
-([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/b6858e0fe842739320e1f710480a911c3efbc50e/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
+([`decision-contract.schema.json`](https://github.com/korczis/OpenTTD/blob/aaf7d89093b6a76c447ed8f6d87b4b62934889b5/research/prismatic-bridge/decision-contract.schema.json), I0011), so a
 game run by `mcp-e2e` takes Prismatic's decisions without the Python bridge
 (`tools/research/mcp-rhai/src/panel_decision.rs`, I0041):
 
