@@ -1,9 +1,9 @@
 # Rust performance benchmarks
 
 How fast the Rust host runs the hot paths of the panel and the planner, measured by criterion
-benchmarks in [`tools/research/mcp-rhai/benches/hot_paths.rs`](https://github.com/korczis/OpenTTD/blob/aaf7d89093b6a76c447ed8f6d87b4b62934889b5/tools/research/mcp-rhai/benches/hot_paths.rs),
-recorded as `rust-bench/v1` JSON under [`results/`](https://github.com/korczis/OpenTTD/tree/aaf7d89093b6a76c447ed8f6d87b4b62934889b5/research/results) by
-[`tools/research/rust-bench`](https://github.com/korczis/OpenTTD/blob/aaf7d89093b6a76c447ed8f6d87b4b62934889b5/tools/research/rust-bench), and checked for regressions by the
+benchmarks in [`tools/research/mcp-rhai/benches/hot_paths.rs`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/tools/research/mcp-rhai/benches/hot_paths.rs),
+recorded as `rust-bench/v1` JSON under [`results/`](https://github.com/korczis/OpenTTD/tree/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/research/results) by
+[`tools/research/rust-bench`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/tools/research/rust-bench), and checked for regressions by the
 gate's `full` tier.
 
 ## What is measured
@@ -75,7 +75,7 @@ The page is never edited by hand; `tools/surfaces/surfaces check` (the `rust-ben
 
 ## The record
 
-The schema is [`tools/research/schema/rust-bench.v1.json`](https://github.com/korczis/OpenTTD/blob/aaf7d89093b6a76c447ed8f6d87b4b62934889b5/tools/research/schema/rust-bench.v1.json);
+The schema is [`tools/research/schema/rust-bench.v1.json`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/tools/research/schema/rust-bench.v1.json);
 the tool validates every record it writes or reads against it. Times are nanoseconds per
 iteration: `mean`, `median` and `stddev` are criterion's estimates, `min` and `max` the fastest and
 slowest sample, `samples` their count. `throughput` is `null`, or `{kind, per_iteration}` with
