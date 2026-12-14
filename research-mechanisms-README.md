@@ -38,6 +38,8 @@ flowchart TB
   STRAT["Strategist and blackboard"] -->|"runs in the panel, reads the game"| PANEL
   STRAT -->|"the planner in process"| PLAN
   STRAT -->|"records, announce, peer plans"| MAJ
+  DIG["Strategy digest"] -->|"runs as a Rhai service"| RHAI
+  DIG -->|"digests, alerts"| MAJ
 ```
 
 ## The pages
@@ -53,6 +55,7 @@ flowchart TB
 | [Planner and AlgoGlyph](research-mechanisms-planner-and-algoglyph) | Route candidates priced from the game's formulas, a portfolio within a budget, AlgoGlyph kernels for the hard parts |
 | [Strategist and blackboard](research-mechanisms-strategist-and-blackboard) | A panel thread that keeps the long-term plan current and posts it, with town warnings and tuning proposals, on a blackboard scripts and pages share |
 | [Service self-evaluation](research-mechanisms-service-self-evaluation) | The panel's Rhai services judged by what followed their actions, scored in the store, thresholds derived from it, a persistently poor service said and never silenced |
+| [Strategy digest](research-mechanisms-strategy-digest) | A Rhai service that tells the owner every game week, month and quarter how the strategy is doing, what it changes and what waits for approval, and escalates when it fails |
 | [PrismaticAI](research-mechanisms-prismatic-ai) | The owner's company AI, steered by its settings, building rail lines a train can always run |
 | [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) | Rhai services that set each rail line's target and report what is wrong to the board |
 | [Duels](research-mechanisms-duels) | The planned bot against an unplanned one on the same map, from a held start, recorded as evidence |

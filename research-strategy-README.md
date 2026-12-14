@@ -13,7 +13,7 @@ once it lands.
 
 ## Evaluations against the field
 
-Every ablation record under [`research/results/`](https://github.com/korczis/OpenTTD/tree/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/research/results) whose rows carry `standings` is a
+Every ablation record under [`research/results/`](https://github.com/korczis/OpenTTD/tree/9f6a019cbbe7e6645022266be0ac25c0f44b982f/research/results) whose rows carry `standings` is a
 row here. `standings` is the final company value of every company of the row's match, keyed as the
 lineup names it (the variant by its name, each opponent by its AI); `battle.py ablate --write`
 ([`research/ai-battle/README.md`](research-ai-battle-README)) records it from 2026-11-23 on, and

@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (584)</summary>
+<details><summary><b>research</b> (585)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -110,6 +110,7 @@
 - [Rhai scripting](research-mechanisms-rhai-scripting)
 - [Service self-evaluation](research-mechanisms-service-self-evaluation)
 - [Strategist and blackboard](research-mechanisms-strategist-and-blackboard)
+- [Strategy digest](research-mechanisms-strategy-digest)
 - [Town authority model](research-mechanisms-town-authority)
 - [Validation gate](research-mechanisms-validation-gate)
 - [A loopback R&D game across a revision mismatch](research-net-compat)

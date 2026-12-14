@@ -200,19 +200,19 @@ key that two clients present at once is no approver from either of them: it has 
 
 | File | What it holds |
 |---|---|
-| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
-| [`src/prismatic_mcp/prismatic_mcp_rules.h`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/src/prismatic_mcp/prismatic_mcp_rules.h) | the standing rules' glob, JSON matcher and paths, `Decide` (deny over allow, the owner-only guard), the console spelling |
-| [`src/prismatic_mcp/prismatic_mcp_panel.cpp`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/src/prismatic_mcp/prismatic_mcp_panel.cpp) | the control window: per-row buttons, check boxes, selectors, keyboard, Rules section |
-| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine, the deadline's `DeadlineDue` and `ParseDeadlinePolicy` |
-| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `approve all`, `deny all`, `rule`, `rules`, `approval_deadline`, `decisions` |
-| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
-| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
+| [`src/prismatic_mcp/prismatic_mcp_server.cpp`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/src/prismatic_mcp/prismatic_mcp_server.cpp) | `ValidateAction`, the approval store, `ExecuteAction`, `Conclude`, the trace |
+| [`src/prismatic_mcp/prismatic_mcp_rules.h`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/src/prismatic_mcp/prismatic_mcp_rules.h) | the standing rules' glob, JSON matcher and paths, `Decide` (deny over allow, the owner-only guard), the console spelling |
+| [`src/prismatic_mcp/prismatic_mcp_panel.cpp`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/src/prismatic_mcp/prismatic_mcp_panel.cpp) | the control window: per-row buttons, check boxes, selectors, keyboard, Rules section |
+| [`src/prismatic_mcp/prismatic_mcp_detail.h`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/src/prismatic_mcp/prismatic_mcp_detail.h) | `ACTION_TYPES`, the pure `ClassifySubmit` state machine, the deadline's `DeadlineDue` and `ParseDeadlinePolicy` |
+| [`src/console_cmds.cpp`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/src/console_cmds.cpp) | `prismatic_mcp approvals`, `approve`, `deny`, `approve all`, `deny all`, `rule`, `rules`, `approval_deadline`, `decisions` |
+| [`tools/research/mcp-rhai/src/panel.rs`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-rhai/src/panel.rs) | pending list, `/api/approve`, `/api/auto-approve`, the console refusal |
+| [`tools/research/mcp-panel/rhai/ttd.rhai`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-panel/rhai/ttd.rhai) | `ttd::set_pause`, which waits for the approval and never approves itself |
 
 ## How it is tested
 
 - Catch2 case "The approval state machine binds to canonical args, executes once, refuses replay
   and changed args" and "ArgDigest is deterministic and argument-binding" in
-  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/e9fce3f098eddb43db37d4a65836bd3ddeb5279d/src/tests/test_prismatic_mcp.cpp), run by
+  [`src/tests/test_prismatic_mcp.cpp`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/src/tests/test_prismatic_mcp.cpp), run by
   `tools/gate.sh research`. The deadline has two cases of its own: "An unanswered approval is
   settled at its deadline with the operator's standing verdict, keep by default" and "The deadline
   policy is parsed from the console's game days and verdict, and a malformed line changes nothing".
@@ -238,4 +238,4 @@ key that two clients present at once is no approver from either of them: it has 
 
 ---
 
-**Linked from 13 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [Co-play: the owner and the bot in one company](research-coplay) · [Control panel](research-mechanisms-control-panel) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [Human in the loop](research-concepts-human-in-the-loop) · [Mechanisms](research-mechanisms-README) · [PrismaticAI](research-mechanisms-prismatic-ai) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
+**Linked from 14 document(s):** [Analysis 2026-11-23: why PrismaticAI loses to AAAHogEx, and why nothing reacted](research-analysis-2026-11-23-why-prismatic-loses) · [Co-play: the owner and the bot in one company](research-coplay) · [Control panel](research-mechanisms-control-panel) · [Deterministic lockstep](research-concepts-deterministic-lockstep) · [Driving OpenTTD from outside: MCP panel, developer console and Rhai](research-mcp-control) · [Human in the loop](research-concepts-human-in-the-loop) · [Mechanisms](research-mechanisms-README) · [PrismaticAI](research-mechanisms-prismatic-ai) · [Rail steward and monitor](research-mechanisms-rail-steward-and-monitor) · [README](Home) · [Research / validation layer](research-README) · [Rhai scripting](research-mechanisms-rhai-scripting) · [Strategy digest](research-mechanisms-strategy-digest) · [The MCP server inside the engine](research-mechanisms-mcp-server-in-the-engine)
