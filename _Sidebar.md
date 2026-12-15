@@ -749,7 +749,7 @@
 - [A research-instrumented build and a default build of the same commit are network-compatible, so they join one game](ai-repo-knowledge-curated-a-research-build-and-a-default-build-join-the-same-game)
 - [Bash reads a running script by byte offset: edit it only by appending](ai-repo-knowledge-curated-a-running-bash-script-is-read-by-offset)
 - [While a panel runs, no other process can open its DuckDB store, not even read-only](ai-repo-knowledge-curated-a-running-panels-duckdb-store-is-locked-to-other-processes)
-- [When this Mac is over its build limits, mcp-rhai is built and tested on lundra, with the owner's libduckdb in user space](ai-repo-knowledge-curated-a-rust-build-goes-to-lundra-when-this-mac-is-over-its-limits)
+- [When this Mac is over its build limits, mcp-rhai is built and tested on build-host, with the owner's libduckdb in user space](ai-repo-knowledge-curated-a-rust-build-goes-to-build-host-when-this-mac-is-over-its-limits)
 - [A script that issues a command from its constructor, Save, Load or a valuator dies with a fatal error](ai-repo-knowledge-curated-a-script-command-outside-a-suspendable-context-is-fatal)
 - [A path search in an AI script spends game time: raise the opcode budget and weight the heuristic](ai-repo-knowledge-curated-a-script-path-search-spends-game-time)
 - [A command flagged CommandFlag::Server, posted from a network client, gets that client kicked, and nothing on the client stops it being sent](ai-repo-knowledge-curated-a-server-only-command-from-a-network-client-kicks-it)

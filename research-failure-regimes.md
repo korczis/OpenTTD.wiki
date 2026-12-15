@@ -6,16 +6,16 @@ vehicles lose money, or whose planner's plan never reaches the bot. In the owner
 15805 PrismaticAI kept 25 to 32 vehicles from 1951 to 1964 while AAAHogEx went from 15 to 615, and
 the planner adopted a plan the bot never ran in 41 rounds from 1953 to 1961. Nothing flagged
 either (owner order 2026-11-23: "this should have been detected automatically"). The detector is
-[`tools/research/ai-battle/regimes.py`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/ai-battle/regimes.py); its tests are
-[`tools/research/test_regimes.py`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/test_regimes.py) and
+[`tools/research/ai-battle/regimes.py`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/ai-battle/regimes.py); its tests are
+[`tools/research/test_regimes.py`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/test_regimes.py) and
 `test_a_healthy_prismatic_that_stops_expanding_fails_with_a_named_regime` in
-[`tools/research/test_ai_battle.py`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/test_ai_battle.py).
+[`tools/research/test_ai_battle.py`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/test_ai_battle.py).
 
 ## The regimes
 
 Every threshold is relative to the rivals in the same game, or to the planner's own cycle. The few
 constants are data, one source for every reader:
-[`tools/research/ai-battle/regimes.json`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/ai-battle/regimes.json) (`rules`, each
+[`tools/research/ai-battle/regimes.json`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/ai-battle/regimes.json) (`rules`, each
 with its reason under `why`). `regimes.py` loads them as `regimes.RULES`, `battle.json`
 `fitness.regimes` overrides any of them for the headless check, a Rust crate can embed the file,
 and the live judge's `--post` writes it to the blackboard key `regime.rules`, where a Rhai service
@@ -85,7 +85,7 @@ Measured 2026-11-23 on master `eb0d839ce0`, binary `20261122-master-gfdc13851cf`
   only, there AdmiralAI); `widening_gap` for LuDiAI in five lineups and AdmiralAI in one, never for
   AAAHogEx; `mode_never_pays` for AAAHogEx's road vehicles in lineup 5. Lineup 0 on the rival
   seeds 31337 and 1383023900: no gated regime.
-- **Headless, master at 42cae0fc33** (2026-11-25, lundra, binary 20261122-master-g2a6a616221,
+- **Headless, master at 42cae0fc33** (2026-11-25, build-host, binary 20261122-master-g2a6a616221,
   seven lineups, two runs): `widening_gap` for `PrismaticAI planned` in both runs (ln(value /
   AAAHogEx) -0.06 a year against the other rivals' median +0.10) and for `PrismaticAI` in one.
   Gated, it would fail every later change, so `regimes.json` gates only `no_expansion` until the

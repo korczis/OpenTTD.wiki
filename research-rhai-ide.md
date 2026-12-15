@@ -6,8 +6,8 @@ only place a part is claimed: a part without a passing check there is not built.
 
 ## What exists before this milestone
 
-The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/static/scripts.js),
-[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/src/panel_scripts.rs)) already has:
+The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/mcp-panel/static/scripts.js),
+[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/mcp-rhai/src/panel_scripts.rs)) already has:
 
 - a library of every script with its header comment, imports and importers;
 - a hand-written editor with its own tokenizer, line numbers, an outline and a live parse check;
@@ -15,7 +15,7 @@ The Scripts page (`/scripts`, [`static/scripts.js`](https://github.com/korczis/O
   reloads when its file or a library it imports changes.
 
 Scripts run in the panel's own process, in the engine `mcp-rhai` builds
-([`src/main.rs`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/src/main.rs) `host`), with one function per MCP tool,
+([`src/main.rs`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/mcp-rhai/src/main.rs) `host`), with one function per MCP tool,
 console command and OpenAPI operation derived at start ([mechanism](research-mechanisms-rhai-scripting)).
 
 ## What the milestone adds
@@ -189,8 +189,8 @@ rest.
 - **prismatic-platform changes only in its own task.** If Prismatic lacks an HTTP route the
   integration needs, the route is added in that repository as its own task, with its own tests
   and commits (owner's answer 5), never from this tree.
-- **Rust builds run on lundra** while this Mac is under its disk floor (knowledge
-  `a-rust-build-goes-to-lundra-when-this-mac-is-over-its-limits`).
+- **Rust builds run on build-host** while this Mac is under its disk floor (knowledge
+  `a-rust-build-goes-to-build-host-when-this-mac-is-over-its-limits`).
 
 ## The owner's answers
 
@@ -206,8 +206,8 @@ quoted verbatim.
 2. *Which editor for the web Rhai IDE?* Options: CodeMirror 6 (recommended); Monaco; extend the
    current one. Answer: **"CodeMirror 6 (Recommended)"**.
 3. *This Mac has 30 GiB free (the floor for heavy builds is 35), and the Rust work needs cargo
-   builds. How do I build?* Options: offload to lundra (recommended); locally after freeing disk;
-   locally anyway. Answer: **"Offload to lundra (Recommended)"**.
+   builds. How do I build?* Options: offload to build-host (recommended); locally after freeing disk;
+   locally anyway. Answer: **"Offload to build-host (Recommended)"**.
 4. *Push from this machine is blocked: the repository's mesh is enabled with trust policy
    deny_unknown, and this machine's key (946e8aa5…) is not in trust.allow, so the pre-push finish
    --check refuses every task. Should I enrol this machine (`majordomus mesh enrol`, commit the
@@ -223,7 +223,7 @@ quoted verbatim.
 6. *Live checks of the Rhai IDE (mcp-scripts-check in Chrome, the debugger) need a panel built from
    the feature/rhai-ide branch. This Mac has 26 GiB free (floor 35); a cold build of mcp-panel in its
    own target directory takes ~2–3 GB. How should I verify live?* Options: build locally anyway
-   (recommended); whole stack on lundra; wait for freed disk.
+   (recommended); whole stack on build-host; wait for freed disk.
    Answer: **"Build locally anyway (Recommended)"**.
 7. *Two worktrees are merged into master, have no changes and nothing is running in them:
    OpenTTD-wt/feature/rail-steward (4.0 GB) and OpenTTD-wt/docs/real-world-interlink (0.5 GB). ...
