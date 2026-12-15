@@ -1,8 +1,8 @@
 # Battlebrain cutover: the runbook as a script
 
-RESEARCH-ONLY. [`tools/research/battlebrain-cutover`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/battlebrain-cutover)
+RESEARCH-ONLY. [`tools/research/battlebrain-cutover`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/battlebrain-cutover)
 runs the cutover runbook agreed with the operator, one subcommand per phase, for one company of
-one game. [`tools/research/battlebrain-cutover-check`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/battlebrain-cutover-check)
+one game. [`tools/research/battlebrain-cutover-check`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/battlebrain-cutover-check)
 rehearses it offline against a stand-in game. The script has not been run against a real game.
 
 The script never approves. It stops at the owner's approval and prints the pending approval ids

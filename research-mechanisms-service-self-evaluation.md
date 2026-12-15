@@ -33,7 +33,7 @@ flowchart LR
 ### 1. The action ledger is derived, not written twice
 
 Every `shared_set` of a service is a `rhai.shared` event in the panel's store. The view
-`service_actions` ([`86_service_actions.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/views/86_service_actions.sql))
+`service_actions` ([`86_service_actions.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/views/86_service_actions.sql))
 turns those writes into actions, with no change to any service:
 
 | Service | Key | Action | When |
@@ -54,7 +54,7 @@ run the store already holds, not only those after this change.
 
 ### 2. The outcome join
 
-The named query `service_outcomes` ([`service_outcomes.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/queries/service_outcomes.sql))
+The named query `service_outcomes` ([`service_outcomes.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/queries/service_outcomes.sql))
 keeps one action per service, action, company and month and joins it to the same company
 `$horizon` game months after its state month, in the same run:
 
@@ -72,7 +72,7 @@ keeps one action per service, action, company and month and joins it to the same
 
 ### 3. The score
 
-`GET /api/services/scores` ([`src/service_eval.rs`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/src/service_eval.rs))
+`GET /api/services/scores` ([`src/service_eval.rs`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/src/service_eval.rs))
 scores each service and action:
 
 - a **detector** (`stall_alert`, `defect_flag`, `gap_alert`) by its resolution: an alert is good
@@ -100,7 +100,7 @@ and `?scope=run` (the newest run with an action) change the reading.
 
 ### 4. Did a service react while we lost ground?
 
-`service_coverage` ([`service_coverage.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/queries/service_coverage.sql))
+`service_coverage` ([`service_coverage.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/queries/service_coverage.sql))
 asks the converse question, from the samples alone and never from a service's own writes: a
 **deterioration episode** is a run of consecutive game months in which a company's share fell by at
 least `$drop` each month. Per service it counts the episodes, how many it acted on (any action but a
@@ -111,7 +111,7 @@ declared fallback 0.01.
 
 ### 5. Persistently poor is said, never silenced
 
-[`service_eval.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/service_eval.rhai) runs as a panel service
+[`service_eval.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/service_eval.rhai) runs as a panel service
 (`POST /api/services/start {"name":"service_eval"}`) and reads the route once a game month. It
 prints one line every look, the heartbeat its `// stall: 600` needs, so a paused game or a slow
 month does not get it restarted (#308 fixed the same bug in the watchdog). A month counts as
@@ -121,7 +121,7 @@ printed:
 - `eval.<service>.<action>`: the score, its verdict and `streak`, the evaluations in a row judged
   poor. The streak advances only when new outcomes matured (`n` grew): reading the same evidence
   again is one finding, not several. A verdict that is not poor resets it. The view `service_eval`
-  ([`87_service_eval.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/views/87_service_eval.sql)) keeps the
+  ([`87_service_eval.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/views/87_service_eval.sql)) keeps the
   history in the store.
 - `eval.poor`: every score whose streak reached `PERSIST` (3), with the rule and the caveat;
   `eval.coverage`: the newest run's coverage per service.
@@ -133,8 +133,8 @@ service stays with the owner and with the config-evolution loop that reads these
 
 ## Derived thresholds
 
-[`derive_lib.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/derive_lib.rhai) gives a service a threshold
-from the named query `baselines` ([`baselines.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/queries/baselines.sql)):
+[`derive_lib.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/derive_lib.rhai) gives a service a threshold
+from the named query `baselines` ([`baselines.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/queries/baselines.sql)):
 `factor` times a percentile within bounds once the store holds `min_n` values of the metric, else the
 caller's hand-typed constant, declared as the fallback. Each answer says its `source` (`derived` or
 `fallback`), `n`, `runs` and why. `baselines` reads only comparable runs before the store's latest one, so a
@@ -198,13 +198,13 @@ watchdog's cold start on this store is 52 days (1.5 x the p90 34.2 of 7394 spell
 
 | File | What |
 |---|---|
-| [`sql/views/86_service_actions.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/views/86_service_actions.sql) | the derived action ledger |
-| [`sql/views/87_service_eval.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/views/87_service_eval.sql) | the history of the evaluations |
-| [`sql/queries/service_outcomes.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/queries/service_outcomes.sql), [`service_coverage.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/queries/service_coverage.sql), [`baselines.sql`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/sql/queries/baselines.sql) | the outcome join, the coverage, the baselines |
-| [`src/service_eval.rs`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/src/service_eval.rs) | `GET /api/services/scores`: the score, the posterior, the verdict |
-| [`mcp-panel/rhai/service_eval.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/service_eval.rhai) | the monthly evaluation service: streaks, `eval.poor`, the log line, `derived.*` |
-| [`mcp-panel/rhai/derive_lib.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/derive_lib.rhai) | thresholds from the store with a declared fallback |
-| [`mcp-panel/rhai/watchdog.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/watchdog.rhai) | its cold-start threshold from the store |
+| [`sql/views/86_service_actions.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/views/86_service_actions.sql) | the derived action ledger |
+| [`sql/views/87_service_eval.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/views/87_service_eval.sql) | the history of the evaluations |
+| [`sql/queries/service_outcomes.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/queries/service_outcomes.sql), [`service_coverage.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/queries/service_coverage.sql), [`baselines.sql`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/sql/queries/baselines.sql) | the outcome join, the coverage, the baselines |
+| [`src/service_eval.rs`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/src/service_eval.rs) | `GET /api/services/scores`: the score, the posterior, the verdict |
+| [`mcp-panel/rhai/service_eval.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/service_eval.rhai) | the monthly evaluation service: streaks, `eval.poor`, the log line, `derived.*` |
+| [`mcp-panel/rhai/derive_lib.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/derive_lib.rhai) | thresholds from the store with a declared fallback |
+| [`mcp-panel/rhai/watchdog.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/watchdog.rhai) | its cold-start threshold from the store |
 
 ## How it is tested
 

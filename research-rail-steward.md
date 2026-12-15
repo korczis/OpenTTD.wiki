@@ -6,10 +6,10 @@ each line paying afterwards. The parts:
 - the bot (PrismaticAI, [`tools/research/prismatic-ai/`](tools-research-prismatic-ai-README))
   builds the line;
 - the Rhai steward
-  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
+  ([`rail_steward.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/rail_steward.rhai)) decides what each
   line should run;
 - the Rhai monitor
-  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
+  ([`rail_monitor.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/rail_monitor.rhai)) reports what is
   wrong to the Majordomus board;
 - the panel's Scripts page edits and runs these scripts, and reloads a running script when its
   file changes.
@@ -434,7 +434,7 @@ every item as `news.shown` with its `advice` and `refs`
 ([News in the owner's window](research-mcp-control#news-in-the-owners-window-both-ways)). The monitor
 reads them every `ADVICE_EVERY_S` (2 s), so the bus's 5000-event window never drops one
 unread, with the pure functions of
-[`advice_lib.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/advice_lib.rhai):
+[`advice_lib.rhai`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/rhai/advice_lib.rhai):
 
 1. **Group.** One advice about one vehicle is one group, however often the game repeats it.
 2. **Join.** Each group is joined with its vehicle now (`openttd://vehicles`): type, unit, owner,
@@ -461,9 +461,9 @@ broken line is the bot's own work.
 ## The Scripts page: an editor, services and hot reload
 
 The panel serves `/scripts` and `/scripts/<name>`
-([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/static/scripts.html),
-[`scripts.js`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/static/scripts.js),
-[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
+([`static/scripts.html`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/static/scripts.html),
+[`scripts.js`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-panel/static/scripts.js),
+[`src/panel_scripts.rs`](https://github.com/korczis/OpenTTD/blob/2504c0604f1761bd051665e4d6590fc8560be566/tools/research/mcp-rhai/src/panel_scripts.rs)). The page is part of
 the panel's one shell.
 
 - **Library.** Every `.rhai` file of `$MCP_RHAI_PATH` (default `tools/research/mcp-panel/rhai`),

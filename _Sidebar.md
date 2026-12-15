@@ -49,7 +49,7 @@
 
 </details>
 
-<details><summary><b>research</b> (585)</summary>
+<details><summary><b>research</b> (586)</summary>
 
 - [Research / validation layer](research-README)
 - [The agent loop: retrieve, coordinate, decide, approve, act, verify](research-agent-loop)
@@ -79,6 +79,7 @@
 - [Control loops audit: why nothing reacted while we fell behind](research-control-loops-audit)
 - [Co-play: the owner and the bot in one company](research-coplay)
 - [Design note: the owner's companies settle their approvals by a countdown](research-design-approval-countdown-owner-companies)
+- [Design: a net-investment hoard rule for the fitness check](research-design-net-investment-hoard-rule)
 - [Duel evidence audit and a frozen duel set](research-duel-evidence-audit)
 - [Experiment report:](research-experiment-template)
 - [Failure regimes](research-failure-regimes)
