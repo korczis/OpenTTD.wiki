@@ -13,7 +13,7 @@ candidate line's monthly profit from the game's payment formula, vehicle speeds 
 assumptions (load factor, the share of supply a pair of stations catches). The game reports what
 each vehicle really earned last year.
 
-[`tools/research/mcp-rhai/src/calibrate.rs`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-rhai/src/calibrate.rs)
+[`tools/research/mcp-rhai/src/calibrate.rs`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/src/calibrate.rs)
 compares the two:
 
 - A running line is a pair of stations that vehicles shuttle between (`openttd://vehicles`, two

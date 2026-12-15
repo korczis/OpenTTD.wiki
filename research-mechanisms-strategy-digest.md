@@ -135,10 +135,10 @@ address too.
 
 | File | What it holds |
 |---|---|
-| [`tools/research/mcp-panel/rhai/digest.rhai`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-panel/rhai/digest.rhai) | the service: cadence, composition, escalation, channels |
-| [`tools/research/mcp-rhai/src/panel_digest.rs`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-rhai/src/panel_digest.rs) | `GET /api/digest`, and the tests of the route and of the service |
-| [`tools/research/mcp-panel/static/digest.html`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-panel/static/digest.html), [`digest.js`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-panel/static/digest.js) | the Digest page |
-| [`tools/research/mcp-digest-check`](https://github.com/korczis/OpenTTD/blob/9f6a019cbbe7e6645022266be0ac25c0f44b982f/tools/research/mcp-digest-check) | the page in Chrome |
+| [`tools/research/mcp-panel/rhai/digest.rhai`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/rhai/digest.rhai) | the service: cadence, composition, escalation, channels |
+| [`tools/research/mcp-rhai/src/panel_digest.rs`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-rhai/src/panel_digest.rs) | `GET /api/digest`, and the tests of the route and of the service |
+| [`tools/research/mcp-panel/static/digest.html`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/static/digest.html), [`digest.js`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-panel/static/digest.js) | the Digest page |
+| [`tools/research/mcp-digest-check`](https://github.com/korczis/OpenTTD/blob/5c72bb51e237a93a78d8e496c0127b59b04dc26b/tools/research/mcp-digest-check) | the page in Chrome |
 
 Start it as a service: `POST /api/services/start {"name": "digest"}`, from the Scripts page
 (`/scripts/digest`), or in `MCP_SERVICES` of `tools/research/mcp-e2e`.
