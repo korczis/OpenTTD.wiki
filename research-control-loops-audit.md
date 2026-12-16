@@ -6,7 +6,7 @@ runs AAAHogEx, the leader. Every number below was read from the panel's DuckDB s
 (`POST /api/db/query`, restricted to the newest run, `runs.started_ms = 1795400722667`, game
 1950-01 to 1953-12) or from a read-only GET of the panel, unless the row says otherwise. The reads
 are listed at the end. The fix for the main missing link is
-[`gap_watch.rhai`](https://github.com/korczis/OpenTTD/blob/aae43da8949b5e791b5ca0602a05f7220d72753c/tools/research/mcp-panel/rhai/gap_watch.rhai)
+[`gap_watch.rhai`](https://github.com/korczis/OpenTTD/blob/0dbf39c34824eee59ec0387c5205503540d383be/tools/research/mcp-panel/rhai/gap_watch.rhai)
 ([The leader-gap watch](research-mechanisms-rhai-scripting#the-leader-gap-watch)).
 
 ## The answer in one paragraph
